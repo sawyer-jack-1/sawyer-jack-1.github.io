@@ -1,8 +1,397 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-11-29T14:22:44+00:00",
+  "generated_at": "2026-11-30T14:25:23+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2611.37713",
+      "url": "https://arxiv.org/abs/2611.37713",
+      "title": "Minimax rates for estimating optimal transport distances with vanishing separation",
+      "authors": [
+        "Kengo Kato",
+        "Boyu Wang"
+      ],
+      "abstract": "We study minimax rates of convergence for estimating the $p$-Wasserstein distance $\\mathsf{W}_p$ for $p \\ge 1$ and the quadratic Gromov--Wasserstein distance $\\mathsf{GW}_{2,2}$ under a separation constraint where the population distance is at least $\\underlineδ > 0$. For $\\mathsf{W}_p$, we consider compactly supported marginals on a common Euclidean space, $\\mathbb{R}^d$, and for $\\mathsf{GW}_{2,2}$, we consider compactly supported marginals on Euclidean spaces with possibly different dimensions. Previous work has shown that when $\\underlineδ$ is bounded away from zero, the empirical estimator, based on $n$ independent observations from each of the marginals, may enjoy faster convergence rates than under the unrestricted case. In this paper, we establish sharp joint dependence of the minimax rate on $(n,\\underlineδ)$, up to logarithmic factors, where $\\underlineδ = \\underlineδ_n \\downarrow 0$ is allowed. For $\\mathsf{W}_p$, our results reveal new phase transition phenomena in the dependence on $\\underlineδ$. For both problems, the empirical estimator attains the upper bounds. For several configurations of $(p,d)$ under $\\mathsf{W}_p$ (e.g., $d > 2p > 4$), we establish improved error bounds in $\\underlineδ$ for the empirical estimator. The improved dependence follows from novel error bounds for the empirical transport cost that involve the size of the population distance, which may be of independent interest.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2611.37199",
+      "url": "https://arxiv.org/abs/2611.37199",
+      "title": "$Π$-shape Trees Are Determined by Their 2-Adjacency Spectra",
+      "authors": [
+        "Yunjae Nam",
+        "Mary Yoon"
+      ],
+      "abstract": "Determining graphs by their spectra is a central problem in spectral graph theory, yet many tree families remain difficult to characterize using the classical adjacency or Laplacian spectra. Recently, the $2$-adjacency matrix was introduced, providing a new spectral invariant. In this paper, we prove that every $Π$-shape graph is determined by its $2$-adjacency spectrum among triangle-free connected graphs, providing a spectral characterization for a graph family that is not determined by the Laplacian spectrum. These results demonstrate the effectiveness of the $2$-adjacency spectrum in distinguishing non-isomorphic trees.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "spectral graph theory",
+        "spectral graph"
+      ]
+    },
+    {
+      "id": "2611.37599",
+      "url": "https://arxiv.org/abs/2611.37599",
+      "title": "Signless Laplacian Spectral Extremal Problems for Graphs with Prescribed Integrity and Bounded Connectivity",
+      "authors": [
+        "Yamini V",
+        "Joyentanuj Das"
+      ],
+      "abstract": "Let $\\I(G)=\\min_{S\\subseteq V(G)}\\{|S|+ψ(G-S)\\}$ denote the vertex integrity of a graph $G$, where $ψ(G-S)$ is the order of a largest component of $G-S$. We determine the unique graph maximizing the signless Laplacian spectral radius among connected graphs of order $n$ with integrity at most $t$, and also under the simultaneous constraint that the vertex-connectivity is at most $k$. In the unrestricted case the extremal graph is $F_{n,t}=K_{t-1}\\vee\\overline K_{n-t+1}$. If $1\\le k<t-1\\le n-2$, the unique extremal graph under the additional connectivity constraint is \\[ H_{n,k,t}=K_k\\vee\\bigl(K_1\\cup (K_{t-k-1}\\vee\\overline K_{n-t})\\bigr). \\] Both extremal graphs have integrity exactly $t$, so the results also solve the corresponding problems with integrity prescribed exactly. The main argument combines integrity and cut certificates with Perron-vector edge relocations that preserve both constraints. We give quotient-matrix descriptions of the relevant signless Laplacian spectral radii, determine the Laplacian spectra of the extremal constructions, and derive fixed-parameter asymptotic expansions for their adjacency spectral radii.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2611.37551",
+      "url": "https://arxiv.org/abs/2611.37551",
+      "title": "Measurable Universality and Selection in Optimal Transport",
+      "authors": [
+        "Daniel Toneian"
+      ],
+      "abstract": "We study the dependence of optimal transport problems on their marginals. We show that parametrized Borel minimization over an uncountable Polish space can be represented by a fixed Borel transport cost and continuously varying equal marginals. The Kantorovich value is universally measurable for Borel costs, but on every uncountable Polish space it can fail to be Borel measurable even for costs taking only the values zero and one and equal marginals. For lower semicontinuous costs, we show how to select optimal plans measurably and, when Kantorovich-optimal maps exist, how to choose them jointly measurably. We also obtain measurable selection results for Wasserstein barycenters and optimal Skorokhod embeddings.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2611.36768",
+      "url": "https://arxiv.org/abs/2611.36768",
+      "title": "Clique-cutsets and spanning trees without small-degree stems",
+      "authors": [
+        "Yibo Li"
+      ],
+      "abstract": "For an integer $k\\ge2$, a $[2,k]$-ST is a spanning tree with no vertex of degree $2$ through $k$. Let $G$ be a connected graph of sufficiently large order $n$. We prove that if $|N_G(x)\\cup N_G(y)|\\ge(n-2)/2$ for every pair of nonadjacent vertices $x,y$, then $G$ has a $[2,k]$-ST if and only if it does not belong to either of the two exceptional families. In particular, we answer Conjecture~1.7 proposed in [10].",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2611.37186",
+      "url": "https://arxiv.org/abs/2611.37186",
+      "title": "Heuristics for covering the timeline in temporal graphs",
+      "authors": [
+        "Riccardo Dondi",
+        "Rares-Ioan Mateiu",
+        "Alexandru Popa"
+      ],
+      "abstract": "We consider Minimum Timeline Cover (\\MinTCover{}), a variant of the Vertex Cover problem on temporal graphs, introduced for the summarization of complex interaction data. Given a temporal graph $G$, \\MinTCover{} asks for at most $k$ activity intervals for each vertex, such that each temporal edge has at least an endpoint active at its timestamp, with the objective of minimizing the sum of interval lengths. The problem is NP-hard, and for $k > 1$ it is hard to approximate within any factor, since deciding whether a solution of span $0$ exists is already NP-complete. We first present an ILP formulation that is able to solve the problem on moderate size instances. We then show that, although no approximation factor is attainable in general, a $(T-1)$-approximation is achievable for every $k$ on the instances whose snapshots are matchings, via a minimum-cost flow formulation of the underlying assignment problem; for $k = 1$ this improves the best known factor of $4(T-1)$. Next, we design a polynomial-time heuristic based on local search, built on top of an existing method, which applies to larger temporal graphs. Finally, we extend the learning-based approach of Lazzarinetti et al.~\\cite{DBLP:conf/time/LazzarinettiMZD24,lazzarinetti2025dlmintc+} from $k = 1$ to an arbitrary $k$. An experimental evaluation against proven optima shows that, on synthetic graphs with social structure, the learned method has a mean empirical ratio of about $1.14$ to the optimum and reduces the total span by more than $40\\%$ with respect to the strongest published heuristic, also on instances with up to $5{,}000$ vertices, where the exact solver no longer finds good solutions within two minutes; on two real contact networks, without retraining, its advantage is smaller and depends on the network.",
+      "published": "2026-11-27",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2611.37570",
+      "url": "https://arxiv.org/abs/2611.37570",
+      "title": "Distance Coverage by Spanning Trees",
+      "authors": [
+        "Akanksha Agrawal",
+        "Fedor V. Fomin",
+        "Petr A. Golovach",
+        "Saket Saurabh",
+        "Kirill Simonov"
+      ],
+      "abstract": "Spanning trees provide sparse representations of finite metrics, supporting efficient routing and distance queries. Classical tree embeddings and tree covers seek to approximate pairwise distances. We study a complementary objective: how many pairwise distances can be preserved exactly by a small family of spanning trees? For an $n$-point metric and $\\ell<\\lceil n/2\\rceil$, the Nash-Williams--Tutte theorem guarantees $\\ell$ edge-disjoint spanning trees, which collectively preserve at least $\\ell(n-1)$ distinct pairs. This motivates Distance Coverage by Trees: given a metric $(X,d)$ and integers $\\ell<\\lceil n/2\\rceil$ and $k$, decide whether $\\ell$ spanning trees can collectively preserve at least $\\ell(n-1)+k$ distinct pairs. The parameter $k$ measures the improvement over this universal combinatorial guarantee. We prove that Distance Coverage by Trees is fixed-parameter tractable parameterized by $k$. For strictly convex metrics, a class containing all finite Euclidean metrics and, more generally, metrics induced by point sets in strictly convex normed spaces, we give a polynomial-time reduction to an equivalent instance on $O(k^2)$ input points. For rational-valued distances, this yields a polynomial kernel within the class of strictly convex metrics. In contrast, on general metrics no polynomial kernel exists unless $coNP\\subseteq NP/poly$, even for a single tree and integer distances bounded by $4$. Finally, the problem is already NP-hard for a single tree on point sets in the Euclidean plane with integer coordinates.",
+      "published": "2026-11-27",
+      "categories": [
+        "cs.CG",
+        "cs.DM",
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2611.36779",
+      "url": "https://arxiv.org/abs/2611.36779",
+      "title": "Cutoff of the interchange process with inhomogeneous conductances",
+      "authors": [
+        "Pengfei Tang",
+        "Shangjie Yang"
+      ],
+      "abstract": "We study the total variation mixing time of the interchange process on the line segment $[1, N]$, where adjacent sites $x$ and $x+1$ exchange their labels at rate $c^{(N)}(x,x+1)>0$. Under the assumption that the cumulative resistances $r^{(N)}(a, b)=\\sum_{x=a}^{b-1} 1/c^{(N)}(x,x+1)$ are uniformly asymptotic to the graph distance $b-a$, we show that the chain exhibits cutoff at time $(2π^2)^{-1}N^2\\log N$. In particular, when the conductances are drawn from an i.i.d. (or stationary ergodic) environment with finite mean resistance $m=\\mathbf{E}[1/c(1,2)]\\in(0,\\infty)$, the quenched chains almost surely display cutoff at time $m(2π^2)^{-1}N^2\\log N$. We adapt Lacoin's strategy to the inhomogeneous conductance setting, by combining monotonicity and Peres--Winkler censoring with a weighted Dirichlet energy estimate for the expected height function. By projection, we also deduce cutoff at the same asymptotic time scale for the simple exclusion process at every macroscopic density $ρ\\in(0,1)$.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Dirichlet energy",
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2611.37800",
+      "url": "https://arxiv.org/abs/2611.37800",
+      "title": "Network Effects in Randomized Experiments: Simulations at Scale",
+      "authors": [
+        "Márton Trencséni"
+      ],
+      "abstract": "On a social network, users post more when they see their friends post more. In an A/B test, this means that treating some users changes the behavior of control users as well, and the test no longer measures the effect of launching the treatment to everyone. This paper studies these effects on five families of random graphs, on graphs with up to $10^9$ nodes, for two response functions to content seen. We model each user's content production as $c = λ+ Δλz + νg(Ac)$: a baseline, plus the treatment effect, plus a response to what the user's friends post, either linear, $g(s) = s$, or logarithmic, $g(s) = K\\log(1 + s/K)$, where each additional post seen adds less than the previous one. We compare the difference in means (DM) reported by the A/B test with the exact global average treatment effect (GATE) of a launch, and check a closed form for each effect. In the linear model a finite steady state exists only when $νρ(A) < 1$, where $ρ(A)$ is the largest eigenvalue of the adjacency matrix. On heavy-tailed graphs a peer effect that looks safe by the mean degree becomes unstable as the graph grows. On graphs with homogeneous degrees the test reports about $1 - νρ$ of the launch effect, running it longer does not close the gap, and cluster randomization narrows it. With the logarithmic response a finite steady state exists for every peer effect, and the test reports about $1 - ρ(J)$ of the launch effect, where $ρ(J) < 1$ is the largest eigenvalue of the matrix $J$ which describes how a small treatment spreads, and takes the place of $νρ(A)$. Treatment that adds edges or users can make the test miss most of the effect.",
+      "published": "2026-11-27",
+      "categories": [
+        "cs.SI"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "random graph"
+      ]
+    },
+    {
+      "id": "2611.37939",
+      "url": "https://arxiv.org/abs/2611.37939",
+      "title": "Localisation/delocalisation of random height functions on (random) trees",
+      "authors": [
+        "Juhan Aru",
+        "Guillaume Blanc"
+      ],
+      "abstract": "We consider integer-valued random height functions (gradient models) on trees pinned to zero on a random subset of leaves, and study the distribution of the height at the root of the tree. More precisely, we consider the first $(n+1)$ generations of a supercritical Bienaymé tree, and select each leaf to have pinning independently with probability $p_n\\in{]0,1]}$. We show that a localisation/delocalisation phase transition occurs around $p_n=\\left.n\\middle/m^n\\right.$, where $m\\in{]1,\\infty[}$ is the mean of the Bienaymé offspring distribution, and we establish a Gaussian scaling limit for the height at the root of the tree in the delocalised phase. Our proof relies on a quenched concentration result for supercritical branching random walks.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.37625",
+      "url": "https://arxiv.org/abs/2611.37625",
+      "title": "Distinguishability and community recovery in the weight-dependent random connection model",
+      "authors": [
+        "Remi Bernard",
+        "Raphaël Lachièze-Rey"
+      ],
+      "abstract": "Weight-dependent random connection models (WDRCMs) are a family of geometric random graphs that exhibit power-law degree distributions, clique formation, and several other features of real social networks. We study community detection in a two-community WDRCM with a preferential attachment kernel and parameter $γ$ $\\in$ (0, 1). In the assortative case, we establish two results without observing individual ages or knowing the connection profiles. First, with known intensity $λ$ and parameter $γ$, the model is distinguishable in every dimension: a test almost surely decides correctly whether communities are present once the observation window is sufficiently large. Second, for nonincreasing, integrable profiles in dimension d $\\ge$ 2, strong recovery is possible, meaning that an arbitrarily large fraction of nodes can be classified correctly as the intensity $λ$ tends to infinity. This second result uses an agnostic reconstruction procedure that requires neither ages nor connection profiles nor model parameters, apart from the dimension. These results hold in the sparse regime, where the connection rule remains fixed as the observation window grows; the distinguishability result requires neither monotonicity nor integrability of the profiles. For the agnostic reconstruction procedure, the overlap deficit is at most exp[--$λ$/(log $λ$)^(2d+3)]. When ages and parameters are known, a similar method gives an exponentially decreasing deficit bounded by C exp(--c$λ$). These rates concern the high-intensity limit, taken after the volume limit at fixed intensity. We discuss the results in relation to Euclidean geometric models, particularly the work of Abbe, Baccelli and Sankararaman, adapting and extending some of their proof techniques to heavy-tailed degrees and explaining the role of percolation in recovery.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random graph",
+        "community detection"
+      ]
+    },
+    {
+      "id": "2611.37530",
+      "url": "https://arxiv.org/abs/2611.37530",
+      "title": "Chromatic word-quasisymmetric functions of matroids II: Linear independence",
+      "authors": [
+        "Raul Penaguiao",
+        "Sophie Rehberg"
+      ],
+      "abstract": "In recent work (arXiv:2609.29927) the authors associated to every matroid $M$ on $[d]$ a word-quasisymmetric function $ψ(M)$, showed that the image of $ψ$ in degree $d$ is spanned by the images of the $d!$ loopless nested matroids, and conjectured that these images are linearly independent. We prove this conjecture by appealing to a linear independence result from Hampe (2017). This proof was developed using AI.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.37780",
+      "url": "https://arxiv.org/abs/2611.37780",
+      "title": "Deletion formulas for matroid invariants under convolution and inversion",
+      "authors": [
+        "Tommaso Faustini",
+        "Nutan Nepal"
+      ],
+      "abstract": "Deletion formulas express an invariant of a matroid in terms of the same invariant for the deletion and the contraction by the element, and they are among the main tools for computing and comparing matroid invariants. Such formulas are known for the characteristic polynomial, for the Kazhdan-Lusztig and $Z$-polynomials and their inverses, and for the Chow and dual Chow polynomials. The proofs, however, are separate, and the stories are disjoint. We retell them from the perspective of the incidence algebra of the lattice of flats. We prove a deletion theorem for convolution of functions and a deletion theorem for inverses. They recover the known formulas and produce new ones for the left augmented dual Chow polynomial $\\mathrm{G}^*$ and the right augmented Chow polynomial $\\mathrm{F}$. From the latter, we deduce a new proof of $γ$-positivity of $\\mathrm{F}$. Finally, we give counterexamples to log-concavity for the right augmented Chow polynomial and the $Z$-polynomial.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.36863",
+      "url": "https://arxiv.org/abs/2611.36863",
+      "title": "Positive diagonal congruence and weight transformations of Ihara zeta functions",
+      "authors": [
+        "Yuma Furuta",
+        "So Matsuura"
+      ],
+      "abstract": "We construct identities relating the values of the Ihara zeta function at two sets of independent edge weights in $(0,1)$ on the same finite graph. Positive diagonal congruences between weighted vertex matrices in the Ihara--Bass formula are parameterized by positive solutions of the Gaussian cavity equations with positive associated vertex coefficients. When the non-backtracking edge adjacency matrix is irreducible, a unique such cavity solution exceeding an explicit reference solution in every component exists exactly when that edge adjacency matrix, weighted by the squared input edge weights, has spectral radius greater than one. This cavity solution determines a real-analytic weight transformation and an explicit prefactor relating the input and output zeta functions. The non-backtracking edge adjacency matrix weighted by the squared output edge weights has spectral radius below one. Positive definiteness of the weighted vertex matrix permits only the identity weight transformation. On a chain of $k$ labelled copies of $K_4$ joined by sufficiently weak edges, we prove that there are at least $2^k$ distinct positive cavity solutions with positive vertex coefficients. For uniform weights, the resulting functional equations recover the regular and biregular reciprocal relations.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.CO",
+        "hep-th",
+        "math-ph"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2611.36910",
+      "url": "https://arxiv.org/abs/2611.36910",
+      "title": "Singular scaling properties of a tree-like fractal Dirichlet space",
+      "authors": [
+        "Guanhua Liu"
+      ],
+      "abstract": "This work is a continuation of our recent work on a tree-like self-similar fractal equipped with a regular self-similar Dirichlet form. Effective resistance estimates are established on different combinations of cells, yielding a new formalism of exit time estimate. We characterize the weights of a self-similar measure such that the scaling property is disrupted, and obtain a first-step heat kernel estimate under weights of the opposite case. Simultaneously, an irregularly scaled capacity estimate is listed under all possible weights.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "effective resistance"
+      ]
+    },
+    {
+      "id": "2611.37490",
+      "url": "https://arxiv.org/abs/2611.37490",
+      "title": "Sharp Wasserstein Contractivity Exponents for the Porous Medium Equation in Several Dimensions",
+      "authors": [
+        "Feizheng Huang",
+        "Zhaobo Liu"
+      ],
+      "abstract": "Let $S_t$ be the semigroup generated on $\\mathbb{R}^N$ by the porous medium equation $\\partial_tu=Δu^m$, where $N\\ge2$ and $m>1$. We determine exactly those $p\\in[1,\\infty]$ for which $S_t$ is nonexpansive in the ordinary $p$-Wasserstein distance. For finite $p$ the classification holds for all initial probability measures with finite $p$th moment. The complete range is the closed interval $\\frac{2}{1+\\vartheta_{m,N}}\\le p\\le\\frac{2}{1-\\vartheta_{m,N}}, \\qquad \\vartheta_{m,N}\\triangleq \\left(\\frac{1+N(m-1)}{m[1+(N-1)(m-1)]}\\right)^{1/2}$. For each $p$ outside this interval, including $1$ and $\\infty$, there exist two smooth radial probability densities, positive on the same ball and zero outside, whose solutions have $\\mathsf{W}_p$ distance strictly greater than their initial distance for all sufficiently small $t>0$.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.AP",
+        "math.OC"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2611.37875",
+      "url": "https://arxiv.org/abs/2611.37875",
+      "title": "Transitions in optimal matchings with concave costs on the line",
+      "authors": [
+        "Grigorii Buklei"
+      ],
+      "abstract": "We study the optimal transport problem between two finite collections of points on the real line, with the concave cost functions $|x-y|^p$ for $0 < p < 1$, which are particularly useful for economic applications. We focus on how the optimal matching changes as $p$ varies in $(0, 1)$, motivated by comparative statics in labor market job allocations. We obtain upper and lower bounds on the maximum possible number of transitions between optimal matchings. For the lower bound, we arrange points in a very specific way to link the problem to the lower envelope of line segments. For the upper bound, we use a recursive inequality derived from the geometric properties of the solution.",
+      "published": "2026-11-27",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2611.36288",
+      "url": "https://arxiv.org/abs/2611.36288",
+      "title": "Phase-equivariant signal analysis via optimal transport in the Heisenberg group",
+      "authors": [
+        "Giacomo Cristinelli",
+        "Gautam Pai",
+        "Christoph Brune",
+        "José A. Iglesias"
+      ],
+      "abstract": "We introduce a phase-sensitive time-frequency representation of complex signals as probability measures on the reduced Heisenberg group. The construction lifts the short-time Fourier transform by retaining both its magnitude and phase, and is equivariant under the Schrödinger action on the signal. Endowing the Heisenberg group with a left-invariant (subRiemannian) metric therefore yields Wasserstein comparisons that are invariant under common delay, frequency and phase transformations. We establish reconstruction and inverse stability properties of the lift, with errors controlled by the discarded low-amplitude coefficients and by Wasserstein perturbations. We illustrate the approach numerically on displacement interpolation and Wasserstein barycenters, utilizing a structure-preserving discretization of the Heisenberg group and convolutional entropic optimal transport.",
+      "published": "2026-11-26",
+      "categories": [
+        "math.CA",
+        "math.DG",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2611.35910",
+      "url": "https://arxiv.org/abs/2611.35910",
+      "title": "ClockRace: Temporal Graph Prediction from Addressed Time-Referenced Records",
+      "authors": [
+        "Tero Keski-Valkama"
+      ],
+      "abstract": "Temporal graph benchmarks reward models that keep the right evidence about who interacted with whom, and when. We present ClockRace, a family of temporal graph predictors whose state is a set of sparse records addressed by the entities, pairs and relations that later queries name. Each record holds a few numerical history values and a time reference. An interaction updates only the records it addresses, and a query brings the records of its source and its candidates to the query time. Candidate-specific causes read these records, a small learned map turns each read into a hazard, and the prediction is the race among the candidates: the probability that a candidate's clock fires first, which is a softmax over log-hazards. On link, heterogeneous and knowledge-graph tasks, training draws each race's competitors from the training data by the rule the benchmark uses to sample its negatives. On 14 datasets of TGB and TGB 2.0, covering node affinity, link prediction, and heterogeneous and knowledge-graph forecasting, the mean test score over five seeds exceeds the best posted test score on each of these leaderboards, as read on 24 November 2026, and every seed exceeds it. Margins range from +0.002 MRR on tkgl-polecat to +0.46 MRR on thgl-myket. The models use no per-node embeddings, train 2,039 to 81,178 parameters, and run on one CPU thread per seed, or one GPU for the 1.2-million-entity tkgl-wikidata.",
+      "published": "2026-11-26",
+      "categories": [
+        "cs.LG",
+        "cs.SI"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2611.35499",
+      "url": "https://arxiv.org/abs/2611.35499",
+      "title": "On Support Enumerators of Polymatroids",
+      "authors": [
+        "Warut Thawinrak"
+      ],
+      "abstract": "We generalize the strong Mason conjecture to integral polymatroids (also known as independence polytopes). Specifically, we introduce the support enumerator of an integral polymatroid as the polynomial $c_0 + c_1t + \\cdots$, whose coefficient $c_k$ is the number of lattice points in the polymatroid with exactly $k$ positive coordinates, and conjecture that these coefficients form a strongly log-concave sequence. We show that our conjecture holds for polymatroids that are Minkowski sums of simplices, and provide alternative descriptions of their support enumerators. Beyond log-concavity, we also study the palindromicity, $γ$-positivity, and real-rootedness of the support enumerators. We provide several characterizations of palindromic support enumerators. In particular, we show that the palindromicity holds precisely when the polymatroid is a preorder polytope. We further show that these palindromic support enumerators are $γ$-positive, are the $h$-polynomials of simplicial polytopes, and are not real-rooted in general. Our results resolve several conjectures of Athanasiadis and Chapoton.",
+      "published": "2026-11-26",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.35815",
+      "url": "https://arxiv.org/abs/2611.35815",
+      "title": "The maximum adjacency spectral radius of unbalanced $\\mathcal K_r^-$-free signed graphs of prescribed size",
+      "authors": [
+        "Chuling Zhang",
+        "Xiying Yuan"
+      ],
+      "abstract": "Let $\\dot G=(G,σ)$ be a signed graph of order $n$, where each edge $e\\in E(G)$ is assigned a weight $σ(e)\\in\\{+1,-1\\}$. Let $A(\\dot G)$ denote its signed adjacency matrix and $λ_1(\\dot G)\\geq\\cdots\\geqλ_n(\\dot G)$ be its eigenvalues, counted with multiplicity. The largest eigenvalue $λ_1(\\dot G)$ is called the index of $\\dot G$ and its adjacency spectral radius is defined by $ρ(\\dot G)=\\max\\{λ_1(\\dot G),-λ_n(\\dot G)\\}$. Nosal (1970) proved a sharp spectral bound for $C_3$-free graphs with a prescribed number of edges and Nikiforov (2002) extended it to $K_r$-free graphs. Motivated by these results, we establish signed graph analogues by determining the maximum index among unbalanced $\\mathcal K_r^-$-free signed graphs of prescribed size $m$ and characterizing all index extremal graphs, where $\\mathcal K_r^-$ denotes the family of all unbalanced signed complete graphs of order $r$. For the adjacency spectral radius, we determine the maximum and the extremal graphs explicitly for $r=3$ and $m\\geq4$. For $r\\geq4$, we give explicit determinations when $3\\leq m\\leq\\binom{r}{2}$ or $m\\geq \\binom{2r-2}{2}+2$, and provide some characterizations in the intermediate range $\\binom{r}{2}<m<\\binom{2r-2}{2}+2$.",
+      "published": "2026-11-26",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2611.35763",
+      "url": "https://arxiv.org/abs/2611.35763",
+      "title": "Approximation of Multistage Stochastic Processes",
+      "authors": [
+        "Georg Ch. Pflug",
+        "Alois Pichler"
+      ],
+      "abstract": "Multistage stochastic optimization problems are driven by stochastic processes that model uncertain future outcomes. Because exact computation is practically intractable, the underlying process is replaced by a finite scenario tree, and the reliability of the resulting optimal decisions depends on how well the tree represents the original process. We measure the approximation quality by the nested distance - the natural multiperiod extension of the Wasserstein distance - which provides a rigorous bound on the suboptimality incurred when the true process is replaced by its tree approximation. We study two scenario tree constructions. For trees built by stage-wise optimal quantization, we determine the branching numbers that achieve a prescribed accuracy at minimal total scenario count. For randomly sampled trees, we derive an exponential concentration inequality for the nested distance via a union bound over a classical empirical-measure concentration result, and optimize the allocation of samples across stages. The two constructions are complementary: quantization is more scenario-efficient in low dimensions, random sampling in high dimensions, and each yields the correct scaling of the approximation error with the number of scenarios.",
+      "published": "2026-11-26",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2611.34095",
       "url": "https://arxiv.org/abs/2611.34095",
@@ -108,6 +497,23 @@
         "eess.SP",
         "math.ST",
         "stat.ML"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.35079",
+      "url": "https://arxiv.org/abs/2611.35079",
+      "title": "Capture of a diffusing lamb by three diffusing lions: hidden symmetry and an exact solution",
+      "authors": [
+        "Marco Biroli"
+      ],
+      "abstract": "The lamb and lions problem is a classical open problem from stochastic processes with potential applications percolating to any capture process. The statement of the problem is surprisingly simple. A lamb starting at $\\ell > 0$, represented by a one-dimensional diffusing random walker, is chased by a pride of $N$ lions starting at the origin, each lion is another independent one-dimensional diffusing random walker. If any lion touches the lamb the process terminates. The question is what is the late-time behavior of the survival probability $S(t)$ of the lamb? The answer is known for $N = 1, 2$ and the leading order is known for $N \\gg 1$, but a generic solution for arbitrary $N \\geq 3$ has eluded us for the past three decades. In this Letter, we show that the $N = 3$ problem has a hidden symmetry which allows us to provide a closed form solution for $N = 3$. We validate our results with simulations.",
+      "published": "2026-11-25",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math.PR"
       ],
       "tags": [
         "random walk"
