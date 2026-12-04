@@ -1,8 +1,636 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-11-30T14:25:23+00:00",
+  "generated_at": "2026-12-04T19:12:18+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2611.41075",
+      "url": "https://arxiv.org/abs/2611.41075",
+      "title": "Transience of overlapping balanced excited random walks in dimensions at least three",
+      "authors": [
+        "Shuo Qin"
+      ],
+      "abstract": "We study a walk on $\\mathbb{Z}^3$ whose first departure from each vertex is a simple random walk step in the $xy$-plane and whose later departures are simple random walk steps in the $yz$-plane. We prove that it is at distance $n^{1/2+o(1)}$ from the origin at time $n$, almost surely. The same escape rate holds for two further walks in dimensions three and four. Together with earlier results and applications of a trace criterion, this proves transience for all overlapping balanced excited random walks in dimensions at least three.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2611.41119",
+      "url": "https://arxiv.org/abs/2611.41119",
+      "title": "Transience of a balanced excited random walk with vertical motion on return visits",
+      "authors": [
+        "Yuval Peres",
+        "Shuo Qin"
+      ],
+      "abstract": "We prove that the balanced excited random walk $M(3,2,1)$ is transient, as conjectured by Benjamini, Kozma and Schapira. On its first departure from each vertex of $\\mathbb{Z}^3$, the walk takes a planar simple random walk step; on every later departure, it takes a symmetric vertical step. We also show that, almost surely, the range grows linearly in time up to logarithmic factors. These results extend to walks whose first departure is a planar simple random walk step with fixed probability $θ\\in(0,1]$ and a symmetric vertical step otherwise.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2611.41534",
+      "url": "https://arxiv.org/abs/2611.41534",
+      "title": "Random Walks on Vertex-Transitive Graphs with Moderate Growth",
+      "authors": [
+        "David Guo"
+      ],
+      "abstract": "We study the mixing time of the uniform lazy random walk on a finite vertex-transitive graph, in which the probability of staying put equals the probability of moving to any given adjacent vertex. Diaconis and Saloff-Coste showed that, for Cayley graphs of moderate growth, the mixing time of this walk is quadratic in the diameter of the graph. Their main tools were bounds on the return probability and on the spectral gap of the walk. We extend their result to vertex-transitive graphs of moderate growth.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk",
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2611.40728",
+      "url": "https://arxiv.org/abs/2611.40728",
+      "title": "Dimension spectra of escaping sets for one-dimensional random walks with a reflecting boundary",
+      "authors": [
+        "Johannes Jaerisch",
+        "Marc Kesseböhmer"
+      ],
+      "abstract": "We study the $\\mathbb{N}$-extension of a finite-branch uniformly expanding interval map, whose fibre coordinate evolves as a one-dimensional random walk reflected at the origin by Lindley reflection. For a prescribed escape rate $α$, we compare the infinitely often (i.o.) $α$-escaping set, whose fibre coordinate returns infinitely often to a bounded window around $αn$, with the uniformly $α$-escaping set, whose fibre coordinate never leaves such a window. We show that the Hausdorff dimension spectra of the i.o. and uniform escaping sets do not necessarily coincide. The strict-gain set, where the i.o. spectrum is strictly larger than the uniform one, is a finite union of intervals. The uniform spectrum is real analytic for positive escape rates, while the i.o. spectrum is real analytic away from the boundary points of the strict-gain set, where its phase transitions are characterized explicitly.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.DS",
+        "math-ph",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.00436",
+      "url": "https://arxiv.org/abs/2612.00436",
+      "title": "A central limit theorem for expected meeting times on Erdős-Rényi graphs",
+      "authors": [
+        "Thomas M. van Belle",
+        "Anton Klimovsky"
+      ],
+      "abstract": "We study the fluctuations, with respect to the random graph, of the expected meeting time $t^π_{\\rm meet}$ of two independent simple random walks started from stationarity on the Erdős-Rényi graph $G(n,p_n)$. The expectation is over the walks, with the graph fixed. Let $μ=np_n$. We prove a central limit theorem for $t^π_{\\rm meet}$ on the scale $σ_n=\\sqrt{2n}\\,(1-p_n)/μ$ throughout the regime $μ\\gg\\log n$, $\\limsup p_n<1$. In particular $t^π_{\\rm meet}=n(1+o(1))$ with high probability. The proof writes $t^π_{\\rm meet}$ exactly through the resolvent of the product chain killed on the diagonal. Removing the stationary rank-one mode by the Sherman-Morrison formula leaves the inverse participation ratio ${\\rm IPR}=\\|π\\|_2^{-2}$ as the leading term. The ${\\rm IPR}$ satisfies the same central limit theorem. Its linearisation has an exact variance formula, and its dominant component is a degenerate quadratic form indexed by the triangular graph. The difference $t^π_{\\rm meet}-{\\rm IPR}$ has mean of order $n/μ$, which exceeds $σ_n$, but fluctuations are $o(σ_n)$.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk",
+        "random graph"
+      ]
+    },
+    {
+      "id": "2611.41244",
+      "url": "https://arxiv.org/abs/2611.41244",
+      "title": "MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs",
+      "authors": [
+        "Maryam Rahmani",
+        "Claire Guilloteau",
+        "Esteban Bautista"
+      ],
+      "abstract": "Anomaly detection in temporal graphs is an important challenge with numerous applications. In recent years, a large number of methods for detecting edge, node, and graph-level anomalies have been developed. Yet, most methods target anomalies that manifest at individual timestamps, overlooking window-level anomalies: anomalies that may arise from an abnormal temporal ordering of graph snapshots. While some tensor-based methods have been proposed for detecting abnormal windows, existing solutions struggle with the sparsity of real-world temporal graphs and neglect the nodal attributes. To address these limitations, this work introduces MuTGN, a novel tensor-based autoencoder architecture for window anomaly detection in attributed temporal graphs. MuTGN leverages multilinear algebra to map entire windows of an attributed temporal graph into a compact latent core tensor from which both the evolving graph topology and time-varying node attributes can be reconstructed. Anomalies are then detected by training MuTGN on normal data and identifying windows with high reconstruction errors. In particular, MuTGN is (a) \\emph{temporally and structurally aware}: it can assess whether any segment of an attributed temporal graph is dynamically and/or topologically abnormal; (b) \\emph{aggregation-free}: it is designed to operate directly on highly sparse temporal graphs without requiring time aggregates to densify graph snapshots; (c) \\emph{efficient}: for a window containing $N$ nodes, $K$ timestamps, $M_A$ observed time-stamped edges, and $M_X$ observed time-node feature vectors, its inference time complexity is $\\mathcal{O}(K + N + M_A + M_X)$; and (d) \\emph{effective}: it significantly outperforms state-of-the-art alternatives in detecting a broad range of injected anomalies and successfully detects a real-world Internet outage.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.SI"
+      ],
+      "tags": [
+        "evolving graph",
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2611.40927",
+      "url": "https://arxiv.org/abs/2611.40927",
+      "title": "Nordhaus-Gaddum type inequalities for Laplacian eigenvalues of connected graphs and its complement",
+      "authors": [
+        "Qi Chen",
+        "Ji-Ming Guo",
+        "Zhiwen Wang"
+      ],
+      "abstract": "For a graph $G$ of order $n$, let $α(G)$ denote its algebraic connectivity and $\\bar{G}$ its complement. Einollahzadeh and Karkhaneei [Journal of Combinatorial Theory, Series B, 2021] and Afshari [Journal of Graph Theory, 2023] used different methods to prove that $α(G)+α(\\bar{G})\\geq1$ for $n\\geq2$. We first strengthen this bound and settle a conjecture of Barrett et al. [Linear Algebra and its Applications, 2022]. If $n\\geq4$ and both $G$ and $\\bar{G}$ are connected, then $α(G)+α(\\bar{G})\\geq n+a_n-c_n$, where $a_n$ and $c_n$ are the smallest and largest roots of $x^3-(n+2)x^2+(3n-2)x-n$, respectively. The lower bound exceeds $1.38$ for $n\\geq6$. Equality holds if and only if $G$ or $\\bar{G}$ is isomorphic to a graph $\\mathcal{D}(H)$ obtained from an arbitrary graph $H$ of order $n-3$ by adding a disjoint path $rsq$ and joining $r$ to every vertex of $H$. Next, under the same conditions, we prove $μ_1(G)μ_1(\\bar{G})\\leq c_n(n-a_n)$, where $μ_1(G)$ denotes the Laplacian spectral radius of $G$. The equality cases are the same as for the sum bound. This sharpens the upper bound $n(n-1)$ proved for arbitrary graphs by Chen et al. [The Electronic Journal of Combinatorics, 2025]. Finally, as an application of our sum bound, we prove that every nonstar tree $T$ of order $n\\geq4$ with maximum degree $Δ$ satisfies $α(\\bar{T})\\geq n+a_n-c_n-\\min\\{\\frac{Δ-(3\\sqrt{2}-4)}{n-1},a_{2n-2-Δ}\\}$. Equality holds if and only if $T\\cong\\mathcal{D}((n-3)K_1)$. This refines the lower bound $n-c_n$ of Jiang et al. [Discrete Dynamics in Nature and Society, 2015].",
+      "published": "2026-11-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "Laplacian eigenvalue"
+      ]
+    },
+    {
+      "id": "2611.40522",
+      "url": "https://arxiv.org/abs/2611.40522",
+      "title": "Lowerbound for Minimum Spanning Tree",
+      "authors": [
+        "Reza Zadeh"
+      ],
+      "abstract": "We give the first nontrivial lower bound for the Minimum Spanning Tree problem: every MST algorithm must make 1.641m weight comparisons in the worst case, on a graph with m edges. We also improve the best known upper bound, thereby tightening the gap between the best known lower and upper bounds. For every sufficiently large $m$, some connected simple graph with $m$ edges requires more than $1.641m$ edge-weight comparisons in the deterministic worst case, even with unlimited preprocessing of the topology. Among the hard instances is a family of 3-vertex-connected, 5-regular graphs of unbounded girth. They have fewer than $2^{0.9710m}$ spanning trees. Our proof counts the cut hierarchies recoverable from the output tree and the decision-tree leaves required within each hierarchy. Furthermore, we give a deterministic MST algorithm that uses fewer than $5.824m$ comparisons in the worst case. This improves on the recent results showing MST is computable in deterministic O(m) time, and tightens the gap.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.DS",
+        "cs.CC"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2611.40989",
+      "url": "https://arxiv.org/abs/2611.40989",
+      "title": "Temporal Graph Learning for Forecasting Invoice-Network Liquidity Exposure: An Explainable Machine Learning Framework Using Real-World SME Receivables",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "abstract": "Building on prior structural analysis of temporal trade-credit networks (Madugula et al., 2026; arXiv:2611.28876), this study tests whether cutoff-specific relational features and temporal graph embeddings improve out-of-sample forecasts of recorded invoice issuance and contractual maturity exposure. \"Liquidity exposure\" denotes recorded contractual face-value and maturity schedules rather than cash receipts, unpaid balances, default probability, or realized liquidity shortfall. The audited ledger holds 749,952 analytical invoices (2012-2023) across 75,343 firms totaling EUR 99.705 billion, excluding 1,240 2024 bridge records (Esteva de la Rosa, 2026); monthly cutoffs yield 621,585 active-firm rows across 131 origins. We benchmark zero, naive, historical-rate, OLS, Ridge, random forest, histogram boosting, XGBoost, and LightGBM tabular models against directed graph features, prior-year static embeddings, and past-only Procrustes-aligned rolling node2vec embeddings under identical XGBoost settings. Five held-out years (2019-2023) use horizon-purged expanding training (capped at 5,000 sampled rows/fold due to memory limits; all 606,641 test rows retained) and pre-test residual calibration. For newly issued 30-day debtor maturity exposure, pooled $log(1+y)$ MAE is 1.767 for rolling XGBoost vs. 1.606 for tabular XGBoost; equal-date temporal-minus-tabular contrast is 0.056 (95% block CI [-0.014, 0.132]; Holm $p = 0.262$). Adding rolling embeddings to directed graph features worsens accuracy (0.018; 95% CI [0.004, 0.030]; Holm $p = 0.027$), while rolling-vs-static is inconclusive ($p = 0.616$). Zero baseline log-MAE is lowest (1.391), and rolling $R^2$ is 0.0034. Held-out TreeSHAP (2,500 rows) attributes 67.24% of raw $log(1+y)$ output to own histories/booked maturities, 23.51% to directed graph features, and 9.24% to rolling embeddings, yielding a negative benchmark for invoice structure.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "cs.SI"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2611.41081",
+      "url": "https://arxiv.org/abs/2611.41081",
+      "title": "$k$'s a crowd: Reconfiguring independent sets in temporal graphs",
+      "authors": [
+        "Duncan Adamson"
+      ],
+      "abstract": "In \\textsc{Temporal Independent Set Reconfiguration}, we seek the maximum number of tokens that can occupy distinct, pairwise non-adjacent vertices in every snapshot of a temporal graph. To obtain the next set, each token may stay in place or slide along one edge of the current snapshot. In this paper, we show that we can find, in $O(nT)$ time, a maximum reconfigurable sequence on temporal path graphs of $n$ vertices. Further, we provide a new hardness bound, showing that deciding whether a reconfigurable sequence of size $k$ exists is NP-complete even when the underlying graph is a tree of depth two.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2611.41602",
+      "url": "https://arxiv.org/abs/2611.41602",
+      "title": "Space-Optimal Spanning Tree Algorithms in Bounded-Deletion Streams",
+      "authors": [
+        "Tsun-Ming Cheung",
+        "Yu Hsiang",
+        "Shang-En Huang",
+        "Peng-Ting Lin",
+        "Meng-Tsung Tsai"
+      ],
+      "abstract": "We determine the optimal single-pass space complexity of computing a spanning forest of an $n$-vertex simple graph in a stream of edge insertions and at most $k$ deletions. For $1\\le k\\le n^2$ and any fixed failure probability $0<δ\\le 1/3$, the optimal randomized space is $Θ_δ(n\\log n\\,\\log^2(2k))$ bits. For every fixed $c>0$, our upper and lower bounds match throughout the range $n^{-c}\\leδ\\le 1/3$. At $δ=n^{-c}$, the optimal space is $Θ_c\\!\\left(n\\log^2 n\\,\\log\\!\\left(1+\\frac{k}{\\log n}\\right)\\right)$ bits. We also give a dynamic data structure with polylogarithmic worst-case update time and $O(\\log n/\\log\\log n)$ worst-case connectivity query time. For every oblivious update sequence with at most $k$ deletions, the probability that it maintains a spanning forest of the current graph after every update is at least $1-n^{-c}$. For the deterministic setting, we prove that for every $k\\ge 1$, the optimal streaming space is $Θ\\!\\left(\\min\\!\\left\\{n^2, nk\\log\\!\\left(1+\\frac{n}{k}\\right)\\right\\}\\right)$ bits. The matching upper bound is achieved by maintaining a sparse edge-connectivity certificate. These results also provide a basis for space-efficient algorithms in the bounded-deletion model for edge- and vertex-connectivity certificates, bipartiteness testing, maximum-leaf spanning-tree sparsification, and approximate minimum spanning trees. These applications build on reductions to spanning-tree or edge-maximal spanning-forest computation, with appropriate control of the deletion bounds and failure probabilities of the resulting subroutines.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.00421",
+      "url": "https://arxiv.org/abs/2612.00421",
+      "title": "Sets in General Position in Binomial Random Graphs",
+      "authors": [
+        "Austin Eide",
+        "Pawel Pralat"
+      ],
+      "abstract": "For a graph $G = (V,E)$, a subset $S \\subseteq V$ is in general position if no three vertices in $S$ lie on a common shortest path in $G$. The general position number $\\mathrm{gp}(G)$ is the size of a largest general position set in $G$. We study the general position number of the Erdős--Rényi random graph $\\mathcal{G}(n,p)$ in the regime $d = d(n) = (n-1)p \\ge n^{\\varepsilon}$ and $d \\le (1-\\varepsilon)n$ for some fixed, arbitrarily small $\\varepsilon>0$. When $d \\geq n^{1/3 + \\varepsilon}$, we show that $\\mathrm{gp}(\\mathcal{G}(n,p))$ is asymptotic to the larger of $α(\\mathcal{G}(n,p))$ and $ω(\\mathcal{G}(n,p))$ with high probability (w.h.p.), where $α(\\cdot)$ and $ω(\\cdot)$ denote the independence and clique numbers, respectively. For $d \\leq n^{1/3 - \\varepsilon}$, we determine $\\mathrm{gp}(\\mathcal{G}(n,p))$ up to a constant factor w.h.p., excluding cases where $d$ is very close to $n^{1/(2k+1)}$ for some integer $k \\geq 2$. These results reveal a non-monotone dependence of the general position number on the edge density.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2611.41115",
+      "url": "https://arxiv.org/abs/2611.41115",
+      "title": "The Asymptotically Sharp logarithmic Sobolev Constant for the All-Transvection Walk on $\\mathrm{GL}_n(\\mathbb F_2)$",
+      "authors": [
+        "Xumin Wang"
+      ],
+      "abstract": "Let $T_n$ be the conjugacy class in $\\GL_n(\\mathbb F_2)$ consisting of all nontrivial transvections. This paper studies the logarithmic Sobolev constant of the random walk whose transition distribution is the uniform probability measure on $T_n$. Using column-wise conditional entropy decomposition, the optimal logarithmic Sobolev constant of the loopless complete graph, Hahn--Banach extension, transvection connections between conditional slices, and averaging over left and right translations, we prove that \\[ C_{\\mathrm{LS}}(n)=n^2\\log 2+O(1). \\]",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR",
+        "math.OA"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.41378",
+      "url": "https://arxiv.org/abs/2611.41378",
+      "title": "Graph-Theoretic Approaches to Coding Bounds via Coset Graphs",
+      "authors": [
+        "Zicheng Ye"
+      ],
+      "abstract": "Coset graphs provide a natural connection between linear codes and graph theory. In this paper, we investigate the results from the coset graph, and use spectral, structural, and probabilistic properties of coset graphs to derive relationships and bounds for the structure of linear codes and their duals. We develop bounds based on closed walks, non-backtracking walks, exponential kernels, Cheeger inequalities and random walks. We further extend the framework to $q$-ary codes and recover the $q$-ary first MRRW bound. Finally, we introduce a quotient Gilbert graph, leading to refinements of the Gilbert-Varshamov bound. Overall, the coset-graph viewpoint provides a unified graph-theoretic framework for studying the parameters of codes.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.IT",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.40263",
+      "url": "https://arxiv.org/abs/2611.40263",
+      "title": "Asymptotic Variance and Quantitative Central Limit Theorem for Underdamped Langevin Dynamics on Riemannian Manifolds",
+      "authors": [
+        "Xuda Ye",
+        "Yuliang Wang",
+        "Zhihan Zhang"
+      ],
+      "abstract": "For the underdamped Langevin dynamics with the damping rate $γ$ on a complete Riemannian manifold, we study the convergence of the time averages of test functions of the position. We assume a Poincaré inequality with the constant $m$ and a lower bound $-K$ of the sum of the Ricci curvature and the Hessian of the potential, and we prove the following results. First, the semigroup decays in $L^2$ with a rate $λ$, which satisfies \\begin{equation*} λ\\geqslant \\frac{mγ}{γ^2 + 2 \\sqrt{\\frac{\\sqrt5 - 1}{2}} γ\\sqrt m + \\frac{3 + \\sqrt5}{2} m + K}. \\end{equation*} Second, we define the normalized variance $\\mathbb V(γ)$ as the largest ratio of the asymptotic variance to the variance of the test function. The normalized variance bounds the mean-square error of the time averages, and we bound $\\mathbb V(γ)$ from below and from above. Third, the mixing time $t_{\\mathrm{mix}}(γ)$ of the dynamics is equivalent to $\\mathbb V(γ) + γ^{-1}$ up to universal constants. Finally, we establish a quantitative central limit theorem: the Wasserstein-1 distance between the law of the normalized time average and its Gaussian limit decays at the rate $t^{-\\frac12}$ in the time $t$.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Ricci curvature",
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2611.40956",
+      "url": "https://arxiv.org/abs/2611.40956",
+      "title": "Real-rootedness of dual Chow polynomials of paving matroids",
+      "authors": [
+        "Yanxin Liu",
+        "Lijie Wang",
+        "Qiqi Xiao"
+      ],
+      "abstract": "We prove that the dual Chow polynomial and the dual right augmented Chow polynomial of every finite paving matroid have only negative real zeros. Moreover, the dual Chow polynomial interlaces the dual right augmented Chow polynomial. This confirms the conjectures of Caiolo, Ferroni, and Hoster for paving matroids.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.41094",
+      "url": "https://arxiv.org/abs/2611.41094",
+      "title": "Prime Partitions of Matroids and Matroid Covering Games",
+      "authors": [
+        "Pengfei Liu Han Xiao Qizhi Fang"
+      ],
+      "abstract": "We give a polynomial time algorithm for computing the prime partition of a matroid and its order at a given rational parameter. The algorithm finds a family of weighted bases and constructs its exchange graph. The strongly connected components give the variable blocks, and reachability gives their order. We apply the algorithm at the fractional covering number to the matroid covering game. The partition characterizes the core when it is nonempty and gives the optimal allocations of the first linear program for the nucleolus. The levels of the order then determine the nucleolus, including when the core is empty.",
+      "published": "2026-11-30",
+      "categories": [
+        "cs.GT",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.41289",
+      "url": "https://arxiv.org/abs/2611.41289",
+      "title": "Information cohomology of matroid structures with logarithmic coefficients: minimal resolutions and top-degree concentration",
+      "authors": [
+        "Vladimir A. Lazovskiy",
+        "Victor B. Kazantsev",
+        "Sergey V. Stasenko"
+      ],
+      "abstract": "The information cohomology of Baudot--Bennequin and Vigneaux assigns to a finite unital conditional semilattice $S$ (observables with joint measurements) and a coefficient module $F$ the groups $H^n(S,F)=\\Ext^n(\\R_S,F)$, $n\\ge0$, where $\\R_S$ is the trivial module. Using incidence algebras of finite posets, we construct projective resolutions of $\\R_S$ by transfer from a simplex and minimize them. For the lattice of flats of a simple matroid of rank $r\\ge2$ this algebra and $\\R_S$ are Koszul, and the Betti numbers of $\\R_S$ are Möbius invariants of restrictions of the matroid. For the modules $\\LL^{(m)}$, $m\\ge1$, of degree $m$ polynomials in formal logarithms, $H^n(S,\\LL^{(m)})$ vanishes for $n\\ne r$, except for a line in degree one when $m=1$; we give two formulas for the top dimension. The key step is a lemma on complements in geometric lattices, extending a theorem of Wachs and Walker. For the Boolean lattice we describe the dual of the top group by essential monomials, with standard monomial bases and the symmetric group action. As an illustration, self-informations identify the top group with $m$-th moments modulo local ones; among classes with functional coefficients, these modules detect at most the entropy class and classes of top degree.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.CO",
+        "cs.IT",
+        "math.AC"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.00214",
+      "url": "https://arxiv.org/abs/2612.00214",
+      "title": "Intrinsic Gaussian fields and exact nonparametric regression on metric graphs",
+      "authors": [
+        "David Bolin",
+        "Joao Cordeiro",
+        "Alexandre Simas",
+        "Jonas Wallin"
+      ],
+      "abstract": "We study intrinsic Gaussian fields on compact metric graphs, defined as solutions to $\\mathcal{L}^{α/2}u=\\mathcal{W}$, where $\\mathcal L$ is the negative Kirchhoff-Laplacian and $\\mathcal{W}$ is Gaussian white noise. Because $\\mathcal L$ has constants as its kernel, the equation is formulated on the Hilbert quotient $L^2(Γ)/\\operatorname{span}\\{\\mathbf 1\\}$, with Gaussian white noise projected onto the positive spectral subspace. For every $α>1/2$ we establish existence and uniqueness modulo spatial constants, sample-path regularity, Hölder continuity, and spectral representations. When $α=1$, pinning at a vertex yields the Dirichlet Gaussian free field. The pinned field decomposes into independent edgewise Brownian bridges and a finite-dimensional piecewise-linear Gaussian field. The latter carries all vertex values, and the precision of its unpinned vertex vector is the corresponding principal submatrix of the weighted metric graph Laplacian; the full singular weighted Laplacian is thereby identified as the intrinsic precision. Leveraging this and considering also the case $α=2$, we derive exact nonparametric regression methods with first and second-order derivative penalties. These two cases of intrinsic field allow for an exact regression without resorting to approximations. In both cases, the estimator is computed from a sparse finite-dimensional system without spatial discretization error. Numerical experiments and a road-network application illustrate the resulting statistical and computational properties.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR",
+        "stat.CO",
+        "stat.ME"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.00571",
+      "url": "https://arxiv.org/abs/2612.00571",
+      "title": "An improved bound for Bilu--Linial graph signings in deterministic polynomial time",
+      "authors": [
+        "Jonatan Beiruty"
+      ],
+      "abstract": "We give a deterministic polynomial-time algorithm that finds an edge signing of any finite simple $n$-vertex graph of maximum degree at most $d\\ge 3$ whose signed adjacency matrix has operator norm strictly less than $\\sqrt{5(d-1)}\\approx 2.23607\\sqrt{d-1}$. This improves the best known universal upper bound for two-sided graph signing. The algorithm chooses each sign from a weighted sum of earlier signs and makes $O(n)$ vertex updates. It uses $O(n^4)$ arithmetic operations on rational numbers of polynomial bit length.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2611.41078",
+      "url": "https://arxiv.org/abs/2611.41078",
+      "title": "Wall-to-wall heat transport by stochastic velocity fields",
+      "authors": [
+        "Franco Flandoli",
+        "Theresa Lange",
+        "Camilla Nobili"
+      ],
+      "abstract": "Inspired by the wall-to-wall optimal transport problem of Hassanzadeh, Chini and Doering (Journal of Fluid Mechanics, 2014), we study heat transport between two isothermal plates by an incompressible velocity field modelled as a transport noise: white in time, coloured in space, and acting on the temperature in the Stratonovich sense. The temperature is treated as a passive scalar, and no momentum equation is imposed on the velocity. Passing to the Itô formulation, the mean temperature solves a deterministic diffusion equation in which the noise induces an additional, spatially inhomogeneous diffusion, and the Nusselt number Nu is expressed directly in terms of the vertical covariance of the velocity field. We prove a general upper bound on the Nu in terms of this covariance near the walls, valid for every admissible noise. The no-slip boundary conditions and incompressibility force the vertical covariance to decay polynomially at the plates. When the intensity of the noise is measured by a covariance budget $Pe^2$ and its correlation structure does not depend on Pe, this decay yields $Nu\\lesssim Pe^{2/3}$, and $Nu\\lesssim Pe^{1/2}$ when vertical and horizontal velocity components are uncorrelated. We will show that this scaling is in fact sharp. Deterministic flows under an energy budget can achieve $Nu\\sim Pe$, while the exponent $2/3$ is the optimal one under an enstrophy budget (Doering, Tobasco, CPAM, 2019). Transport noise thus reaches this exponent from a budget of energy type, the derivative control entering only through the behaviour of the noise at the walls, and the mechanism is the diffusive structure of the Itô-Stratonovich corrector. The present setting in which the velocity is prescribed, is a first step towards stochastic convection in which the noise is coupled to the temperature through buoyancy.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.AP"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2611.41211",
+      "url": "https://arxiv.org/abs/2611.41211",
+      "title": "A simple proof of the Slicing Theorem via Gaussian transport",
+      "authors": [
+        "Christian Kipp",
+        "Emanuel Milman"
+      ],
+      "abstract": "We give a simple short proof of Bourgain's Slicing Problem, resolved by Klartag and Lehec, by using optimal transport from the Gaussian measure. Our argument yields the (non-sharp) explicit bound $L_μ< 1$ for the isotropic constant of any even log-concave measure $μ$, and $L_K < \\sqrt{2}/e$ for any convex body $K$. The proof is entirely self-contained, and does not use any tools from asymptotic geometric analysis such as (reverse) Blaschke-Santaló, (reverse) Brunn-Minkowski, the equivalence to small-ball estimates, a reduction from Thin-Shell, nor the existence of the moment map, Eldan's Stochastic Localization or Klartag's refined Lichnerowicz estimate. The idea is the same recurring theme as in the recent proofs of the sharp thin-shell estimate and the log-Brunn-Minkowski conjecture - all the information is already contained in the second derivative of the change-of-variables formula of optimal transport. While the resolutions of the latter two problems used the moment-map method, the idea to use a source Gaussian measure is borrowed from OpenAI's recent solution of the strong Slicing Problem, which is based on much more convoluted arguments and computations.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.FA",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.00524",
+      "url": "https://arxiv.org/abs/2612.00524",
+      "title": "Optimal nonuniform Berry-Esseen bound with sharp weak dependence",
+      "authors": [
+        "Moritz Jirak"
+      ],
+      "abstract": "For a sequence of stationary random variables, subject only to mild weak dependence conditions, we obtain a nonuniform Berry-Esseen with rate $n^{-1/2}$ and optimal moment to weight relation $x \\mapsto 1+|x|^p$. The weak dependence constraint in terms of the decay $\\ad = 1/2$ is sharp, as we demonstrate by lower bounds. Here, unlike to earlier results in the literature, it is shown that this obstruction cannot be removed by a different variance scaling. The proof combines rather old with more recent ideas. Using dyadic chaining, we first derive a sharp analogue for the Wasserstein distance $W_1$. Using Mattner's convolution inequality, we then control the Kolmogorov distance in terms of our Wasserstein bound, which requires careful preparation. To this end, we employ a randomized concentration approach, in the spirit of Chen and Shao. The non-uniform bound then exploits ideas that go back at least to Ul'yanov and Senatov. The author developed all concepts and ideas for the upper bounds, with AI assistance for the computations. The lower bounds were largely derived by AI with input from the author. AI was also used to check spelling, assist with writing, and assess the correctness of the proofs.",
+      "published": "2026-11-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2611.39653",
+      "url": "https://arxiv.org/abs/2611.39653",
+      "title": "Extremal Behaviour and Geometry of Surviving Rays in Killed Branching Random Walks with Heavy-Tailed Displacements",
+      "authors": [
+        "Ramkrishna Jyoti Samanta",
+        "Rishideep Roy"
+      ],
+      "abstract": "For branching random walks with heavy-tailed displacements, extremal behaviour is typically determined by a single large jump, with little dependence on its timing. We consider a branching random walk on a supercritical Galton--Watson tree with killing below the superlinear barrier $b_n=a(n/m)$, where $a$ is the inverse-tail scale of the displacement law. While earlier work identified the survival regime, here we investigate how the timings and sizes of successive large jumps determine the extremal behaviour of the alive population and surviving rays. The cost of producing successive large jumps gives rise to two critical quantities $q<Q$, the roots of $r^2-mr+m=0$. A uniform restriction on successive new maxima times gives upper bounds on extremal growth. For the matching lower bounds, we introduce barrier horizons and deficits, and develop a special-chain argument to show that every surviving ray contains infinitely many new maxima edges with bounded deficits. These provide suitable starting configurations for constructing accelerating genealogies. Almost surely on survival, for $m>4$, the cloud and burst speeds on the inverse-tail scale coincide and equal $$ γ(m)=\\frac{1+\\sqrt{1-4/m}}{2}=\\frac{Q}{m}, $$ whereas the sustainable speed equals $1/4$. As a corollary, we obtain the corresponding results for the branching random walk without killing. We further establish almost sure convergence of the normalized alive maximum, determine the exponential growth rate $γ(m)$ of the alive population, and obtain a Gumbel limit for the alive maximum with a random centering. Our assumptions cover regularly varying and a class of log-Weibull right tails",
+      "published": "2026-11-29",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.40113",
+      "url": "https://arxiv.org/abs/2611.40113",
+      "title": "Hitting times of non-reversible Markov chains via the singular value decomposition",
+      "authors": [
+        "Thomas M. van Belle",
+        "Anton Klimovsky"
+      ],
+      "abstract": "We develop a singular value approach to hitting times for finite non-reversible Markov chains. For an irreducible chain with transition matrix $P$, generator $L=I-P$ and stationary distribution $π$, we write the generalised inverse formula for the hitting times $H_{ij}$ in the singular values and singular vectors of $L$. This gives an exact bilinear expansion in the left and right singular vector bases. It needs no reversibility, normality or diagonalisability, it reduces to the Lovász spectral formula in the reversible case, and its truncation to the slow singular modes has an error that involves no eigenvector condition number. For simple random walk on the directed Erdős-Rényi graph with $\\log(n)\\ll d=np_n$, we prove laws of large numbers with explicit exponential error bounds: Kemeny's constant satisfies $H^i=n(1+o(1))$, and $π_jH_{ij}=1+o(1)$ uniformly over ordered pairs $i\\neq j$. If $d\\geq n^δ$ for some $δ>0$, then $H^i=n-2+o(1)$ in probability. If $\\limsup_n p_n<1$, the empirical distribution of the centred singular values $\\sqrt{2d/(1-p_n)}\\,(σ_k(L)-1)$ converges weakly in probability to the Wigner semicircle law. Although the generator is non-normal and has a complex spectrum, the leading fluctuations of $L^tL-I$ are governed by the Hermitian part of the centred transition matrix, giving rise to the semicircle law.",
+      "published": "2026-11-29",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2611.39257",
+      "url": "https://arxiv.org/abs/2611.39257",
+      "title": "Exponential Family Random Graph Models with Endogenous Vertex Sets",
+      "authors": [
+        "Carter T. Butts"
+      ],
+      "abstract": "Standard exponential family random graph models (ERGMs) parameterize graph structure conditional on the vertex set. In many systems of interest, however, both vertex and edge structure emerge endogenously from a single generative process. Here, we provide a framework for ERGMs with endogenous vertex sets (V-ERGMs), where the entire graph structure is jointly parameterized. This framework allows for vertex heterogeneity, and does not require that the risk set of potential vertices be specified. A simulation strategy for V-ERGMs is presented, as well as a strategy for parametric inference based on contrastive divergence. An illustrative application to emergent multiorganizational networks shows how V-ERGMs can be used in settings for which neither relational structure nor the entities involved can be fixed in advance.",
+      "published": "2026-11-29",
+      "categories": [
+        "stat.ME",
+        "cs.SI"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2611.39409",
+      "url": "https://arxiv.org/abs/2611.39409",
+      "title": "On the Failure of Unimodality and Top-heaviness for Matroid Quotient Counts",
+      "authors": [
+        "Cooper Kofron"
+      ],
+      "abstract": "In this paper, we construct realizable matroids with arbitrarily many peaks in their quotient counts, and matroids for which these counts violate top-heaviness. Failure of top-heaviness in particular resolves a question of Huh. This provides evidence and counterevidence towards a philosophy of Jayden Wang relating the quotient poset of a matroid $M$ with its lattice of flats.",
+      "published": "2026-11-29",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.40043",
+      "url": "https://arxiv.org/abs/2611.40043",
+      "title": "From Affine Transformations to Orthogonal Orbits: A Radon-CDT Metric on Affine Classes",
+      "authors": [
+        "Christos Sonis",
+        "Jonas Bresch",
+        "Gitta Kutyniok"
+      ],
+      "abstract": "Normalized Radon cumulative distribution transforms (NR-CDTs) provide affine-invariant image features, but aggregation over projection directions can assign identical features to distinct affine classes. We ensure injectivity by whitening each measure and representing its Radon-CDT through its orthogonal orbit. For planar probability measures with finite second moments and positive definite covariance, we prove that these orbits characterize affine equivalence. Optimal orthogonal alignment then defines a sliced Wasserstein metric on affine classes, yielding separation margins and perturbation guarantees for finite template families. Numerical experiments demonstrate improved nearest-neighbor classification, comparable accuracy with about half as many projection angles, and accurate recovery of affine transformations.",
+      "published": "2026-11-29",
+      "categories": [
+        "math.OC",
+        "math.NA",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein metric"
+      ]
+    },
+    {
+      "id": "2611.38801",
+      "url": "https://arxiv.org/abs/2611.38801",
+      "title": "The $A_α$-spectral radius for a matching-k-cover in a graph",
+      "authors": [
+        "Quanru Pan",
+        "Sizhong Zhou"
+      ],
+      "abstract": "Let $G$ be a graph with vertex set $V(G)$ and edge set $E(G)$. For $α\\in[0,1]$, Nikiforov [Appl. Anal. Discrete Math. 11 (2017) 81--107] defined the $A_α$-matrix of $G$ as $A_α(G)=αD(G)+(1-α)A(G)$, where $D(G)$ and $A(G)$ respectively denote the degree diagonal matrix and the adjacency matrix of $G$. The largest eigenvalue of $A_α(G)$ is said to be the $A_α$-spectral radius of $G$, and written as $ρ_α(G)$. A set of independent edges in $G$ is called a matching. A matching-$k$-cover in $G$ is a collection of $k$ matchings whose union covers $V(G)$. Ait Ferhat et al. [Math. Program. 203 (2024) 271--284] proved that a connected graph $G$ contains a matching-$k$-cover if and only if $|S|\\leq k|N_G(S)|$ for each independent subset $S$ of $V(G)$, where $k\\geq2$ is an integer. Utilizing the above result, Shang, Zhang and Wang [Discrete Appl. Math. 398 (2027) 498--505] obtained a sufficient condition based on the adjacency spectral radius for a connected graph to possess a matching-$k$-cover for $k\\geq2$. In this paper, we propose a tight sufficient condition in terms of the $A_α$-spectral radius to guarantee the existence of a matching-$k$-cover in a connected graph for $k\\geq2$, which generalizes Shang, Zhang and Wang's result. As a corollary, we also present a signless Laplacian spectral radius condition for a connected graph to contain a matching-$k$-cover for $k\\geq2$.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2611.38507",
+      "url": "https://arxiv.org/abs/2611.38507",
+      "title": "A Faber--Krahn theorem for distance graphs on the integers",
+      "authors": [
+        "Suil O"
+      ],
+      "abstract": "Let $D$ be a finite set of positive integers with $|D|\\ge2$ and $\\gcd(D)=1$, let $ω_k>0$ for $k\\in D$, and consider the random walk on $\\mathbb{Z}$ whose steps $\\pm k$ ($k\\in D$) have probabilities proportional to $ω_k$. For a set $S\\subseteq\\mathbb{Z}$ that is bounded below and contains a half-line, the nonnegative function that vanishes off $S$, is harmonic on $S$ and differs from the identity by a bounded function satisfies $h_S(i)=i+β(S)+o(1)$ as $i\\to\\infty$; we call $β(S)$ the offset of $S$. In this paper, we prove that among the sets that contain $[N,\\infty)$ and have a prescribed number of elements below $N$, the half-line has the largest offset, uniquely and with an explicit gap. We apply this to the weighted distance graph $G(\\mathbb{Z},ω)$, in which $i$ and $j$ are joined by an edge of weight $ω_{|i-j|}$ whenever $|i-j|\\in D$. For every sufficiently large $m$, the block $\\{0,1,\\dots,m-1\\}$ is, up to translation, the unique $m$-element set whose induced subgraph has the largest spectral radius, or equivalently the smallest first Dirichlet eigenvalue; this is a Faber--Krahn theorem for $G(\\mathbb{Z},ω)$. For the unweighted distance graphs with $D=\\{2,3\\}$, $\\{2,3,4\\}$ and $\\{3,4,5\\}$, a computer-assisted proof shows that the block is extremal for every $m\\ge7$, $8$ and $10$, respectively, uniquely except for $D=\\{3,4,5\\}$ and $m=10$, where one other set, up to reflection, induces an isomorphic graph.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2611.39161",
+      "url": "https://arxiv.org/abs/2611.39161",
+      "title": "Quality, Stability, and Selection: Testing the Criteria Used to Evaluate Overlapping Community Detection",
+      "authors": [
+        "Gabriel H. Pizzorno"
+      ],
+      "abstract": "Methods for detecting overlapping communities return covers, in which communities may share members. They are evaluated by three criteria: quality measures, which score a cover without a reference; stability, the agreement amongst covers from repeated runs; and accuracy against a reference cover. The methods have been tested at length, but the criteria far less so. This paper tests all three on benchmark graphs whose correct cover is known. Four quality measures were scored on the known cover and on versions degraded by merging communities, splitting them, or reassigning members at random. None could reliably rank covers of different granularity. For some methods, stability tracked accuracy while the communities remained detectable. After detection failed, it could remain high, because a method that finds nothing can return the same structureless cover on every run. Accuracy depended on the selection protocol, the rule that reduces a method's many runs to one score per graph. On the same runs, the protocol alone could decide which of two methods scored higher. Without a reference cover, agreement amongst quality measures has been taken as evidence of a good result. The tests show that such agreement is not independent evidence, and that adding stability does not make it so. Quality measures and stability both respond to the shape of a cover, and can agree for reasons unrelated to its correctness. Four safeguards are proposed. A quality measure should be validated against a trusted reference cover before adoption, and the four tested here should not be used to compare covers of different granularity. Stability should be reported only with a description of the cover's shape, and methods should be compared under a single selection protocol.",
+      "published": "2026-11-28",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "tags": [
+        "community detection"
+      ]
+    },
+    {
+      "id": "2611.39094",
+      "url": "https://arxiv.org/abs/2611.39094",
+      "title": "Matroid minors: $M(K_4), U_{d,2d}, F_7$ and $F_7^*$",
+      "authors": [
+        "Jorge L. Ramírez Alfonsín",
+        "Dumitru I. Stamate"
+      ],
+      "abstract": "In this paper, we present necessary and sufficient conditions for a matroid to be $M(K_4)-, U_{d,2d}-, F_7-$ and $F_7^*$ -minor free. We also introduce and discuss the class of pure matroids.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2611.38892",
+      "url": "https://arxiv.org/abs/2611.38892",
+      "title": "Rank and Order of Graphs: A Seidel Matrix Approach",
+      "authors": [
+        "Ebrahim Ghorbani"
+      ],
+      "abstract": "Motivated by the problem of relating the chromatic number of a graph to its rank and its connections to communication complexity, Kotlov and Lovász (1996) proved that the maximum order of a reduced graph of rank $r$ is $Θ(2^{r/2})$, where the rank of a graph is the rank of its adjacency matrix $A$, and reduced means that $A$ has distinct nonzero rows. Akbari, Cameron and Khosrovshahi (2004) conjectured that this maximum is $2^{r/2+1}-2$ for even $r$ and $5\\cdot2^{(r-3)/2}-2$ for odd $r$. Ghorbani, Mohammadian and Tayfeh-Rezaie (2015) proved that if the conjecture is false, then there exists a counterexample of rank at most $46$. We prove the conjecture and characterize all graphs of maximum order. Our proof is independent of the reduction to rank at most $46$. We also prove the analogous conjecture for the corank of a graph, defined as the rank of $A+I$. Our approach brings both conjectures into a unified framework by recasting them as extremal problems for Seidel matrices. Our proofs combine linear algebra over the binary and real fields with elementary discrete Fourier analysis.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2611.38478",
+      "url": "https://arxiv.org/abs/2611.38478",
+      "title": "Long-Time Error Bounds for the Sinkhorn Wasserstein Gradient Flow",
+      "authors": [
+        "Alice Xuming Feng"
+      ],
+      "abstract": "We study the long-time behavior of the Wasserstein gradient flow of the Sinkhorn divergence on $\\Pt$. In the absence of general convergence guarantees, we investigate how closely the flow approximates the target law at large times. For initial and target laws $q_0,p\\in\\Pc$ with $q_0\\ll\\mathcal L^d$, we establish the bounds $\\limsup_{T\\to\\infty}T^{-1}\\int_0^T W_2^2(q_t,p)\\,dt\\leq\\varepsilon d$ and $\\limsup_{t\\to\\infty}W_2^2(q_t,p)\\leq C\\varepsilon d$, where $\\varepsilon$ is the entropic regularization parameter and $C<5.013$ is a universal constant. In deriving these estimates, we establish a general inequality bounding the quadratic Wasserstein distance in terms of the Sinkhorn divergence for arbitrary probability measures in $\\Pt$.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.OC",
+        "math.PR",
+        "stat.ML"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2611.39163",
+      "url": "https://arxiv.org/abs/2611.39163",
+      "title": "Invariant measures and uniform small-forcing limits for radially stabilized Hamiltonian transport equations",
+      "authors": [
+        "Yong Chen",
+        "Hongjun Gao"
+      ],
+      "abstract": "We study invariant measures and small-forcing limits for inviscid stochastic transport equations whose deterministic drifts arise from Hamiltonian, Lie--Poisson, or Euler--Poincaré dynamics. A common scalar Itô noise acts radially on the state, while an independent additive noise has amplitude $η$. Since the quadratic transport drift may lose one spatial derivative, we develop a two-space well-posedness theory in which trajectories are controlled in a strong Hilbert space and stability is measured in a weaker space. A structure-preserving regularization recovers the high-order energy identity, and a concave fractional energy yields global bounds uniform in $η$. For every positive forcing amplitude, invariant measures exist and every such measure satisfies the same stationary scaling estimate. When the additive covariance is nonzero, the entire family of rescaled invariant measures converges, with an explicit rate, to a Gaussian-ratio Cauchy law. We also prove convergence of fractional moments, fractional Wasserstein distances, and stationary path laws. The results apply to active scalars, including two-dimensional Euler and surface quasi-geostrophic equations, ideal magnetohydrodynamics, smoothing-inertia EPDiff equations, and the Camassa-Holm, Degasperis-Procesi, and Hunter-Saxton equations.",
+      "published": "2026-11-28",
+      "categories": [
+        "math.AP",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2611.37713",
       "url": "https://arxiv.org/abs/2611.37713",

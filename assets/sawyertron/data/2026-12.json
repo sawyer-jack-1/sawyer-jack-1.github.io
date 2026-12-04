@@ -1,0 +1,483 @@
+{
+  "month": "2026-12",
+  "generated_at": "2026-12-04T19:12:18+00:00",
+  "source": "arXiv metadata API",
+  "papers": [
+    {
+      "id": "2612.05303",
+      "url": "https://arxiv.org/abs/2612.05303",
+      "title": "Tractable Schrödinger equations for sparse bicausal optimal transport",
+      "authors": [
+        "Linn Engström",
+        "Sigrid Källblad"
+      ],
+      "abstract": "We consider a class of entropy regularized bicausal optimal transport problems and give a low-dimensional version of their Schrödinger equations. Such multiperiod problems typically suffers from the curse of dimensionality, but by providing a Markovization-type of result we show how they can be identified with a new family of entropy regularized problems, which are sparse. By modifying the classical duality arguments for constrained optimal transport to suit our sparse setting, we show how these structures translate to the dual side, giving rise to a novel entropic dual problem whose optimal solutions are characterized by low-dimensional bicausal Schrödinger equations.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.OC",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.04772",
+      "url": "https://arxiv.org/abs/2612.04772",
+      "title": "Low Frequencies Are the Key: Spectral Graphon Estimation",
+      "authors": [
+        "Mahalakshmi Sabanayagam",
+        "Suk Yee Yong",
+        "Asiri Wijesinghe",
+        "Cheng Soon Ong",
+        "Sevvandi Kandanaarachchi"
+      ],
+      "abstract": "Graphon estimation from multiple observed graphs is challenging due to varying graph sizes and lack of node correspondence. We propose Spectral Graphon Estimation, motivated by a simple principle: under a suitable node ordering, low frequencies model observed graphs well. We use the discrete Fourier transform (DFT) and discrete cosine transform (DCT) to obtain a common spectral representation, enabling graphs of different sizes to be compared without resizing or establishing node correspondence. We infer graph specific node orderings by optimizing spectral roughness and coefficient coherence across graphs, thereby favoring representations that are individually low frequency and mutually aligned. We further extend the strategy to graph classification. Illustrative experiments across monotonic and non-monotonic graphons demonstrate improved estimation, scalability, and performance.",
+      "published": "2026-12-03",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.ST"
+      ],
+      "tags": [
+        "spectral graph"
+      ]
+    },
+    {
+      "id": "2612.05438",
+      "url": "https://arxiv.org/abs/2612.05438",
+      "title": "Poissonian pair correlations of random subsequences of $\\{ n α\\}$",
+      "authors": [
+        "Bence Borda"
+      ],
+      "abstract": "Motivated by the spacings between the energy levels of physical systems, the sequence $n^2 α$ modulo $1$ has been shown to satisfy a certain pseudorandom property at shrinking scales, called Poissonian pair correlations, for almost every $α$ in the sense of Lebesgue measure. While the result has been extended to sequences $a_n α$ with more general polynomials $a_n$ of the variable $n$, very little is known about the case of concrete irrationals such as $α=\\sqrt{2}$. In this paper, we prove the existence of an increasing sequence of positive integers $a_n$ with an arbitrary prescribed polynomial growth rate for which $a_n α$ has Poissonian pair correlations for all algebraic irrational $α$. More precisely, we show that if each positive integer is chosen independently at random with suitable probabilities, then the random sequence $a_n$ of the chosen numbers has the desired property with probability 1. We also determine the pair correlation behavior of $a_n α$ when $a_n$ is a random walk on the positive integers. In both random models, we find the sharp threshold for the Diophantine type of the irrational $α$ that ensures Poissonian pair correlations.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.NT",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.06210",
+      "url": "https://arxiv.org/abs/2612.06210",
+      "title": "Well-posedness and particle approximation for a stochastic heat equation with density-dependent branching noise",
+      "authors": [
+        "Pei-Sen Li",
+        "Jie Xiong",
+        "Xu Yang"
+      ],
+      "abstract": "We establish existence and uniqueness in law of nonnegative weak solutions to the stochastic heat equation \\[ \\partial_t u=\\frac12\\partial_{xx}u+\\sqrt{uG(x,u)}\\,\\dot W \\] on $\\mathbb{R}$, where $\\dot W$ is space-time white noise and $G$ is bounded, continuous, strictly positive, and locally Lipschitz in space uniformly on bounded density intervals. We construct nonnegative weak solutions by approximation with interacting critical branching random walks. To prove uniqueness in law, we construct auxiliary diffusions on finite lattices and obtain derivative estimates for their backward equations, uniformly in the lattice spacing. These estimates yield common lower and upper bounds for the joint Laplace transforms of arbitrary weak solutions; spatial rescaling and short-time semigroup estimates then show that these bounds coincide.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.05025",
+      "url": "https://arxiv.org/abs/2612.05025",
+      "title": "Spectral Prioritized Dynamic PDHG",
+      "authors": [
+        "Hung Gia Pham",
+        "Hung The Tran"
+      ],
+      "abstract": "To solve extreme-scale Linear Programs (LPs), a simple but unavoidable step is to partition the constraint matrix into submatrices (meshes) so first-order methods can step asynchronously in a controlled manner. D-PDLP and cuOpt follow this recipe, sweeping PDHG updates over all meshes across multiple GPUs using either even-division load balance or unweighted min-cut. Updating one mesh often propagates slack residuals to its neighbors. Both solvers, however, stop at a static partition-and-sweep structure, sweeping meshes uniformly and ignoring magnitude-weighted primal-dual coupling. We introduce SPD-PDHG, which: (1) applies a transport-sharpness power $κ$ to the bipartite graph and runs Spectral clustering on primal and dual support variables, dividing the matrix into dense diagonal core and sparse off-diagonal halo meshes with a coarse coupling graph; (2) casts the partition-then-sample structure of distributed PDHG as a Dynamic program, formalized through a masked PDHG operator T(e) per mesh e; and (3) distributes and orders subproblem updates in a Prioritized-sweeping way. Here we use spectral graph machinery to give clustering geometric preservation, a step beyond memory savings, while sampling on graph-diffused residuals speeds multi-hop residual propagation. Thus, the three \"SPD\" pillars combine cleanly into one framework. We prove that under any core-anchored sampling law held after warm-up, iterates converge almost surely, averaged shadows attain an expected O(1/T) restricted gap, and expected squared KKT residuals decay linearly on bounded trajectories. We further pose a convex inverse-marginal joint-measure energy, a relaxation of bipartite min-cut, to fit the joint law with a certified optimality ratio. Together, these results establish explicit break-even and bounded-price conditions settling where our SPD design beats uniform sweeps.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "spectral graph",
+        "spectral clustering"
+      ]
+    },
+    {
+      "id": "2612.05473",
+      "url": "https://arxiv.org/abs/2612.05473",
+      "title": "Exchange distance of basis sequences in split matroids",
+      "authors": [
+        "Yuhang Bai",
+        "Shenggui Zhang"
+      ],
+      "abstract": "White~[\\textit{Linear Algebra Appl. 31 (1980) 81--91}] conjectured that any two basis sequences of a matroid with the same length and multiset union can be transformed into each other by symmetric exchanges. In this work, we verify White's conjecture for split matroids, extending the basis pair case established by Bérczi and Schwarcz~[\\textit{SIAM J. Discrete Math. 38(1) (2024) 132--147}] and the paving matroid case established by Yu and Yuen~[\\textit{arXiv:2510.04163 (2025)}]. More precisely, we prove that any two such basis sequences of length $k\\geq2$ in a rank-$r$ split matroid can be transformed into each other by at most $r+3(k-2)(r+1)$ symmetric exchanges. Moreover, an exchange sequence satisfying such a bound can be constructed in polynomial time.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.05637",
+      "url": "https://arxiv.org/abs/2612.05637",
+      "title": "The smallest non-representable delta-matroids",
+      "authors": [
+        "Steven Noble",
+        "Seymour Williams"
+      ],
+      "abstract": "We describe the smallest non-representable delta-matroids and the smallest non-representable even delta-matroids. We show that there are two even delta-matroids with six elements that are not representable over any field by a skew-symmetric matrix and six delta-matroids with four elements that are not representable over any field by a symmetric matrix. In both cases, we present the results of a computer search showing that any other non-representable example must have strictly more elements.",
+      "published": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.02925",
+      "url": "https://arxiv.org/abs/2612.02925",
+      "title": "Optimal Cramér-type moderate deviation principles, optimal transport and weak dependence",
+      "authors": [
+        "Moritz Jirak"
+      ],
+      "abstract": "Consider a stationary sequence of random variables. Subject to sharp weak dependence conditions, we establish Cramér-type moderate deviation bounds with rate $n^{-1/2}$, including the case where only a finite number of moments exist. The weak dependence conditions are sharp: Given existence of the moment-generating function, we reach $\\ad > 1/2$ as minimal requirement for our decay coefficient. Given only $p$-moments, we require $\\ad>1/2+1/(2p)$, and a counter example demonstrates that the additional constraint of order $\\asymp 1/p$ is necessary. For $p\\geq4$ and $2\\leq q\\leq p-2$, we also obtain uniformly bounded Gaussian coupling costs $|x-y|^q\\log^γ(e+|x-y|)$ for $0\\leqγ\\leq1$ subject to optimal weak dependence conditions, which is new even for the case of independent sequences. In the latter, we also obtain the sharp constant. Our framework is quite general and encompasses many prominent dynamical systems and time-series models, including random walks on the general linear group; slowly and rapidly mixing dynamical systems arising from intermittent, logistic, and nonuniformly hyperbolic maps; functionals of (augmented) GARCH models of arbitrary order; functionals of dynamical systems generated by SDEs such as the Langevin diffusion; iterated random functions; and many other examples. AI usage: Nearly all concepts, proofs and ideas were developed by the author. The sole exceptions are the counter examples and the derivation of the sharp constants for the iid case regarding optimal transport. AI was also used for spelling, writing and assessing correctness of the proofs.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.03239",
+      "url": "https://arxiv.org/abs/2612.03239",
+      "title": "Nested Effective Resistance Partitions and Eulerian Sparsification",
+      "authors": [
+        "Richard Peng",
+        "Sushant Sachdeva",
+        "Paul Zhang",
+        "Yibin Zhao"
+      ],
+      "abstract": "We resolve two main questions in Eulerian spectral sparsification, matching the results for undirected graphs. We show that $\\varepsilon$-approximate Eulerian sparsifiers with the optimal size of $O(n\\varepsilon^{-2})$ edges exist. We also give a simple randomized edge sampling algorithm, in the spirit of Spielman--Srivastava (2008), that constructs sparsifiers with $O(n\\varepsilon^{-2}\\log n)$ edges in nearly-linear time. Central to both results is a new notion of graph partitioning, which we call nested effective resistance (ER) partitioning. We show that nested ER partitionings of quality $O(n/m)$ exist for any weighted undirected graph and can be computed in nearly-linear time. In developing this partitioning, we also obtain a nearly optimal trade-off between the ER diameter and the fraction of edge weight removed in strong ER partitioning.",
+      "published": "2026-12-02",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "effective resistance"
+      ]
+    },
+    {
+      "id": "2612.03335",
+      "url": "https://arxiv.org/abs/2612.03335",
+      "title": "Improved Recovery of Planted Spanning Trees and Perfect Matchings via Noisy Maximum Likelihood",
+      "authors": [
+        "Zongchen Chen",
+        "Souvik Dhara",
+        "Aditya Lonkar"
+      ],
+      "abstract": "We study the problem of recovering planted subgraphs from sparse graph families in Erdős--Rényi random graphs. In this setup, we have a labeled sparse graph family $\\mathcal{H}_n$, and a member $H_n\\in\\mathcal{H}_n$ is chosen uniformly at random. We observe a sparse Erdős--Rényi random graph $G(n,\\frac{c}{n})$ for some fixed $c>0$ along with the planted graph $H_n$, and the objective is to recover as many edges of the planted graph as possible by outputting a member $\\hat{H}_n\\in \\mathcal{H}_n$. We develop a novel estimator that we call the Noisy Maximum Likelihood Estimator (NMLE) and establish exact asymptotic fractional recovery guarantees for spanning trees and perfect matchings. Our analysis involves an asymptotic local characterization of the NMLE.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.ST",
+        "cs.DS"
+      ],
+      "tags": [
+        "random graph",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.03986",
+      "url": "https://arxiv.org/abs/2612.03986",
+      "title": "Notes on the Hybrid Contact-Branching Process",
+      "authors": [
+        "Pax Kivimae",
+        "Rinaldo B. Schinazi"
+      ],
+      "abstract": "We introduce a new interacting particle system on $\\mathbb{Z}$. Particles give birth on nearest neighbor sites. If the target site is empty the birth rate is $\\la_e$. If the target site is already occupied then the birth rate is $\\la_i$. Particles die at rate 1. If $\\la_i=\\la_e$ this is the standard branching random walk for which survival is possible if and only if $\\la_i>1/2$. If $\\la_i=0$ this is the basic contact process. When $\\la_e>0$ and $\\la_i>0$ this model can be thought of as a branching random walk in a dynamical random environment. We show that the introduction of a random environment has a major impact on the phase diagram of the branching random walk.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.04119",
+      "url": "https://arxiv.org/abs/2612.04119",
+      "title": "Spectral duality structures: skeletons, axioms and the category of skeletons",
+      "authors": [
+        "Juan Antonio Vega Coso"
+      ],
+      "abstract": "In this work we study the spectral duality structure (SDS), the algebraic mechanism that explains an invariance proved in an earlier work: for a biased random walk on an interval with geometric resetting, the probability of exiting through a given end, starting from the midpoint, does not depend on the resetting rate, and its value is $1/(1+\\sqrt K)$ for a constant $K$ of the walk. Its combinatorial part, the skeleton, is a finite set with an involution and a positive weight whose product at each pair of symmetric sites is $K$; the spectral part consists of two families of amplitudes related by a duality whose weight does not depend on the spectral mode. We derive these ingredients from the gambler's ruin model. The central result is a structure theorem for the initial distributions whose exit probability is insensitive to the spectral parameter: for a spectral realization, they are exactly the separatrix, a simplex of neutral distributions, and the dimension of the response is the rank of an explicit matrix. We also prove that the axioms are independent and determine what each of them contributes, and that the skeletons form a symmetric monoidal category graded by $K$, which we classify up to isomorphism. The product of two complete structures is complete, but its response rank can be smaller than its number of free orbits. Finally, the orientation of the response is not determined by the skeleton, the amplitudes or the spectral functions separately.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech",
+        "math.CT"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.03584",
+      "url": "https://arxiv.org/abs/2612.03584",
+      "title": "Nearly optimal spectral gaps for random hyperbolic surfaces with not many cusps",
+      "authors": [
+        "Yuxin He",
+        "Will Hide",
+        "Davide Macera",
+        "Joe Thomas",
+        "Yunhui Wu",
+        "Haohao Zhang"
+      ],
+      "abstract": "We prove that if $n=o(\\sqrt{g})$, then for every fixed $ε>0$, as $g\\to\\infty$, a Weil-Petersson random hyperbolic surface of genus $g$ with $n$ cusps has no Laplacian eigenvalues in $\\left(0,\\frac14-ε\\right)$. In fact, we show that $ε$ can be taken to be polynomial in $(1+n^2)/g$.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.SP",
+        "math.DG",
+        "math.GT",
+        "math.PR"
+      ],
+      "tags": [
+        "Laplacian eigenvalue"
+      ]
+    },
+    {
+      "id": "2612.03237",
+      "url": "https://arxiv.org/abs/2612.03237",
+      "title": "Convex Polytopes with Regular 2-Faces: Infinite Families and Finitely Many Exceptions",
+      "authors": [
+        "Matthew Self"
+      ],
+      "abstract": "Grünbaum and Johnson proved that a convex polyhedron with regular faces and a face of more than ten sides must be a prism or an antiprism. We extend this large-face theorem to every dimension $d\\ge3$. Let $Q$ be a convex $d$-polytope with regular 2-faces and choose any $p$-gonal face. If $p$ exceeds a bound depending only on $d$, then $Q$ is a polygon product or a two-level twisted polygon product over a $(d-2)$-face of $Q$, with the polygon factor parallel to the chosen face. Iterating these constructions gives finitely many infinite families in each dimension, with only finitely many exceptions up to similarity. In dimension 4 we give an independent geometric proof of the three-family result previously obtained by a computer-assisted argument. In dimension 5 we list the families explicitly.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.MG",
+        "math.CO"
+      ],
+      "tags": [
+        "convex polytope"
+      ]
+    },
+    {
+      "id": "2612.04017",
+      "url": "https://arxiv.org/abs/2612.04017",
+      "title": "Convex order under a tail envelope",
+      "authors": [
+        "El Mahdi Khribch",
+        "Badr-Eddine Chérief-Abdellatif"
+      ],
+      "abstract": "Sub-Gaussian and sub-exponential random variables can be defined by a bound on their two-sided tail, used to bound expectations of convex losses, one loss at a time. A comparison with a single law in the convex order bounds all of them at once, and recent work identifies the smallest multiple of a Gaussian or a Laplace law that dominates these classes. We consider an arbitrary tail bound instead, for instance an estimated one: the class of centered random variables $X$ with $\\mathbb{P}(|X| > t) \\le η(t)$ for every $t \\ge 0$, where the envelope $η$ is a given integrable function. We show that this class has a least upper bound in the convex order, the symmetric law $M$ with $\\mathbb{P}(|M| > t) = 2(η(t) \\wedge ρ)$, where the split level $ρ$ is such that $η\\wedge ρ$ has half the integral of $η$. Under an integrability condition, the largest expectation of a convex loss over the class, its upper expectation, is the minimum of a convex function of one variable. Over convex $1$-Lipschitz losses, the largest error of replacing the class by its least upper bound is the area of the envelope above $2ρ$, which is also the Wasserstein distance from that law to the class. The least upper bound and the upper expectations of convex Lipschitz losses depend on the envelope in a Lipschitz way, with sharp constants. An explicit element of the class maximizes $\\mathbb{E}[e^{βX}]$ for all $β> 0$, which gives the sharp Chernoff exponent for sums of independent elements. For sums with vector coefficients, the least upper bound gives a contraction principle that does not require symmetric coefficients and extends to suprema of Lipschitz contractions.",
+      "published": "2026-12-02",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.01525",
+      "url": "https://arxiv.org/abs/2612.01525",
+      "title": "Elephant random walks and fractional Brownian motions",
+      "authors": [
+        "Yuzaburo Nakano"
+      ],
+      "abstract": "We investigate what class of Gaussian processes appears as the scaling limit of nearest-neighbor elephant random walks (ERWs), and consider the problem of how to obtain a long-range memory Gaussian process as the limiting process. We provide a set of sufficient conditions for the scaling limit of nearest-neighbor ERWs to be a Gaussian Volterra process. As an application, we show that nearest-neighbor ERWs with an appropriate choice of parameters scale to a fractional Brownian motion and the Riemann--Liouville fractional Brownian motion with Hurst parameter $H>1/2$.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.01230",
+      "url": "https://arxiv.org/abs/2612.01230",
+      "title": "Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case",
+      "authors": [
+        "Jongha Jeon"
+      ],
+      "abstract": "Minibatch optimal transport couples $k$ source samples with $k$ target samples by solving a small assignment problem, and is widely used to build couplings for flow matching. The expected batch plan differs from the population optimal plan, and the available bounds on this error are compatible with any rate of decay of the squared Wasserstein distance between $k^{-2}$ and $k^{-1/2}$. We consider a smooth log-concave source on $\\mathbb{R}^d$ satisfying an integrability condition (Gaussians included) and a finitely supported target, and determine the exact asymptotic behaviour of the error: $k^{3/2}$ times the squared 2-Wasserstein distance between the expected batch plan and the optimal plan converges to $4Λ/(3\\sqrtπ)$, where $Λ$ is an explicit functional of the Laguerre cells of the optimal plan, the source density on their faces, and the covariance of the batch dual weights. The dimension enters only through $Λ$. The limit has a practical consequence: drawing the target points of each batch (its labels) in exact proportions (stratification), rather than independently, multiplies the constant by $2^{-3/2}$. We also show that the natural \"mislabelled mass times squared distance\" functional asymptotically underestimates the error by a factor of exactly $\\sqrt{2}$. The proof combines a stability estimate for batch dual weights under replacement of one sample, a cancellation of their bias obtained from the exact marginal constraint, a Kantorovich dual certificate that depends only on the coordinate normal to the cell faces, and a multiscale Poincaré argument near the junctions of cells.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.ST",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.02887",
+      "url": "https://arxiv.org/abs/2612.02887",
+      "title": "Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics",
+      "authors": [
+        "Charlie Che",
+        "Pradeepta Das",
+        "Tongseok Lim",
+        "Yue Sun"
+      ],
+      "abstract": "Multi-period multi-asset martingale optimal transport (MOT) fixes the one-dimensional risk-neutral marginals of each asset at each date but leaves cross-asset and intertemporal dependence largely unspecified. We augment this framework with finitely many statically traded observables for robust pricing and hedging. This observable-augmented MOT (OA-MOT) adds linear pricing constraints to one-dimensional marginal calibration, with multipliers that are static positions enlarging the static hedge space beyond separable vanilla portfolios. Under continuous separable integrable growth bounds and a relative-interior condition on observable prices, we prove augmented duality and show that an optimal martingale law and optimal observable multipliers exist, including for barrier payoffs and observables with marginal-null discontinuities. Under irreducibility of the marginal sequences, we also obtain a limiting global hedge with the contact-set property, whose individual static potentials need not be integrable. We then construct the corresponding sparse linear programs, whose optimal row duals are explicit super- and sub-hedging certificates. We test the method on a three-date SPX/NDX worst-of autocallable on grids with $10^{12}$ paths. When the marginals and 30 observable prices come from a synthetic martingale law and are imposed exactly, the prices narrow the robust interval by 47%-66% across four dependence scenarios. When the marginals, the 30 prices and an autocall price come from an independent benchmark pricing library and the observable prices are imposed in $\\pm5\\%$ bands, the interval narrows by 48% and contains the benchmark autocall price.",
+      "published": "2026-12-01",
+      "categories": [
+        "q-fin.MF",
+        "math.OC",
+        "math.PR",
+        "q-fin.CP"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.02888",
+      "url": "https://arxiv.org/abs/2612.02888",
+      "title": "Sharp comparisons of Wasserstein distances with their sliced variants",
+      "authors": [
+        "Abdel Zighem"
+      ],
+      "abstract": "We determine the sharp exponents for comparisons of Wasserstein distances with their sliced and max-sliced versions, on a fixed ball, for every $p \\ge 1$. Only the case $p=1$ was previously understood. Our proof relies on a new multiscale inequality, which bounds Wasserstein distances by negative Besov norms.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.PR",
+        "math.FA",
+        "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.01837",
+      "url": "https://arxiv.org/abs/2612.01837",
+      "title": "Near-Optimal Almost-Ramsey Spanning Tree Covers, via Layered Clusterings",
+      "authors": [
+        "Michael Elkin",
+        "Idan Shabat"
+      ],
+      "abstract": "Spanning tree covers are a fundamental metric construct with numerous important applications. However, the currently best-known stretch-size tradeoffs for them fail to provide constant stretch (with sublinear size). Specifically, for general graphs the state-of-the-art tradeoff is due to Abraham et al.; they devised a Ramsey spanning tree cover with stretch $O(k\\log\\log n)$ and size $O(kn^{1/k})$. For genus-$g$ graphs, there are spanning tree covers with stretch $O(k\\log\\log g)$ and size $O(kg^{1/k}\\log^2 n)$, and for $K_r$-minor-free graphs there are spanning tree covers with stretch $O(k\\log\\log r)$ and size $O(kr^{2+1/k}\\log^2 n)$. We provide spanning tree covers for general graphs with almost-optimal stretch $(2k+ε)$ and size $O_ε(n^{1/k})\\log^{O(1)}n$, for genus-$g$ graphs with stretch $(4k-2+ε)$ and size $O_ε(k^2g^{1/k}\\log^2 n)$, and for $K_r$-minor-free graphs with stretch $O(k)$ and size $O(kr^{2+1/k}\\log^2 n)$. It is well-known that path-separable graphs, such as genus-$g$ or $K_r$-minor-free graphs, do not admit Ramsey tree covers with stretch-size tradeoffs comparable to their non-Ramsey counterparts. On the other hand, Ramsey tree covers are much more convenient than non-Ramsey ones for numerous applications, such as routing schemes and distance oracles. To alleviate this issue we introduce and develop almost-Ramsey spanning tree covers both for general graphs, and for various restricted graph families. We derive from them significantly improved path-reporting distance oracles and routing schemes for numerous graph families. Our results rely on a simple yet powerful equivalence between tree covers and layered clusterings, that we discover and explore in this paper. Specifically, these reductions convert layered (strong) neighborhood covers into (spanning) almost-Ramsey tree covers with similar parameters, and vice versa.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.02321",
+      "url": "https://arxiv.org/abs/2612.02321",
+      "title": "Removing Spanning Trees Better Than Nash-Williams",
+      "authors": [
+        "Nathan Klein",
+        "Neil Olver",
+        "Zi Song Yeoh"
+      ],
+      "abstract": "A conjecture of Pritchard states that every $k$-edge-connected graph $G$ contains a spanning tree whose deletion only decreases the edge connectivity of $G$ by $o(k)$. We give a constructive proof of this conjecture: we show that a spanning tree can be found whose deletion reduces the edge-connectivity by $O(k/\\sqrt{\\log k})$. The best result previously obtained in the published literature is a decrease of $\\lceil k/2\\rceil+1$, a simple consequence of the Nash-Williams tree-packing theorem. Recently, OpenAI released a manuscript describing a proof of the strong thin tree conjecture: that every $k$-edge-connected graph contains a spanning tree with at most an $O(1/k)$ fraction of the edges across every cut of the graph. This also implies Pritchard's conjecture, and in fact shows that a spanning tree can be found whose deletion decreases the edge connectivity only by $O(1)$. Our techniques are completely different and much more elementary. Further, they give new insight into the structure of small cuts in graphs. We also discuss some other consequences for the closely related splitting hypothesis of Bang-Jensen and Yeo: that every $k$-edge-connected graph can be split into two spanning subgraphs that are $k/2-O(1)$ connected.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.DS",
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.02209",
+      "url": "https://arxiv.org/abs/2612.02209",
+      "title": "Graham's rearrangement conjecture in finite groups",
+      "authors": [
+        "Peiru Kuang",
+        "Yan Wang"
+      ],
+      "abstract": "Let $G$ be a finite group with identity $1$. An ordering $s_1,\\ldots,s_n$ of a subset $S\\subseteq G\\setminus\\{1\\}$ is called valid if the partial products $s_1,s_1s_2,\\ldots,s_1s_2\\cdots s_n$ are pairwise distinct. In 1971, Graham conjectured that every subset of the nonzero elements of a cyclic group of prime order admits a valid ordering. The work of Pham and Sauermann, together with earlier results, settled this conjecture for all sufficiently large primes. Recently, Kuang and Wang proved that every sufficiently large set of nonzero elements of a finite abelian group admits a valid ordering. In this paper, we prove that there is an absolute constant $n_0$ such that every set of at least $n_0$ nonidentity elements of a finite group admits a valid ordering. We build on the methods of Kuang and Wang by extending their criterion based on additive dimension to abelian quotients. A key new ingredient of our proof is the use of return probabilities of random walks to relate the existence of long rainbow paths to the growth of balls in Cayley digraphs.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.02661",
+      "url": "https://arxiv.org/abs/2612.02661",
+      "title": "Entropic sampling of exact-size context-free trees in linear time",
+      "authors": [
+        "Olivier Bodini",
+        "Francis Durand"
+      ],
+      "abstract": "We sample a uniform object of size $n$ from a context-free class in expected linear time, using H+o(H) random bits in expectation, where H is the entropy of the target distribution: the sampler is exact, and optimal both in time and, to first order, in random bits. Equivalently, we sample multitype Galton--Watson trees conditioned on their size. The statement holds for every well-founded specification, for the sizes in the principal residue classes, to which every size reduces, and whenever the entropy grows linearly. Our guiding principle is to run every rejection on the profile of the object, a summary that carries only polylogarithmically many bits, and to build the object once, at the end, without rejection, with our entropic, linear-time sampler of words with prescribed letter counts. For a single critical component, this turns Sportiello's linear-time algorithm into an entropic one: cut into pieces, a tree is the excursion of a random walk, whose first passage we sample exactly without writing the walk, by Poisson batches and hypergeometric splits. With several critical components, the size may hide in several places. We classify where it can go (forests of nonlinear components, or trees of linear components with a polar singularity), mark one place at random, impose the remaining size on it, draw everything else freely, and remove the bias of the mark by a single coin. All the rejections happen in a profile phase of polylogarithmic expected cost.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.DM"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.01791",
+      "url": "https://arxiv.org/abs/2612.01791",
+      "title": "Covers and Partitions: Overlapping Community Detection on Directed Graphs",
+      "authors": [
+        "Gabriel H. Pizzorno"
+      ],
+      "abstract": "Overlapping community detection allows a node to belong to several communities, and the additional memberships are expected to convey information that a partition cannot. Whether they do has seldom been tested, since overlapping methods have mostly been compared with one another. This paper compares seven overlapping methods with a partition baseline, Leiden, on the same directed graphs under one protocol for selecting settings, with accuracy measured chiefly by the Omega index. On planted graphs of 1,000 nodes and about 14 arcs per node, only OSLOM outscored the baseline on average over the graphs with planted overlap at low to moderate mixing. Once collapsed to one membership per node, its covers scored below the baseline on the LFR benchmark, so its advantage came entirely from the memberships it added. Yet OSLOM recovered fewer than half of the planted second memberships, and what set its covers apart from the others' was the precision of the overlap they reported, not its amount. The advantage persisted under a second generator but disappeared as overlapping nodes were given four and five memberships. With a third as many arcs per node, the baseline outscored all seven methods. At 50,000 nodes, ego-splitting overtook OSLOM, which was also the slowest method there. On two real directed networks scored against node metadata, the baseline again led under the Omega index. Edge weights lowered the mean accuracy of every method run with and without them, and OSLOM detected less overlap when it read them, even when every edge was given unit weight. An overlapping method should therefore be compared with a partition baseline under the same protocol, and preferred on grounds of accuracy only where it outscores that baseline.",
+      "published": "2026-12-01",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "tags": [
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.01591",
+      "url": "https://arxiv.org/abs/2612.01591",
+      "title": "$A_α$-matrix thresholds, Schrijver number, and the clique number",
+      "authors": [
+        "Xin Liu",
+        "Xiying Yuan"
+      ],
+      "abstract": "Let $G$ be a graph with at least one edge, and let $A_α(G)=αD(G)+(1-α)A(G)$, where $A(G)$ is the adjacency matrix and $D(G)$ is the diagonal degree matrix. Denote by $α_0(G)$ and $α_0^{\\C}(G)$ the smallest parameters $α\\in[0,1]$ for which $A_α(G)$ is positive semidefinite and completely positive, respectively. For the positive semidefinite threshold, we prove that $1/α_0(G)\\le\\vartheta'(\\overline G)$. This sharpens the bound of Coutinho and Oliveira, since the Schrijver and Lovász numbers of the complement $\\overline G$ satisfy $\\vartheta'(\\overline G)\\le\\vartheta(\\overline G)$. For graphs $G$ admitting a chordal completion with the same clique number, we characterize the optimal matrices for $\\vartheta'(\\overline G)$ are exactly the convex combinations of normalized maximum-clique matrices and each optimal edge-weight assignment is a unique nonnegative combination of maximum-clique edge indicators. The description of these results proves the conjecture of Chung and Richardson for this class of graphs, while an explicit optimal matrix for $K_{2,2,2}$ gives a counterexample in general. The completely positive threshold $α_0^{\\C}(G)$ is equal to the optimal value of the copositive program of Coutinho and Oliveira. It attains the lower bound $1/ω(G)$ precisely when $G$ admits a fractional maximum-clique edge decomposition and it attains the upper bound $1/2$ precisely when $G$ has a triangle-free connected component containing an edge. Fractional triangle packings give a spectral upper bound on $α_0^{\\C}(G)$, which is exact within a specified class of completely positive decompositions.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.02075",
+      "url": "https://arxiv.org/abs/2612.02075",
+      "title": "When Does Persistence Determine a Diffusing Signal? A Morse Criterion, Twin Images, and Finite Sampling",
+      "authors": [
+        "Santiago Pineda Montoya",
+        "Edisson Gallego González",
+        "Jaiberth Porras Barrera",
+        "Johan Heriberto Rúa Muñoz"
+      ],
+      "abstract": "For a known heat flow on a connected graph with $n\\ge3$ vertices, we observe ordinary lower-star persistence on a finite regular cell complex with the same vertices. For generic positive weights, the diagrams in all degrees on any time tail determine every initial signal exactly when no nonconstant eigenvector of the graph Laplacian has a single homologically critical vertex for each sign. Among graphs observing their own generic diffusion, only paths admit distinct signals with identical diagrams. On every uniform Freudenthal rectangle there are labelled twin images. On uniform $N\\times N$ squares, an open set of images has fibres of local dimension at least $N(N-1)/2$ even modulo grid symmetries. A companion theorem gives labelled twins throughout a conductance box independent of grid size. For four-neighbour diffusion on a cubical $5\\times4$ grid, both vertex and top-cell persistence admit open sets of weights giving twins and open sets identifying every signal, arbitrarily close to uniform weights. For generic conductances and total Betti number at least two, two birth values suffice at $2n-3$ generic or $2n-2$ sufficiently separated times. Under the Morse criterion, $n(2n-3)$ sufficiently separated all-degree observations give a Lipschitz inverse and a polynomial arithmetic decoder. Clustered samples can be blind on branching trees. A three-vertex family separates full-trajectory recovery of symmetry orbits from exact recovery by adaptive finite sampling.",
+      "published": "2026-12-01",
+      "categories": [
+        "math.AT",
+        "math.CO",
+        "math.OC"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    }
+  ]
+}
