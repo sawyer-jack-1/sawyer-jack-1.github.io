@@ -1,8 +1,195 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-06T18:45:20+00:00",
+  "generated_at": "2026-12-07T23:52:09+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.07635",
+      "url": "https://arxiv.org/abs/2612.07635",
+      "title": "A Multi-Motif Spectral Goodness-of-Fit Test for Robust Community Detection in Stochastic Block Models",
+      "authors": [
+        "Hongliu He",
+        "Jiang Hu",
+        "Zhidong Bai"
+      ],
+      "abstract": "Community detection in networks is a fundamental task with broad applications. The Stochastic Block Model (SBM) and its degree-corrected extension (DCSBM) are cornerstone frameworks for this task, yet determining the true number of communities remains a key challenge. Existing spectral goodness-of-fit tests, often sensitive to a single type of cyclic motif (e.g., triangles, hexagons), may exhibit unstable performance under diverse network conditions. To enhance robustness, we propose a novel test statistic based on linear spectral statistics of the normalized adjacency matrix. This statistic is uniquely designed to leverage the collective strength of multiple cyclic motifs-triangles, pentagons, and hexagons-by combining specific matrix traces. Under the null hypothesis, the statistic is proven to converge asymptotically to a standard normal distribution. Numerical simulations demonstrate its superior statistical power, showing significant improvements over existing methods, especially in scenarios with low community separability. Applications to real-world datasets further confirm the method's practical effectiveness.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "stochastic block model",
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.07654",
+      "url": "https://arxiv.org/abs/2612.07654",
+      "title": "A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees",
+      "authors": [
+        "Di Hou",
+        "Kim-Chuan Toh"
+      ],
+      "abstract": "The adapted Wasserstein distance between two scenario trees is a large linear program whose dynamic programming principle decomposes it into small optimal transport (OT) problems, one for each pair of nodes at the same stage. Since the sizes of scenario trees grow exponentially with the number of stages, so does the number of node pairs, and existing methods based on this principle solve OT problems at all of them. We propose Lazy-DPP, a certified lazy dynamic programming method that solves OT problems only at the node pairs used by the current optimal transition plans and uses lower bounds elsewhere. We prove that Lazy-DPP returns the optimal value and an optimal solution for any valid lower bounds. When the lower bounds are sufficiently accurate, it solves OT problems only at the node pairs with positive mass in an optimal solution, at most twice at each. We design an OT solver that combines closed-form solutions, Bregman ADMM and the transportation simplex method, and extend Lazy-DPP to adapted Wasserstein barycenters. In our experiments, Lazy-DPP is more than 9000 times faster than existing methods on some instances and up to 184 times faster than the full recursion with the same solver when the latter finishes and over 460 times when it exceeds the time limit. On trees built from 3x10^6 paths, it solves OT problems with at least two rows and two columns at about 5.9x10^3 distinct node pairs instead of 7.1x10^9, and computes barycenters with about 1.1x10^9 leaves of four trees within three minutes.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.07571",
+      "url": "https://arxiv.org/abs/2612.07571",
+      "title": "Stochastic sandpile on $\\mathbb{Z}$ mixes in linear time",
+      "authors": [
+        "Concetta Campailla",
+        "Robin Kaiser",
+        "Ecaterina Sava-Huss",
+        "Julia Überbacher"
+      ],
+      "abstract": "We study the driven-dissipative stochastic sandpile on a finite interval of $\\mathbb{Z}$ with sinks at both endpoints. We construct multiplicative eigenfunctions of its transition operator from signed harmonic functions and show that the corresponding eigenvalues have absolute value at most $3/5$, bound that is asymptotically sharp. To control the mixing time of the stochastic sandpile, we introduce an auxiliary reversible random walk on sign functions and couple it to the sandpile through the half-toppling representation. We show that, for every fixed $\\varepsilon\\in(0,1)$, the mixing time is linear in the interval length. More precisely, we prove that for every $\\varepsilon\\in (0,1)$ \\[ \\frac{1}{2}\\leq\\liminf_{m\\to\\infty} \\frac{t_{\\mathrm{mix}}^{(m)}(\\varepsilon)}{m-1}\\leq\\limsup_{m\\to\\infty} \\frac{t_{\\mathrm{mix}}^{(m)}(\\varepsilon)}{m-1} \\leq \\frac{4}{\\varepsilon}+\\frac{\\log2}{2\\log(5/3)}. \\]",
+      "published": "2026-12-04",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2612.07717",
+      "url": "https://arxiv.org/abs/2612.07717",
+      "title": "Convergence of the laws of finite-time Lyapunov exponents for stochastic partial differential equations in truncated Wasserstein distances",
+      "authors": [
+        "Alexandra Blessing",
+        "Dirk Blömker"
+      ],
+      "abstract": "We study the approximation of the Wasserstein distance of the laws of finite-time Lyapunov exponents for stochastic partial differential equations with dissipative cubic and quadratic nonlinearities near phase transitions. Based on coming down from infinity estimates, we establish moment bounds for the approximation of the dynamics close to a transition by a stochastic differential equation called amplitude equation. We also show that every invariant measure of the rescaled SPDE has uniformly bounded moments and concentrates near the critical subspace. Under a Wasserstein contractivity assumption for the Markov semigroup of the amplitude equation, we can approximate the invariant measure of the SPDE with the one of the amplitude equation. Combining this approximation with estimates for the linearized dynamics, we prove that the laws of the finite-time Lyapunov exponents converge in a truncated Wasserstein distance. We illustrate the results for a Hopf bifurcation in the stochastic Swift-Hohenberg equation.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.PR",
+        "math.DS"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.07606",
+      "url": "https://arxiv.org/abs/2612.07606",
+      "title": "The Sharp Dynamical Maximum of the Critical Erdős--Rényi Random Graph",
+      "authors": [
+        "Shankar Bhamidi",
+        "Amarjit Budhiraja",
+        "Souvik Ray"
+      ],
+      "abstract": "We consider the stationary dynamical Erdős--Rényi graph at criticality, in which every edge is refreshed at rate one and each fixed-time marginal has the law of the Erdős--Rényi graph on $n$ vertices with edge probability $1/n$. If $M_n$ is the largest component size observed during one unit of time, we prove $$ \\frac{M_n}{n^{2/3}(\\log n)^{1/3}} \\stackrel{p}{\\to} \\left(\\frac83\\right)^{1/3},$$ resolving the sharp-constant conjecture of~\\cite{RobertsSengul}. The constant balances the static cost $\\exp(-A^3/8)$ of observing an unusually large critical component of size at least $An^{2/3}$ against the $O(n^{1/3+o(1)})$ effective opportunities available in a unit time interval. The upper bound uses interval-union graphs and a near-critical static tail estimate from~\\cite{RobertsStatic}, while the lower bound is obtained by coupling critical configurations from nearby times through the barely subcritical common core decomposition of~\\cite{LubetzkyPeled}. A key tool is a uniform exponent-level moderate-deviation result for the largest component size in a critical rank-one weighted random graph.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.07964",
+      "url": "https://arxiv.org/abs/2612.07964",
+      "title": "The 1:2:3 scaling relation for SOS level lines",
+      "authors": [
+        "Joseph Chen",
+        "Milind Hegde",
+        "Yujin H. Kim",
+        "Christian Serio"
+      ],
+      "abstract": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The macroscopic geometry of the surface is described by $\\asymp \\log L$-many nested level lines, whose joint scaling limit features four flat facets and non-Gaussian fluctuations from these flat facets. We prove that the fluctuations of the level lines of the SOS model from their flat facets satisfy a 1:2:3 scaling relation: they are typically of size $L^{1/3}$ and have correlation length $L^{2/3}$. This resolves a question from Caputo--Martinelli--Lubetzky--Sly--Toninelli (2012). We also establish Tracy--Widom-type upper-tail bounds for the one-point distribution of every level line. Towards these results, we develop a collection of estimates for Ising-type polymers and 2D random walks in a half-space holding uniformly over boundary conditions that can be superdiffusive. These extend results of many previous works on Ising-type polymers. We expect these estimates to find applications in several similar problems involving 1D interfaces in lattice models.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.07536",
+      "url": "https://arxiv.org/abs/2612.07536",
+      "title": "Linking Graphs and Unique Tensor Factorization of Matroids",
+      "authors": [
+        "Zihao Huang",
+        "Weikang Liang",
+        "Miao Wang",
+        "Suijie Wang"
+      ],
+      "abstract": "We establish a connection between tensor products of matroids and Cartesian products of graphs through a new invariant of nonempty simple matroids, called the linking graph. The linking graph of an abstract tensor product of connected simple matroids depends only on the factors and is given by the Cartesian product of their linking graphs. Using this invariant, we prove that every connected simple matroid of rank at least two admits a unique tensor-prime factorization up to isomorphism and reordering. We further show that every representation of a connected simple matroid over a field $\\mathbb F$ is projectively equivalent to a Kronecker product of $\\mathbb F$-representations of the factors in any given tensor factorization.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.07842",
+      "url": "https://arxiv.org/abs/2612.07842",
+      "title": "Permutahedral Classes and the Hodge-Riemann Relations for Matroids",
+      "authors": [
+        "Spencer Backman"
+      ],
+      "abstract": "Let $Π(v)$ be the permutahedron which is the convex hull of the $S_n$-orbit of the vector $v$ in $\\mathbb{R}^n$, and let $L_M^{Π(v)}$ denote the restriction of the support function of $Π(v)$ to the Bergman fan of a matroid $M$ with $n$ elements. We demonstrate that, along a one-parameter family of vectors $v$, the Hodge-Riemann forms for $L_M^{Π(v)}$, after diagonal changes of basis, converge to a direct sum of Hodge-Riemann forms for products of projective spaces. The nondegeneracy and signatures of the limiting forms, together with Poincaré duality, imply Hard Lefschetz and the Hodge-Riemann relations for classes $L_M^{Π(v)}$ sufficiently near the limit. By a standard argument, this implies the Kähler package for the full ample cone in the Chow ring of a matroid. The proof uses the simplicial generators, the local pullback and Gysin formulas for a flat, and a monomial basis coming from the $α$-decomposition of a matroid, which is closely related to the nested monomial basis. A novel feature of this proof of the Kähler package is that it does not involve any toric modifications; the entire proof takes place within a single Bergman fan.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.CO",
+        "math.AG"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.06772",
+      "url": "https://arxiv.org/abs/2612.06772",
+      "title": "Lin-Lu-Yau Curvature by Counting: Closed Formulas at Pairs of Vertices",
+      "authors": [
+        "Víctor Mijailovic",
+        "Mircea Petrache"
+      ],
+      "abstract": "Closed formulas for the Lin-Lu-Yau curvature were known essentially only for adjacent vertices. We show that, at arbitrary pairs of vertices satisfying combinatorial conditions on their neighbourhoods, the optimal transport problem that defines the curvature reduces to counting. Writing the curvature as an explicit term plus a maximum-weight matching between the two neighbourhoods, we split each neighbourhood into six layers according to distances and introduce tame and strongly tame pairs: at strongly tame pairs the curvature is a linear expression in the sizes of the layers, and at tame pairs this expression is a lower bound. For distance-regular graphs, under conditions that we verify for several classical families, this gives a formula in terms of the intersection numbers. It recovers in a unified way the curvature at all pairs of the Hamming graphs, the Johnson graphs and the halved cubes, and gives new formulas for the folded cubes, the Grassmann graphs, the Kneser graphs $K(n,2)$ and the non-adjacent pairs of Paley graphs, where the curvature equals $\\frac{3}{4}$ for every $q$. Beyond distance-regular graphs, we determine the curvature at all pairs of the Kneser graphs $K(n,k)$ with $n\\geq3k$. Finally, strong tameness is preserved by Cartesian products, by a tree-attachment construction and, under explicit conditions, by lexicographic products, and we compute the curvature of the resulting graphs.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.CO",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.07158",
+      "url": "https://arxiv.org/abs/2612.07158",
+      "title": "Toll and No-Toll Equilibrium in Corridor Problems with Heterogeneous Preferred Arrival Times and Endogenous Residential Location",
+      "authors": [
+        "Takara Sakai",
+        "Takashi Akamatsu",
+        "Koki Satsukawa"
+      ],
+      "abstract": "This study develops a framework that derives and compares the toll equilibrium (TE) state and the no-toll equilibrium (NE) state of a corridor network with multiple bottlenecks under heterogeneous preferred arrival times and endogenous residential location. The proposed approach derives both states semi-analytically, with the NE state expressed through the TE state. We first characterize the TE state by formulating the TE problem as a linear program that nests a one-dimensional optimal transport problem. We then construct the NE state from the TE state through the queue replacement principle (QRP), an equivalence between the queuing delay pattern in the NE state and the optimal toll pattern in the TE state. We prove the QRP when the capacities decrease toward the upstream end sufficiently fast relative to the slope of the schedule delay cost. Under this condition, the queuing delays, the arrival flows, the equilibrium costs, and the land rents of the NE state are recovered from the solution of the TE problem. As an application, we compare the staggering of preferred arrival times that minimizes the sum of the total commuting cost and the rescheduling cost between the TE and NE scenarios. We find that the optimal distribution of preferred arrival times differs between the two scenarios, because the presence of queues changes the effect of dispersing the demand on the total cost. By relating the TE state and the NE state, the proposed method provides a theoretical basis for comparing management policies between corridors with and without congestion pricing.",
+      "published": "2026-12-04",
+      "categories": [
+        "math.OC",
+        "econ.TH"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.05303",
       "url": "https://arxiv.org/abs/2612.05303",
