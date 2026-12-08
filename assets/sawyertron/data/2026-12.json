@@ -1,8 +1,527 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-07T23:52:09+00:00",
+  "generated_at": "2026-12-08T21:58:07+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.10976",
+      "url": "https://arxiv.org/abs/2612.10976",
+      "title": "deblais: A Network Simplex for Exact Optimal Transport in Linear Memory",
+      "authors": [
+        "Jean-Baptiste Keck"
+      ],
+      "abstract": "deblais is an exact solver for optimal transport between discrete measures: a C++17 library with a Python interface that solves the balanced, unregularized linear program between two clouds of weighted sites and returns a sparse plan with dual potentials. The widely used network simplex of Bonneel et al. stores a cost for every pair of sites. The network simplex of deblais computes costs from the coordinates, discards blocks of targets with a geometric bound, and keeps only a spanning tree and bounded candidate pools: at fixed dimension, its memory is linear in the number of sites. A coarse plan along a Hilbert curve gives a warm start, a separable transform prices Cartesian grids with squared distances, and a verifier bounds the error of returned plans. On independent clouds of 100,000 sites each, uniform in a square, with exactly balanced masses, deblais took a median of 3.25 s on one thread of an AMD EPYC 9655 and 0.662 s on sixteen over three instances; the simplex phase alone of Bonneel's solver took 1,298 s and 770 s, 399 and 1,164 times as long, and its process peaked at 170 GB against at most 332 MB. POT's lazy solver took 2,500 s on one thread and peaked at 2.65 GB. deblais was the fastest on each of the 42 instances, from 1,000 sites up. With $10^8$ sites per cloud in the plane, where the cost table would fill 80 petabytes, single solves on 192 threads took 64.6 minutes with random real masses and 17.4 hours with equal masses. On DOTmark images of side 512, where Bonneel's solver returned no plan under our limits, deblais solved all 450 pairs with medians of 15.4 s on one core and 3.30 s on sixteen. GridOT, an exact solver for grids, was often faster below side 128; at side 256 its one-core median on ten pairs was 12.2 s against 2.59 s. The approximate BSP-OT had the lowest median times from side 64, with single couplings costing 27 to 55% more than exact plans in the median.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.OC",
+        "cs.DS",
+        "cs.MS"
+      ],
+      "tags": [
+        "optimal transport",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.10641",
+      "url": "https://arxiv.org/abs/2612.10641",
+      "title": "Sharp penalization for stochastic block model order estimation",
+      "authors": [
+        "Andressa Cerqueira",
+        "Florencia Leonardi",
+        "Catherine Matias"
+      ],
+      "abstract": "We improve recent results on model selection for the stochastic block model, based on penalized maximum likelihood. Our ameliorations are in three directions: first we show that the penalized maximum likelihood estimator for the number $k$ of communities, with penalty of order $k^3\\log n$ (where $n$ is the number of nodes), is strongly consistent. Compared to recent results in the literature, this lowers the penalty function to $O(\\log n)$ and more precisely to a penalty that is only a factor $k$ greater than that of the classical Bayesian Information Criterion (BIC). Second, we prove the almost sure convergence of the estimator in the unbounded case, that is when the size of the candidate set is allowed to grow with the sample size. And third, we enlarge the graphs density range where the consistency results apply, only requiring divergent degree regime without a specific lower bound for the mean degree, as it was usual in the literature until now.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "tags": [
+        "stochastic block model"
+      ]
+    },
+    {
+      "id": "2612.11241",
+      "url": "https://arxiv.org/abs/2612.11241",
+      "title": "Buying Time in Temporal Graphs",
+      "authors": [
+        "Frank Kammer",
+        "Johannes Meintrup"
+      ],
+      "abstract": "Waiting in temporal graphs may be restricted to designated locations and limited in duration. We study Waiting Time Assignment, which asks for a minimum number of vertices at which waiting is permitted for one time step per visit, such that every vertex is reachable from a given source. We establish optimum-preserving equivalences to variants of Set Cover, yielding NP-completeness already with three connected snapshots and a transition from logarithmic approximability with one wait per witness to strong inapproximability with two waits. Approximation hardness persists even for a single target. On tree footprints, the problem remains NP-complete but is fixed-parameter tractable in the number of edges appearing more than once. Finally, we establish fixed-parameter tractability for temporal neighbourhood diversity and several temporal width parameters, whereas hardness persists for temporal modular-width and temporal cliquewidth at most three.",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.CC",
+        "cs.DS"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.11340",
+      "url": "https://arxiv.org/abs/2612.11340",
+      "title": "Techniques for taming temporal graphs",
+      "authors": [
+        "Kitty Meeks"
+      ],
+      "abstract": "Temporal graphs, in which the vertex-set remains fixed but the edge-set is subject to discrete changes over time, provide a useful formalism for modelling many real-world datasets, from social networks to transport networks. However, many fundamental concepts and results in graph theory do not transfer in a natural way to the temporal setting, and, in particular, even basic algorithmic questions become much more computationally challenging. In this article, we provide an overview of recent attempts to identify tractable cases for computational problems on temporal graphs, via the framework of parameterised complexity, and reflect on the major challenges in addressing this goal.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.CO",
+        "cs.CC",
+        "cs.DM"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.11535",
+      "url": "https://arxiv.org/abs/2612.11535",
+      "title": "Universal graphs for spanning trees",
+      "authors": [
+        "Zhen He",
+        "Nika Salia",
+        "Casey Tompkins"
+      ],
+      "abstract": "Chung and Graham asked for the minimum number $s(n)$ of edges in a graph on $n$ vertices containing every tree on $n$ vertices as a subgraph. We prove \\[ s(n)= (1+o(1)) \\mkern1mu n\\ln n. \\]",
+      "published": "2026-12-07",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.11595",
+      "url": "https://arxiv.org/abs/2612.11595",
+      "title": "Universality in random graphs via containers",
+      "authors": [
+        "Marcelo Campos",
+        "Patrick Morris",
+        "Robert Morris",
+        "Oliver Riordan"
+      ],
+      "abstract": "In this paper we prove universality in $G(n,p)$ for spanning bounded-degree graphs down to the $2$-density threshold. In particular, it follows from our main result that, for every fixed $Δ\\geq 2$ and $\\varepsilon > 0$, if $$p \\geq n^{-2/(Δ+2)+\\varepsilon},$$ then with high probability $G(n,p)$ contains every graph with $n$ vertices and $Δ(H) \\leq Δ$.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.10644",
+      "url": "https://arxiv.org/abs/2612.10644",
+      "title": "An Average-Case Talagrand Inequality with Applications to Quantum Speedups",
+      "authors": [
+        "Nikhil Bansal",
+        "Shachar Lovett",
+        "Makrand Sinha"
+      ],
+      "abstract": "Talagrand's convex distance inequality gives sharp concentration on the Boolean hypercube in terms of local Euclidean certificates. We prove a generalization in terms of averaged certificates, which applies when a function is sensitive to a coordinate at a few points but not on average. Our proof extends Marton's optimal transport approach to Talagrand's inequality, which works with couplings of probability distributions. We construct a new coupling that satisfies a global constraint using a quantitative analogue of Reimer's Butterfly lemma that was recently discovered by an LLM-based research system (arXiv:2611.09773). As an application, bounded functions with fractional certificate complexity $K$ can be $\\varepsilon$-approximated by decision trees of depth $\\mathrm{poly}(K, 1/\\varepsilon, \\log(1/δ))$ on all but a $δ$ fraction of the inputs. This proves a strong form of a conjecture of Aaronson and Ambainis, with consequences for quantum speedups and BPP vs. BQP.",
+      "published": "2026-12-07",
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.10874",
+      "url": "https://arxiv.org/abs/2612.10874",
+      "title": "The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes",
+      "authors": [
+        "Iva Janković",
+        "Apostolos Chalkis",
+        "Elias Tsigaridas",
+        "Vissarion Fisikopoulos"
+      ],
+      "abstract": "We present algorithmic and implementation advances for sampling uniformly from the boundary of a convex polytope. The problem is fundamental, with roots in optimization, where it was used to identify nonredundant constraints. It has recently found new applications in genome-scale metabolic modelling, where boundary points are flux states at which at least one reaction operates at a bound. These applications require polytopes of high dimension and complexity, which are beyond the reach of existing tools. The established method, Shake-and-Bake, moves along a single chord per step, so consecutive samples remain strongly correlated in high dimension. We introduce Billiard Shake-and-Bake (BSB), which replaces the single chord with a billiard trajectory that reflects off the facets a random number of times. We prove that BSB is reversible with respect to the uniform boundary measure and converges to it in total variation from every regular starting point. We provide efficient open-source implementations of BSB and of Shake-and-Bake. On 16 genome-scale metabolic models spanning dimensions 24 to 635, BSB reaches the target on every model in under 40 seconds of sampling time, while even our improved Shake-and-Bake reaches the same target on only 9 of 16 within one hour; where both succeed, BSB is 9.5-459x faster. This enables us to sample, to our knowledge for the first time, the boundaries of the human metabolic reconstructions Recon1, Recon2 and Recon3D (up to d = 4861).",
+      "published": "2026-12-07",
+      "categories": [
+        "stat.CO",
+        "cs.CG",
+        "math.OC",
+        "q-bio.QM"
+      ],
+      "tags": [
+        "convex polytope"
+      ]
+    },
+    {
+      "id": "2612.11684",
+      "url": "https://arxiv.org/abs/2612.11684",
+      "title": "Near-Optimal Streaming Submodular Maximization over Matroids",
+      "authors": [
+        "MohammadTaghi Hajiaghayi",
+        "Danny Mittal",
+        "Morteza Monemizadeh"
+      ],
+      "abstract": "We study the maximization of a monotone submodular function subject to a matroid constraint of rank $k$, when the elements arrive in adversarial order and the algorithm may use memory close to linear in $k$. For a single pass, the best known approximation ratio is $ρ_{*}\\approx 0.3178$, due to Feldman, Liu, Norouzi-Fard, Svensson and Zenklusen (\\emph{Math.\\ Oper.\\ Res.}, 2026)~\\cite{FLNSZ22}, while no hardness result below $1/2$ was known; $1/2$ is tight for a cardinality constraint (Feldman, Norouzi-Fard, Svensson and Zenklusen, \\emph{J.~ACM}, 2023)~\\cite{FNSZ20}. We show that no single-pass algorithm with $k poly(\\log(n))$ bits of memory achieves a ratio better than $0.31857$, within $0.00073$ of $ρ_{*}$. This holds already for coverage functions and partition matroids, and even if the algorithm knows the set system in advance. With multiple passes, we show that $Θ(1/ε)$ passes are necessary and sufficient for a $(1-1/e-ε)$-approximation. Our algorithm makes $O(1/ε)$ passes and stores $3k+1$ elements, improving the $O(ε^{-3})$ passes of Feldman et al. Conversely, every $p$-pass algorithm with memory subquadratic in the rank and polynomially many value queries has approximation ratio at most $1-1/e-Ω(1/p)$, already for a cardinality constraint.",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.11506",
+      "url": "https://arxiv.org/abs/2612.11506",
+      "title": "Iterative Rounding for Determinant Maximization and Real Stable Polynomials",
+      "authors": [
+        "Nikhil Bansal",
+        "Wenzheng Li",
+        "Mohit Singh",
+        "Yuze Xu"
+      ],
+      "abstract": "In the matroid-constrained determinant maximization problem, we are given vectors $v_{1},\\dots,v_{n} \\in \\mathbb{R}^{d}$ and a matroid $\\mathcal{M}$ on $[n]$ of rank $r \\ge d$, and the goal is to find a basis $B$ of $\\mathcal{M}$ maximizing $\\det(\\sum_{i \\in B} v_{i}v_{i}^{\\top})$. We give a deterministic polynomial-time $e^{O(d)}$-approximation algorithm for this problem, resolving the long-standing gap between estimation and approximation algorithms for general matroids and matching the known APX-hardness up to a constant in the exponent. Moreover, our approach is elementary and bypasses the non-constructive capacity bounds in previous works. We introduce a new, self-reducible convex relaxation and round it gradually to an integral basis guided by an entropic regularizer. More generally, our framework yields a deterministic $e^{O(d)}$-approximation algorithm for maximizing any homogeneous multiaffine real stable polynomial of degree $d$ with nonnegative coefficients over the bases of an arbitrary matroid of rank $r \\ge d$ (given a value oracle, or a randomized algorithm given a weaker coefficient oracle). Finally, as a step beyond real stable polynomials toward completely log-concave polynomials, we also obtain a deterministic $e^{O(d)}$-approximation for maximizing weighted matroid basis-generating polynomials.",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.10969",
+      "url": "https://arxiv.org/abs/2612.10969",
+      "title": "Characterization of graphs with second largest eigenvalue at most 1 and clique number at least 90",
+      "authors": [
+        "Chaohui Chen",
+        "Hangxi Cha",
+        "Haiying Shan"
+      ],
+      "abstract": "The problem of characterizing graphs whose second largest adjacency eigenvalue does not exceed 1 was posed by A. J. Hoffman and remains open in general. We resolve it for graphs with clique number at least 90. Let $λ_2(G)$ be the second largest eigenvalue of the adjacency matrix $A(G)$ of a graph $G$, and let $\\overline{G}$ denote the complement of $G$. Let $\\mathbf{b}_G\\in\\{0,1\\}^{V(G)}$ indicate the vertices belonging to a clique of size at least four in $G$. For every graph $G$ with $ω(G)\\geq 90$, we prove that $λ_2(G)\\leq 1$ if and only if $I-A(G)+\\mathbf{b}_G\\mathbf{b}_G^{\\mathsf{T}}\\succeq 0$. Equivalently, $λ_2(G)\\leq 1$ if and only if the marked graph $(\\overline{G},\\mathbf{b}_G)$ is a marked union of irreducible marked graphs, each of which is an induced marked subgraph of an extended generalized line graph, $(2K_1,\\mathbf{0})$, or an exceptional graph with all vertices marked. The clique number bound is sharp: we construct a graph $G^*$ with clique number 89 and $λ_2(G^*)=1$ for which $I-A(G^*)+\\mathbf{b}_{G^*}\\mathbf{b}_{G^*}^{\\mathsf{T}}\\not\\succeq 0$. The proof combines a maximum clique reduction with an exact enumeration of minimal forbidden marked graphs.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.11299",
+      "url": "https://arxiv.org/abs/2612.11299",
+      "title": "Counting and Concentration on Pseudorandom Hypergraphs",
+      "authors": [
+        "Arpon Basu",
+        "Max Hopkins"
+      ],
+      "abstract": "Motivated by recent progress in average-case hardness amplification and PCPs, we initiate the study of concentration of measure for pseudorandom hypergraphs. Let $X$ be a $d$-partite simplicial complex. Generalizing Hoeffding's bound for U-statistics (JASA '63), Dikstein and Hopkins (FOCS '24) Dikstein and Hopkins (FOCS '24) proved that for any $F \\subset X(k)$ of a sufficiently strong local-spectral expander $X$, the probability a random $s \\sim X(d)$ over-samples $F$ is at most \\[ \\Pr_{s \\sim X(d)}[\\mathbb{E}_{t \\subset s}[t \\in F] > μ(F) + α] \\leq \\exp\\left(-Ω\\left(α^2 \\frac{d}{k}\\right)\\right), \\] and that this is tight for worst-case $F$ despite the sum $\\mathbb{E}_{t \\subset s}[t \\in F]$ involving ${d \\choose k}$ indicators. In this work, we prove this barrier may be side-stepped if $F$ is \\emph{pseudorandom}: if every intersection of co-dimension two links of $F$ has no significant density bump over rectangles of exponentially small measure, the tail instead decays as \\[ \\Pr_{s \\sim X(d)}[\\mathbb{E}_{t \\subset s}[t \\in F] > μ(F) + α] \\leq \\exp\\left(-Ω\\left(α^2 {d \\choose k}\\right)\\right). \\] We show a link-intersection condition of this type is necessary to achieve such a bound. The technical core of our bound is a new \\emph{counting lemma} for pseudorandom $F$ in the spirit of the classic theory of quasirandom graphs of Chung, Graham, and Wilson (Combinatorica '89) and recent hypergraph analogs. In particular, for any sufficiently strong partite local-spectral expander $X(d) \\subseteq [N]^d$, family $H \\subset {[d] \\choose k}$, and pseudorandom $F \\subseteq X(k)$, the probability a random $s \\in X(d)$ is homomorphic to $H$ is at most \\[ \\Pr_{s \\sim X(d)}[\\forall I \\in H: s_I \\in F] \\leq (1+o(1))\\prod\\limits_{I \\in H} μ(F_I), \\] approaching the independent product of its (coordinate-wise) densities.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.CO",
+        "cs.CC",
+        "cs.DM"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.09407",
+      "url": "https://arxiv.org/abs/2612.09407",
+      "title": "Graph reconstruction from the colours observed along a random walk",
+      "authors": [
+        "Tuan-Minh Nguyen"
+      ],
+      "abstract": "We consider a simple random walk on an unknown connected simple graph with $n$ vertices. The vertices are coloured independently and uniformly at random with $m$ colours, independently of the walk. We prove that, as $n\\to\\infty$, the graph can be reconstructed up to isomorphism from the sequence of colours observed along the walk, with probability tending to one uniformly over all such graphs and all starting vertices, if and only if $m/n^{4/3}\\to\\infty$. This addresses a question raised by Benjamini, Kozma, Lovász, Romik and Tardos (2006).",
+      "published": "2026-12-06",
+      "categories": [
+        "math.PR",
+        "cs.DM",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.09735",
+      "url": "https://arxiv.org/abs/2612.09735",
+      "title": "Unbalanced optimal transport via branching diffusion processes",
+      "authors": [
+        "Wenjing Cao",
+        "Zhenjie Ren",
+        "Xiaolu Tan"
+      ],
+      "abstract": "We consider a probabilistic, particle-based formulation of unbalanced optimal transport (OT) between two finite measures on $\\mathbb{R}^d$ with possibly different total masses. In this formulation, the mass is carried by a controlled branching diffusion: each particle follows a controlled diffusion and, at a controlled rate, dies and is replaced by a random number of offspring. The transport cost is the expected running cost of the controls, and the marginal constraints are imposed on the marginal measures induced by the branching process at the initial and terminal times. We first introduce a strong formulation of the problem and an equivalent relaxed formulation. In additive-cost scenarios, we relate the problem to an OT problem for a single diffusion carrying a multiplicative mass process and, for controlled dynamics with zero volatility, to classical dynamic and static formulations of unbalanced OT. Under certain coercivity conditions, we prove that a Kantorovich-type duality holds with continuous dual potentials of polynomial growth, along with the existence of an optimal branching diffusion. Finally, we obtain a dual attainment result in a class of extended-real-valued functions, which characterizes the primal optimizers. A counter-example of non-attainment of the dual problem with finite-valued potentials is provided.",
+      "published": "2026-12-06",
+      "categories": [
+        "math.PR",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.09982",
+      "url": "https://arxiv.org/abs/2612.09982",
+      "title": "Dynamic Graph Orientation in $O(\\log \\log n)$ Amortized Time",
+      "authors": [
+        "Laxman Dhulipala"
+      ],
+      "abstract": "In 1999, Brodal and Fagerberg introduced an online algorithm that maintains an orientation of a fully dynamic graph of arboricity at most $α$ in which every vertex has $O(α)$ outgoing edges. Whenever an edge insertion pushes a vertex above the outdegree threshold, the algorithm flips all of its outgoing edges, repeating until every vertex is within the threshold. They showed that this online algorithm is $O(1)$-competitive with any offline algorithm maintaining $O(α)$ outdegree, and gave an offline strategy performing $O(\\log n)$ amortized flips per update. In this paper, we show that Brodal and Fagerberg's algorithm maintains an $O(α)$ orientation while performing $O(\\log\\log n)$ amortized flips and taking $O(\\log\\log n)$ amortized time per update.",
+      "published": "2026-12-06",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "dynamic graph"
+      ]
+    },
+    {
+      "id": "2612.09916",
+      "url": "https://arxiv.org/abs/2612.09916",
+      "title": "The McGee graph is the unique regular graph of girth seven and excess two",
+      "authors": [
+        "Slobodan Filipovski",
+        "Muhammad Alam"
+      ],
+      "abstract": "We prove that the McGee graph is the unique graph of minimum degree $d\\ge 3$ and girth at least seven whose order exceeds the Moore bound by two. A bound of Garbe reduces the problem to $d\\le 35$. The excess graph is a union of cycles, and each of its eigenvalues gives a cubic equation for the corresponding adjacency eigenvalues. If all these cubics were irreducible over the fields generated by the respective cycle eigenvalues, their roots would occur in triples of equal multiplicity, contradicting the trace of the adjacency matrix. An exact finite-field calculation and the first two spectral moments exclude the remaining possibilities for $d>3$.",
+      "published": "2026-12-06",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.09930",
+      "url": "https://arxiv.org/abs/2612.09930",
+      "title": "Multiplying Boolean Matrices on the GPU with Bicliques",
+      "authors": [
+        "Francesco Tosoni"
+      ],
+      "abstract": "In a large graph, many vertices often point to the same neighbours. These vertices and their common neighbours form a biclique, which can be stored as two short lists. Araya, Zagal, Hernández and Navarro multiply Boolean matrices directly in this form. We bring their method to the GPU, where we also find the bicliques. On four large web graphs, once the bicliques are found, squaring the adjacency matrix is 4.8 to 123 times faster than with the same GPU code without bicliques.",
+      "published": "2026-12-06",
+      "categories": [
+        "cs.DC",
+        "cs.DS",
+        "cs.MS"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.09398",
+      "url": "https://arxiv.org/abs/2612.09398",
+      "title": "Mathematical Foundations of Statistical Distances and Divergences",
+      "authors": [
+        "Zhengqi Lin"
+      ],
+      "abstract": "These notes develop the mathematics of comparing probability laws. The treatment organizes probability metrics, information divergences, integral probability metrics, kernel mean embeddings, energy distance, and optimal transport by the mechanism that defines each comparison. It distinguishes the modes of convergence controlled by the different families, examines their variational representations, and separates population discrepancies from the estimators and algorithms used to compute them. The notes also treat the comparison of statistical experiments and contraction of Markov operators, and use examples from testing, distribution shift, model evaluation, and robust decision-making to connect the mathematical distinctions to applications.",
+      "published": "2026-12-06",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.10032",
+      "url": "https://arxiv.org/abs/2612.10032",
+      "title": "Generative Couplings via Majorization-Minimization",
+      "authors": [
+        "Mathieu Chalvidal",
+        "Eric Vanden-Eijnden"
+      ],
+      "abstract": "We cast deep generative modeling as a functional minimization problem in the space of coupling distributions pairing a tractable source $μ_0$ to a targeted data distribution $μ_1$. Our generic functional objective is the sum of a concave functional $F$ measuring, for a given coupling $π$, the best regression cost achievable by a selected class of approximation models, and a convex term $G$ constraining the coupling, typically through its target marginal. We minimize this objective by iteratively constructing a Bregman divergence of $-F$ anchored at the current approximated coupling (Majorization), allowing to decrease the functional cost by solving a tractable convex problem (Minimization). The same formulation relates learning update proposed in \\textit{drifting models} or \\textit{WGANs} and motivates coupling updates for \\textit{flow matching} and \\textit{rectified flow}. For a hard marginal constraint, the exact update is an optimal transport projection of the model output onto the data, for which we prove monotone descent, characterize fixed points, and show that the smallest frozen-model gap over $K$ iterations decays as $O(1/K)$ up to controlled accumulated errors of jointly inexact MM steps (mini-batch or approximate transport, nonconvex regression). At finite batch size, we implement this projection with a debiased estimator: its expected update vanishes at the target for every batch size, it reduces to the projection as the batch grows. On ImageNet $256\\times256$, post-training a pretrained denoiser with our method lowers its FID to $\\textbf{1.03}$. In offline reinforcement learning, we train one-step policies reaching an average success rate of $\\textbf{90.2\\%}$ over 20 tasks of OGBench, without any iterative sampler at training or test time. Code repository: https://github.com/mathieuchal/majorization-minimization-couplings",
+      "published": "2026-12-06",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "stat.ML"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.08989",
+      "url": "https://arxiv.org/abs/2612.08989",
+      "title": "A short proof of the lower bound for disconnection by simple random walk",
+      "authors": [
+        "Xinyi Li"
+      ],
+      "abstract": "We give a short proof of the asymptotic lower bound for the probability that the trace of simple random walk on \\mathbb{Z}^d, d \\geq 3, disconnects a macroscopic body from infinity. We deduce this bound from the corresponding lower bound for random interlacements [Li-Sznitman, Electron. J. Probab. (2014)] by comparing the excursions of interlacement trajectories entering a box with those of a single walk and then letting the interlacement level tend to zero.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.09061",
+      "url": "https://arxiv.org/abs/2612.09061",
+      "title": "Escape times of the elephant random walk: moments, the critical constant, and the density of the limit at the origin",
+      "authors": [
+        "Hanene Mohamed"
+      ],
+      "abstract": "The elephant random walk is a random walk on the integers with complete memory: at each step it picks one of its past steps uniformly at random and repeats it with probability p, or reverses it otherwise. It is diffusive for $p<3/4$, critical at <p=3/4< and superdiffusive for $p>3/4$. We study the time it needs to leave a symmetric interval of half-width N in the critical and superdiffusive regimes, complementing recent works of André and Zuaznábar, of Ramírez-González and Machado, and of Qin, which determined its limit laws and the order of its mean. In the superdiffusive regime we express the leading constant through the density at the origin of the almost sure limit of the rescaled walk. This yields an explicit limit profile for the probability of staying in the interval up to time of order $N^2$, and a fast numerical method for that density. We determine the asymptotics of all positive moments of the escape time, which change form at a threshold order where a logarithmic factor appears, and we obtain sharp bounds on the survival probability over the whole intermediate range of times. At the critical point we determine the limit profile of the survival probability on the time scale $N^2$, and the asymptotics of all positive moments; in particular the mean escape time is asymptotic to $κN^2/\\sqrt{\\log N}$, with an explicit constant $κ$ whose numerical value is about 1.023. The proofs combine local limit theorems, an explicit sub-solution of the killed Kolmogorov equation, and a restart argument: an invariance principle from a macroscopic time, a time-reversal identity for the limiting diffusion, and a direct control of the paths that leave the interval and come back. Exact numerical computations support all results.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.08666",
+      "url": "https://arxiv.org/abs/2612.08666",
+      "title": "Maximum signless Laplacian spectral radius of bowtie-free graphs and characterization of extremals",
+      "authors": [
+        "Mainak Basunia",
+        "Pratima Panigrahi"
+      ],
+      "abstract": "Characterization of graphs that maximize spectral parameters under structural restrictions is a central problem in extremal spectral graph theory. A bowtie is the graph formed by two triangles sharing exactly one vertex, and a graph is bowtie-free if it contains no bowtie as a subgraph. In this paper, we determine the maximum signless Laplacian spectral radius of connected bowtie-free graphs with a prescribed number $m$ of edges and minimum degree at least two, and characterize the unique extremal graph for every admissible size. A notable feature of our characterization is that the extremal structure depends on the parity of $m$, with different graph families arising for odd and even sizes. For positive integers $a_1,\\ldots,a_s$, let $θ(a_1,\\ldots,a_s)$ denote the graph formed by $s$ internally disjoint paths of lengths $a_1,\\ldots,a_s$ joining the same pair of vertices. For odd $m=2k+1$ ($k\\ge1$), we prove that the unique extremal graph is $θ(1,2^k)$, where $2^r$ denotes $r$ repetitions of the entry $2$. The corresponding maximum signless Laplacian spectral radius is $\\frac{k+4+\\sqrt{k^2+8k}}{2}$. For even $m=2k$ ($k\\ge4$), we show that the unique extremal graph is $θ(1,2^{k-2},3)$, and the maximum signless Laplacian spectral radius is the largest root of $z^3-(k+6)z^2+(3k+14)z-16=0$. The exceptional small even-size cases are also determined. Furthermore, we establish a striking parity-dependent nonmonotonicity phenomenon: for every even $m\\ge8$, the maximum signless Laplacian spectral radius is strictly smaller than the corresponding maxima for both $m-1$ and $m+1$ edges.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian",
+        "spectral graph theory",
+        "spectral graph"
+      ]
+    },
+    {
+      "id": "2612.09211",
+      "url": "https://arxiv.org/abs/2612.09211",
+      "title": "Character estimates in compact Lie groups and L^{q}-mixing of word measures",
+      "authors": [
+        "Nir Avni",
+        "Itay Glazer",
+        "Peter Keevash",
+        "Noam Lifshitz"
+      ],
+      "abstract": "We obtain character bounds in compact classical Lie groups of the form $\\left|ρ(g)\\right|\\leqρ(1)^{1-ε}$, where $ε$ depends only on the trace $\\left|\\operatorname{tr}(g)\\right|$, uniformly over all irreducible characters $ρ$. When $\\left|\\operatorname{tr}(g)\\right|$ is not too small, the exponent is asymptotically optimal as the rank tends to infinity. As an application, we prove that, for every non-trivial word $w$ of length $\\ell(w)$, the associated word measure on a compact connected simple Lie group has $L^{\\infty}$-mixing time $O(\\ell(w)^{2})$, provided that the rank is sufficiently large in terms of $w$. Further applications include the sharp upper bound of $2$ for the $L^{1}$-mixing time of word measures and cutoff for conjugacy class random walks.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.GR",
+        "math.PR",
+        "math.RT"
+      ],
+      "tags": [
+        "random walk",
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2612.08697",
+      "url": "https://arxiv.org/abs/2612.08697",
+      "title": "Bounded-degree graphs with nonnegative Ollivier-Ricci curvature have polynomial volume growth",
+      "authors": [
+        "Shuliang Bai",
+        "Haoxuan Cheng",
+        "Bobo Hua"
+      ],
+      "abstract": "We prove polynomial volume growth for unweighted bounded-degree graphs with nonnegative Lin-Lu-Yau curvature (and hence nonnegative Ollivier-Ricci curvature). More precisely, if the maximum degree is at most d, then every ball of radius r contains at most $C r^{\\lfloor 3d/2\\rfloor-2}$ vertices, where $C$ depends only on $d$. For bipartite graphs, we obtain the improved bound $C r^{\\lfloor d/2\\rfloor}$, which is sharp. This resolves the polynomial growth conjecture proposed by Benson, Ralli, and Tetali [3].",
+      "published": "2026-12-05",
+      "categories": [
+        "math.DG",
+        "math.CO",
+        "math.MG"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.09053",
+      "url": "https://arxiv.org/abs/2612.09053",
+      "title": "The maximum degree of H-free process",
+      "authors": [
+        "Changxiang He"
+      ],
+      "abstract": "The $H$-free process, for some fixed graph $H$, is the random graph process defined by starting with an empty graph on $n$ vertices and then adding edges one at a time, chosen uniformly at random subject to the constraint that no $H$ subgraph is formed. Let $G$ be the random maximal $H$-free graph obtained at the end of the process. When $H$ is strictly $2$ -balanced, (\\textit{ Invent. Math.} 181(2010), 291- 336 ) showed that for some $c> 0$, with high probability as $n\\to\\infty$, the minimum degree in $G$ is at least $cn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, and conjectured that the maximum degree $Δ(G)\\leq c_Hn^{1-\\frac{v_H-2}{e_H-1}}(\\log n)^{\\frac{1}{e_H-1}}$, where $c_H$ is a constant depending only on $H$. In this paper, we verify this conjecture.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph",
+        "graph process"
+      ]
+    },
+    {
+      "id": "2612.08737",
+      "url": "https://arxiv.org/abs/2612.08737",
+      "title": "A Laplacian Spectral Approach to the Clique Number",
+      "authors": [
+        "Hareshkumar Jadav",
+        "Sudipta Mallik",
+        "Priyanshu Pant",
+        "Ranveer Singh"
+      ],
+      "abstract": "The clique number of a graph is the maximum size of a set of pairwise adjacent vertices. Given a positive integer $k$, deciding whether a graph has clique number at least $k$ is an NP-complete problem. Wilf's inequality provides a spectral lower bound for the clique number in terms of the largest adjacency eigenvalue. In 2018, Elphick and Wocjan proposed a stronger spectral bound using positive adjacency eigenvalues. We introduce a spectral bound using Laplacian eigenvalues, study it for several classes of graphs, and show that for almost all graphs it is stronger than both the Wilf and Elphick-Wocjan bounds.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "Laplacian eigenvalue"
+      ]
+    },
+    {
+      "id": "2612.08851",
+      "url": "https://arxiv.org/abs/2612.08851",
+      "title": "Extremal problems for feasible and weakly feasible parameters in graphs of large minimum degree",
+      "authors": [
+        "Changlong Shen",
+        "Leilei Zhang"
+      ],
+      "abstract": "Kelmans operations preserve or increase the values of many graph parameters. This makes them useful in studying extremal problems. In 2025, Ai, Lei, Ning, and Shi used this monotonicity to define weakly feasible parameters. This class includes the number of edges, the $A_α$-spectral radius, the counts of $k$-cliques and stars of a given size, the second Zagreb index, and the largest root of the matching polynomial. For graphs of fixed order, they determined the maximum of each weakly feasible parameter in three cases involving $2$-connected graphs with bounded circumference, connected graphs with bounded longest-path order, and connected graphs with bounded matching number. However, some extremal graphs have minimum degree as low as $1$ or $2$. We therefore study the same three problems for graph with a large minimum degree. We also consider feasible parameters and, in each case, determine the maximum and characterize all extremal graphs. As applications of our main theorems, we extend the Hamiltonicity and traceability results of Liu, Ning, and Wang to arbitrary upper bounds on circumference and longest-path order, respectively. For $P_k$-free graphs, we determine the maximum degree power sum at every order and give the exact uniqueness threshold sought by Ai, He, Liu, and Ning. We solve the path case of Nikiforov's Problem 24 by determining the maximum $A_α$-spectral radius of $P_k$-free graphs. We also give sharp adjacency and signless Laplacian spectral thresholds for long cycles, answering a question of Li and Ning.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2612.08948",
+      "url": "https://arxiv.org/abs/2612.08948",
+      "title": "Intrinsic-Dimension-Dependent Wasserstein Bounds for Denoising Diffusion Probabilistic Models",
+      "authors": [
+        "Kazuma Hiro"
+      ],
+      "abstract": "Many convergence bounds for denoising diffusion probabilistic models (DDPMs) depend on the ambient dimension. This dependence can make the bounds pessimistic for data with low intrinsic dimension, such as the image datasets studied by Pope et al. (2021). Huang et al. (2026) obtained Kullback--Leibler bounds for DDPMs with optimal dependence on the intrinsic dimension up to logarithmic factors. We prove a nonasymptotic bound on the 2-Wasserstein distance between the output of the original DDPM sampler and the forward marginal at an early stopping time $δ$. We impose a covering-number condition with intrinsic dimension $k$ on the bounded data support and a Lipschitz condition on the learned posterior mean. For suitable time grids and stopping times, the time-discretization term is at most $C\\exp\\left(\\frac{R^2}{e^{2δ}-1}\\right)κ\\sqrt{k\\log k}$ for a constant $C$, where $R$ is the support radius and $κ$ controls the step sizes. The bound also accounts for Gaussian initialization and for score estimation error measured in $L^2$ under the forward marginals. The proof combines synchronous coupling with the martingale property of the posterior mean and uses the I--MMSE identity, which relates mutual information and minimum mean-square error, to control the accumulated discretization error through the metric entropy of the data support.",
+      "published": "2026-12-05",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.07635",
       "url": "https://arxiv.org/abs/2612.07635",
@@ -115,6 +634,24 @@
       ],
       "tags": [
         "random walk"
+      ]
+    },
+    {
+      "id": "2612.10942",
+      "url": "https://arxiv.org/abs/2612.10942",
+      "title": "Information-Theoretic Lower Bounds for Community Detection from Aggregated Relational Data",
+      "authors": [
+        "Andrew Davison",
+        "Owen G. Ward"
+      ],
+      "abstract": "Aggregated relational data record how many of each survey respondent's contacts belong to each of several query sets. We determine when these counts recover the community partition of a degree-corrected block model at logarithmic degree, when the query sets may overlap and cut across communities and the analyst receives only the counts and the number of communities. With fixed numbers of communities and questions, the threshold is a projected Chernoff--Hellinger divergence $D_H$: the exponential cost of the cheapest response that respondents of two communities can both give, minimized over the degree values that each can take. If $D_H<1$, every estimator recovers the partition with probability $O(n^{-(1-D_H)/4}\\log n)$ under a uniform prior on the assignments. If $D_H\\geq1$, we show an estimator that learns the moments and maximizes likelihood over estimated degrees recovers the partition up to relabeling with probability tending to one, provided the limiting mean responses are distinct for a constant degree law, or point in distinct directions for any compactly supported one. We also derive impossibility bounds which hold in the regime where the number of communities grows as $K=n^{o(1)}$ and the number of distinct response patterns grows slowly enough that $d\\log(2+U)=o(\\log n)$, with $U$ the largest expected number of contacts in one pattern set, together with matching conditions on the sparsity of the graph and the balance of the communities.",
+      "published": "2026-12-04",
+      "categories": [
+        "stat.ME",
+        "math.ST"
+      ],
+      "tags": [
+        "community detection"
       ]
     },
     {
