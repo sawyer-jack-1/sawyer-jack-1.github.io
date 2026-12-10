@@ -1,8 +1,274 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-08T21:58:07+00:00",
+  "generated_at": "2026-12-10T00:57:25+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.13056",
+      "url": "https://arxiv.org/abs/2612.13056",
+      "title": "Shannon and Relative Entropy as Optimal Transport Distances: A Partial Matching Perspective",
+      "authors": [
+        "Rami V. Tabri"
+      ],
+      "abstract": "Observing an outcome restricts the probability mass compatible with what is observed. How should successive reductions in this mass be measured? I approach this question through partial optimal transport. The resulting geometry explains the logarithmic measurement and arithmetic aggregation of information in Shannon entropy, with the grouping property emerging as additivity of distances. The same geometry represents relative entropy as a Wasserstein distance. Experiments with equal relative entropy may nevertheless differ in their attainable testing risks. In a lifetime study where all inspection allocations at a fixed sample size have equal relative entropy, the geometry provides a criterion that selects a mixed design with smaller integrated testing regret than either pure design.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.12726",
+      "url": "https://arxiv.org/abs/2612.12726",
+      "title": "Cycle Counts in a Geometric Random Graph on the Discrete Circle",
+      "authors": [
+        "Xinxu Yao"
+      ],
+      "abstract": "This paper studies a geometric random graph model on the discrete circle $\\mathbb Z/N\\mathbb Z$, in which an edge between distinct vertices $u$ and $v$ is present independently with probability \\[p(u,v)=\\min \\left\\{ \\frac {c}{N^{1-α} ρ(u,v)^α},1 \\right\\},\\quad 0<α<1, \\] where $ρ(u,v)$ is the graph distance. The main focus is on the number of cycles of a fixed length, which provides a natural measure of the deviation from a tree-like structure. The expected number of $k$-cycles is shown to exhibit different asymptotic regimes depending on the relationship between $k$ and the decay parameter $α$. More precisely, it converges to a finite constant when $k(1-α)>1$, grows logarithmically in the critical case $k(1-α)=1$, and grows polynomially when $k(1-α)<1$. In addition, when $α<2/3$, the number of $k$-cycles is asymptotically Poisson distributed.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.12778",
+      "url": "https://arxiv.org/abs/2612.12778",
+      "title": "Maximal cliques in random graphs and hypergraphs: asymptotic enumeration, oscillations, localisation, and concentration",
+      "authors": [
+        "Olivier Bodini"
+      ],
+      "abstract": "We study the number M (r) n of maximal cliques of the random r-uniform hypergraph G (r) (n, p), where r $\\ge$ 2 and p $\\in$ ]0, 1[ are fixed; r = 2 is the Erdős-R{é}nyi random graph G(n, p). For graphs, we determine E(M n ) up to a factor 1 + o(1) as an explicit finite lattice sum, refining the estimate of Sakurai and Tokushige; we show that ln E(M n ) oscillates at the scale ln ln n, that almost all maximal cliques have one of two consecutive sizes close to log n -log log log n, where log = log 1/p , and that M n is concentrated. For hypergraphs with r $\\ge$ 3, the picture is different. Let K n be the real solution of ln(1/p) (___ Kn r-1 )___ = ln n. We show that almost all maximal cliques have size n ) up to a factor 1 + o(1) as a sum of two explicit terms, and we show that ln E(M (r) n ) oscillates at the much larger scale (ln n) (r-2)/(r-1) , with a profile 1 2 $θ$(1 -$θ$) in the fractional part $θ$ of K n . The leading term is r-1 r (___ (r-1)! ln(1/p) )___ 1/(r-1) (ln n) r/(r-1) , which disproves a conjecture of Sakurai and Tokushige for every r $\\ge$ 3. Finally, M (r) n /E(M (r) n ) $\\rightarrow$ 1 in L 1 for every r $\\ge$ 2.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.13484",
+      "url": "https://arxiv.org/abs/2612.13484",
+      "title": "Mixing Time of a Random Transpositions Chain on Dyck Paths",
+      "authors": [
+        "Gabriel Najmias",
+        "Prasad Tetali"
+      ],
+      "abstract": "We prove that the lazy version of the random-transposition chain on Dyck paths of length $2n$ mixes in $Θ(n\\log n)$ steps in total variation. At each step the chain chooses an unordered pair of positions uniformly and swaps the two steps, rejecting the swap if the path would go below the horizontal axis, hence the term \"lazy.\" This answers a question of Cohen, Tetali and Yeliussizov, who proved an $O(n^2\\log n)$ upper bound for this chain. The upper bound comes from revealing the path from both ends. Legal swaps control the entropy left after revealing either end, while a count of the possible middle segments bounds the dependence between them. The resulting entropy estimate reduces the problem to mixing from a warm start; the spectral-gap bound then completes the mixing argument. Tracking the midpoint height shows that at least $(1/2-o(1))n\\log n$ steps are needed to mix to distance $1/4$. The bounds on the spectral gap of the unnormalized exchange Laplacian $L_n$ are as follows: $(n+6)/3 \\le \\mathrm{gap}(L_n) \\le n$ for $n\\ge3$. An explicit eigenfunction gives the upper bound, and we conjecture that $\\mathrm{gap}(L_n)=n$ for every $n\\ge2$.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2612.12817",
+      "url": "https://arxiv.org/abs/2612.12817",
+      "title": "Extremal problems for nonbacktracking Kemeny's constant",
+      "authors": [
+        "Wei Li",
+        "Wensheng Sun",
+        "Yujun Yang"
+      ],
+      "abstract": "Let $G$ be a connected simple undirected graph of order $n$ and size $m$ such that $δ(G)\\ge 2$ and $G$ is not a cycle. A nonbacktracking random walk on $G$ is a random walk in which, at each step, the walker is not permitted to return to the vertex occupied one step earlier. We study two Kemeny constants associated with this walk: the directed-edge constant $\\KV(G)$ and the vertex first-hitting-time constant $\\KV(G)$. The former is the expected time to first reach a uniformly chosen target directed edge from any fixed initial directed edge, where the two orientations of each edge of $G$ are regarded as distinct states. The latter is the expected first hitting time of a target vertex when the initial and target vertices are sampled independently with probabilities proportional to their degrees and the first step is chosen uniformly among the neighbors of the initial vertex. In this paper, we obtain a cubic lower bound for $\\KV(G)$ from graphs consisting of two cliques joined by a chain of four-cycles. This gives a negative answer to the question raised by Breen et al. (2026) of whether $\\KV(G)$ always admits an $O(n^2)$ upper bound. We also prove that $\\KV(G)\\le 1+\\KE(G)$, which yields a cubic lower bound for $\\KE(G)$ from the same construction. Furthermore, we establish the universal upper bound $\\KE(G)\\le 18mn$. Consequently, the maximum of each constant over all such graphs of order $n$ is $Θ(n^3)$. This also resolves the extremal growth question raised by Breen et al. (2023), who asked whether quadratic growth is the largest possible order.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.13478",
+      "url": "https://arxiv.org/abs/2612.13478",
+      "title": "Local Latent Recovery in Infinite Gaussian Mixtures: Sharp Near-Polynomial Rates",
+      "authors": [
+        "TrungTin Nguyen",
+        "Dung Le",
+        "Nicola Bariletto",
+        "Nhat Ho"
+      ],
+      "abstract": "In infinite Gaussian location mixtures with compactly supported mixing distributions, the mixture density can be estimated at nearly parametric rates, whereas global recovery of the mixing distribution under optimal transport distances is generally limited to logarithmic rates. We show that this global limitation need not govern the recovery of local mixing features. Our analysis rests on a sharp global inverse bound for the sub-Gaussian Orlicz-Wasserstein distance, which is particularly sensitive to small amounts of mass displaced over long distances. For a countably discrete true mixing distribution, this bound yields much stronger control of local features: the fitted mass away from the true support, the mass of a separated block of atoms, and the mass, center, and spread within the cell of an isolated atom. With fixed positive separation and, where relevant, mass bounded away from zero, a Hellinger error of at most $\\varepsilon$ yields local error bounds of the form $\\exp(-c\\log(1/\\varepsilon)/\\log\\log(1/\\varepsilon))$. Consequently, any polynomial Hellinger estimation rate yields a near-polynomial local recovery rate $\\exp(-c\\log n/\\log\\log n)$. We illustrate this transfer for nonparametric maximum likelihood estimators and Dirichlet process mixture posteriors and establish analogous guarantees for cells constructed from the fitted mixing distribution. Matching lower bounds establish the sharpness of the global inverse bound and the near-polynomial minimax order in every fixed dimension. When the common covariance is unknown, density closeness alone still yields near-polynomial recovery of masses and centers, but not local spread. With an isolated atom, selecting the covariance of largest trace within a density confidence set also recovers the covariance and local spread at near-polynomial rates, which are minimax sharp in dimension one.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.12821",
+      "url": "https://arxiv.org/abs/2612.12821",
+      "title": "A Complete Three-Way Classification of Twist Polynomials of Binary Delta-Matroids",
+      "authors": [
+        "Qingying Deng",
+        "Zixia Lin"
+      ],
+      "abstract": "Gross, Mansour and Tucker introduced the partial-dual polynomial of a ribbon graph and asked under what conditions it is even, odd, or both even- and odd-interpolating. Zhao and Yan established a three-way classification of twist polynomials of binary delta-matroids. In this paper, we give a necessary and sufficient matrix criterion for determining which of the three cases occurs. We prove that the twist polynomial has exponents of a single parity if and only if every connected block of a symmetric binary representing matrix with a nonzero diagonal entry is involutory. In this case, its parity is determined by the orders of these blocks. Otherwise, both even and odd parity supports are interpolating.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.12347",
+      "url": "https://arxiv.org/abs/2612.12347",
+      "title": "Uniform Average Mixing on Paths: Computer-Assisted Certificates and Classification up to 63 Vertices",
+      "authors": [
+        "Shourya Viren"
+      ],
+      "abstract": "Given a graph with adjacency matrix $A$, let $U(t)=e^{itA}$ denote its continuous-time quantum walk and let $M(t)=U(t)\\circ\\overline{U(t)}$ be the corresponding mixing matrix. Uniform average mixing (UAM) asks whether there exists a probability measure $μ$ on time such that $\\int_{\\mathbb{R}} M(t)\\,dμ(t)=J/n$, where $J$ is the all-ones matrix. Baptista, Coutinho and Marques established UAM for the paths $P_3$ and $P_4$, while Kang subsequently obtained positive and negative criteria for paths, leaving $P_8$ as the first unresolved case. We prove that $P_8$ has UAM by constructing an explicit certificate consisting of seventeen rational sampling times and strictly positive weights. Its validity is established through exact algebra and interval arithmetic in three independent implementations. Applying the same method, we obtain certificates for sixteen further paths. Together with Kang's results, these settle the classification for all paths $P_n$ with $2\\leq n\\leq 63$: UAM holds precisely when no parity collision occurs among the associated Bohr frequencies. We also show that every certified case admits a compactly supported smooth sampling density. Finally, we identify a limitation of the one-parameter phase-ramp construction at $q=9$ and formulate the conjecture that parity collisions are the only obstruction for paths of arbitrary size.",
+      "published": "2026-12-08",
+      "categories": [
+        "quant-ph",
+        "math-ph",
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.13151",
+      "url": "https://arxiv.org/abs/2612.13151",
+      "title": "Exclusive Lasso: A network diffusion perspective",
+      "authors": [
+        "Clarence Chew",
+        "Subhro Ghosh",
+        "Samriddha Lahiry",
+        "Soumendu Sundar Mukherjee",
+        "Kin Aun Tan"
+      ],
+      "abstract": "The exclusive Lasso is a sparsity-inducing method that promotes coordinatewise sparsity within groups, rather than sparsity in the number of active groups. We develop a graph-diffusion formulation of the exclusive Lasso for structured predictors, in which the groups arise as the connected components of a weighted predictor graph. By diffusing coefficient magnitudes and suitably normalizing the resulting heat-kernel averages, we construct a convex penalty that interpolates between Euclidean-norm regularization and the exclusive Lasso, recovering the latter in the long-time limit. This formulation incorporates the geometry of the graph Laplacian directly into the penalty, allowing relationships among predictors within each group to influence regularization at finite diffusion times. For general convex and differentiable loss functions, we derive estimation and prediction guarantees by combining objective approximation with a localized curvature analysis. Our analysis also extends the existing statistical theory for the ordinary exclusive Lasso by establishing high-probability bounds under independent sub-Gaussian designs, allowing for unbounded predictors and improving upon the earlier error bounds. To give concrete examples, we specialize our general results to linear regression with Gaussian noise and to logistic regression. We further consider several notions of recovery, including signed-support recovery, active-group identification, and within-group representative selection, and establish sufficient conditions under which each can be achieved through thresholding and ranking. These results quantify the statistical effects of finite diffusion and provide a unified framework for analyzing exclusive regularization across a broad class of loss functions.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.ST",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.13440",
+      "url": "https://arxiv.org/abs/2612.13440",
+      "title": "Random Perturbations of Data Graphs: A Spectral Approach to Robust Data Embedding",
+      "authors": [
+        "Keshav Acharya",
+        "Pitambar Acharya",
+        "Deepak Bastola"
+      ],
+      "abstract": "We study finite random Schrödinger operators obtained by adding an independent random diagonal potential to the combinatorial Laplacian of a weighted data graph. The resulting operator models node-level heterogeneity and provides a framework for analyzing the robustness of spectral embedding and clustering under random perturbations. We establish deterministic and high-probability bounds for the simultaneous displacement of the eigenvalues and show that, for Gaussian and more generally sub-Gaussian disorder, the perturbation scale is of order $σ\\sqrt{\\log n}$. Assuming that the Fiedler eigenvalue of the clean graph Laplacian is simple, we derive quantitative bounds for the corresponding perturbed eigendirection using its spectral separation. These estimates are combined with coordinate margins of the Fiedler vector to obtain high-probability bounds on clustering disagreement and a sufficient condition for exact preservation of the clean two-way spectral partition. Numerical experiments on a synthetic data graph and on Zachary's Karate Club network illustrate the theoretical estimates and examine eigenvalue displacement, eigenvector stability, clustering robustness, and finite-dimensional eigenvector concentration under increasing disorder.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.SP",
+        "math.CO"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.13631",
+      "url": "https://arxiv.org/abs/2612.13631",
+      "title": "Asymptotically optimal edge placement for algebraic connectivity in cycle graphs",
+      "authors": [
+        "Javier Perez Alvaro",
+        "Jianru Shen"
+      ],
+      "abstract": "We ask where to add $p$ edges to the cycle $C_n$ to maximize its algebraic connectivity. Each new edge adds a positive semidefinite matrix of rank one to the Laplacian, so Weyl's interlacing inequalities bound the resulting algebraic connectivity by the $(p+1)$st positive Laplacian eigenvalue of the cycle, counting multiplicity. We first solve the corresponding placement problem on the unit circle, where we attain the interlacing bound for every $p$. We then use the continuum solution to construct placements on $C_n$ that, for fixed $p$, come within $O(n^{-3})$ of the interlacing bound. Setting $k=\\lfloor p/2\\rfloor+1$, we prove that the maximum algebraic connectivity is $4π^2k^2/n^2+O(n^{-3})$ as $n\\to\\infty$. For even $p$ and $2k\\mid n$, we compute the coefficient of $n^{-3}$ for each placement in our construction. We also obtain two exact results for finite cycles. When $4\\mid n$ and $n\\geq8$, two perpendicular diameters form the unique optimal pair up to symmetry. When $6\\mid n$, three equally spaced diameters attain the interlacing bound.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "Laplacian eigenvalue"
+      ]
+    },
+    {
+      "id": "2612.12703",
+      "url": "https://arxiv.org/abs/2612.12703",
+      "title": "Causal distance: comparing randomized computations that must be matched in time",
+      "authors": [
+        "Sebastian Ben Daniel"
+      ],
+      "abstract": "Two randomized programs can produce identically distributed outputs while committing to them at different moments: one reads its answer off the first coin, the other off the last. Comparing output distributions cannot see this. Before each fair input bit arrives, let a matching of the two runs choose, from the two pasts only, whether the second tape copies that bit or flips it. The causal distance is the least probability that the outputs then disagree. On $N$ fair bits it is Hamming distance minimized over automorphisms of the complete binary tree, the dyadic case of the adapted (bicausal) Wasserstein distance, and distance zero is isomorphism of labelled trees. We prove that the prediction-process rank hierarchy on $N$ fair bits has exactly $\\lfloor N/2\\rfloor$ levels, against $N-1$ for general processes, and that at even height $2r$ exactly one pair of orbits agrees through rank $r-1$, at distance $2^{-r}$. We show what the distance measures. The value of an interactive proof is an affine function of the distance between two explicit programs. Deciding whether a coupling computed by small circuits reaches a given disagreement is MA-complete at inverse-polynomial gaps and NP^PP-complete in general. Exact memory after time-respecting recoding is the number of residual types, and a computation far from its complement must reveal its output gradually. We then map the complexity of computing the distance, where reading the random bits out of time order is the main source of hardness: exact polynomial-time algorithms for chronological branching programs, PSPACE-completeness at several gaps, the picture for polynomials of degree two and three over $\\mathbb{F}_2$, counting-hierarchy bounds, and an unconditional query lower bound. We close with open problems.",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CC",
+        "cs.DM"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.12753",
+      "url": "https://arxiv.org/abs/2612.12753",
+      "title": "Third-moment $p$-Wasserstein bounds for self-normalized central limit theorems",
+      "authors": [
+        "Zhi-Jun Cai",
+        "Xiao Fang"
+      ],
+      "abstract": "In the (multivariate) central limit theorem for standardized sums, it is known that the optimal $O(n^{-1/2})$ rate in $p$-Wasserstein distance, $p \\geq 1$, is attainable if the summands have finite $(p+2)$th moments, which is also necessary in general. In this paper, we show that, for self-normalized sums, finite third moments suffice to attain this rate for every fixed $p \\geq 1$. The proof combines an adaptation of recent $p$-Wasserstein bounds for sums of bounded random vectors with a truncation argument and a new $p$-Wasserstein bound for self-normalized sums containing a large Gaussian component. We also discuss connections with Cramér-type moderate deviation results, particularly those for Hotelling's $T^2$-statistic.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.13046",
+      "url": "https://arxiv.org/abs/2612.13046",
+      "title": "Non-asymptotic bounds for the random Rotar central limit theorem via Trotter operators",
+      "authors": [
+        "Tran Manh Tuong"
+      ],
+      "abstract": "We give a Trotter-operator proof of the sufficiency part of the non-classical Rotar central limit theorem for sums of a random number of independent, not necessarily identically distributed random variables, together with explicit non-asymptotic bounds. The proof avoids characteristic functions, asymptotic infinitesimality, and any uniform bound on the variance sums: integration by parts on the Taylor remainder yields a single-summand representation that self-normalizes through the global bound $\\int_{\\mathbb{R}} |u|\\,|F_j(u) - Φ_j(u)|\\,du \\le σ_j^2$. In terms of a parameter-free Rotar characteristic $κ_{ν_n}^{\\mathrm{rand}}$ we obtain Trotter-distance bounds, $Δ_{ν_n} \\le 4.12\\,(κ_{ν_n}^{\\mathrm{rand}})^{1/4}$ in Kolmogorov distance and $W_1 \\le 2.79\\,(κ_{ν_n}^{\\mathrm{rand}})^{1/3}$ in $1$-Wasserstein distance without third-moment assumptions, and we show that no universal bound with exponent above $1/3$ (Kolmogorov) or $2/3$ ($W_1$) holds in the Rotar class. Anscombe-type oscillation on the variance clock extends the result to dependent random indices and stopping times without Feller's condition. The core operator-theoretic and metric bounds are machine-checked in Lean 4, and three examples illustrate non-Feller mixtures, random-index separation, and dependent stopping times.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.11846",
+      "url": "https://arxiv.org/abs/2612.11846",
+      "title": "Optimal self-normalized Cramér-type moderate deviation principles, improved optimal transport and weak dependence",
+      "authors": [
+        "Moritz Jirak"
+      ],
+      "abstract": "We prove a self-normalized Cramér moderate deviation estimate for the sum of weakly dependent observations with optimal $n^{-1/2}$ rate. Under a fourth moment and (stretched) exponential or faster decay of dependence, the relative error has the same order as in the classical theorem for independent observations, throughout a range growing as a power of the sample size. A key feature of our results is a novel, debiased long-run variance estimator. As an application, subject only to polynomial decay of weak dependence, we show convergence of the CLT with optimal rate for the Wasserstein distance $\\W_p$ for any $p \\geq 4$, given $p$ moments. This improved moment condition is in stark contrast to the classical $\\W_q$, $q \\leq p-2$ non self-normalized result. A concrete example demonstrates that in general, one cannot go beyond $q \\leq p$. For zero mean i.i.d. sequences, we show that $p \\geq 3$ suffices to control $\\W_q$ for any $q \\geq p$, and this result can be extended to $m$-dependent, weakly dependent functions with $m \\to \\infty$, if $p \\geq 4$.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.10976",
       "url": "https://arxiv.org/abs/2612.10976",
@@ -20,6 +286,23 @@
       "tags": [
         "optimal transport",
         "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.12105",
+      "url": "https://arxiv.org/abs/2612.12105",
+      "title": "Graph Augmentation for Minimizing Effective Resistances using Column Subset Selection",
+      "authors": [
+        "Prasanth Yalamanchili",
+        "Aditya Bhaskara"
+      ],
+      "abstract": "A common goal in network design is to augment a given graph in order to improve its \"connectivity\". In this paper we consider connectivity metrics based on effective resistances between vertices. The Kirchhoff index of a graph is defined as the average of all the pairwise effective resistances between vertices (and is proportional to the trace of the Laplacian inverse). The resistance diameter is defined as the maximum pairwise effective resistance. Both these quantities have been used as metrics for \"well-connectedness\" of a graph. For each of these objectives, we consider the following problem: given a budget $k$, add at most $k$ new edges (of unit resistance) to a graph so as to minimize the objective value of the resulting graph. In this paper, we develop new approximation guarantees for both the objectives that significantly improve upon known results. The key to our algorithms is a novel connection between minimizing the objectives above and \"column-wise\" variants of the popular column subset selection problem (CSS). Informally, the aim is to choose $k$ columns of a given matrix so that every other column can be approximated well using the span of the chosen columns. We design new local-search based algorithms for these variants of CSS, which form our main algorithmic contribution; these then allow us to obtain new approximation guarantees for graph augmentation.",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "effective resistance"
       ]
     },
     {
@@ -231,6 +514,24 @@
       ],
       "tags": [
         "random graph"
+      ]
+    },
+    {
+      "id": "2612.12100",
+      "url": "https://arxiv.org/abs/2612.12100",
+      "title": "A quantitative independence criterion for multiple stochastic integrals",
+      "authors": [
+        "Solesne Bourguin",
+        "Ciprian A. Tudor",
+        "Jérémy Zurcher"
+      ],
+      "abstract": "We establish the first quantitative version of the Üstünel--Zakai independence criterion for vectors of multiple Wiener--Itô integrals. Let $\\mathbb F=(I_{p_1}(f_1),\\ldots,I_{p_d}(f_d))$ and $\\mathbb G=(I_{q_1}(g_1),\\ldots,I_{q_e}(g_e))$ be two such vectors of arbitrary chaos orders, defined with respect to a common isonormal Gaussian process over a separable Hilbert space. For a pair of multiple integrals $F=I_p(f)$ and $G=I_q(g)$, the independence defect $Δ_{p,q}(f,g)=\\operatorname{Cov}(F^2,G^2)$ vanishes if and only if $F$ and $G$ are independent, by the results of Üstünel--Zakai and Rosiński--Samorodnitsky. We show that $d_2(\\mathcal L(\\mathbb F,\\mathbb G),\\mathcal L(\\mathbb F)\\otimes \\mathcal L(\\mathbb G))\\leq C_{\\mathbf p,\\mathbf q} \\boldsymbolΔ(\\mathbf f,\\mathbf g)^{1/2}$, where $d_2$ is the smooth Wasserstein distance and $\\boldsymbolΔ(\\mathbf f,\\mathbf g)=\\sum_{i=1}^{d}\\sum_{j=1}^{e} Δ_{p_i,q_j}(f_i,g_j)$ is the total independence defect. Analogous bounds hold for the Wasserstein distances $W_1$ and $W_2$, with exponent $1/4$. The constants depend only on the chaos orders, and both exponents are optimal. Our bounds are explicit and non-asymptotic, require no assumptions on the marginal laws, and quantify the asymptotic independence criterion of Nourdin and Rosiński. The proof combines Gaussian interpolation between the joint law and the product of its marginals, Malliavin integration by parts, and a product-formula estimate for cross-contractions.",
+      "published": "2026-12-07",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
       ]
     },
     {
@@ -668,6 +969,24 @@
       "published": "2026-12-04",
       "categories": [
         "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.07662",
+      "url": "https://arxiv.org/abs/2612.07662",
+      "title": "Settling the Approximability of $k$-Set Packing, $k$-Dimensional Matching, and $k$-Matroid Intersection",
+      "authors": [
+        "MohammadTaghi Hajiaghayi",
+        "Danny Mittal"
+      ],
+      "abstract": "In $k$-Set Packing we are given a family of sets, each of size at most $k$ and possibly weighted, and seek a maximum-weight subfamily of pairwise disjoint sets. $k$-Dimensional Matching is the special case in which the ground set is split into $k$ parts and every set has exactly one element in each part. Both are special cases of $k$-Matroid Intersection and, more generally, of $k$-Matchoid, in which every item lies in the ground sets of at most $k$ matroids given by independence oracles. We show that for all four problems, weighted and unweighted, the best approximation ratio achievable in polynomial time is $(1/4+o(1))k$, unless $\\mathsf{NP}\\subseteq\\mathsf{BPP}$. Our algorithm for $k$-Set Packing is deterministic, runs in time $F(k)\\cdot n^7\\log^2 n$, and achieves ratio $k/4+O(k\\log\\log k/\\log k)$ for weights and $k/4+O(\\sqrt k)$ for unit weights, improving the previous best ratios $(k+1)/3+ε$ and $\\approx0.4226k$. We prove that $k$-Dimensional Matching is NP-hard to approximate within $k/(4+ε)$ under randomized reductions, improving $k/(8+ε)$ of Minzer and Zheng (STOC 2026). The algorithm extends to Maximum Weight Independent Set in $K_{1,k+1}$-free graphs, matching the known hardness. For weighted $k$-Matchoid we give a randomized algorithm with ratio $(1/4+ε)k$ in time $f(k,ε)\\cdot N^{g(ε)}$, improving the ratios $k/2+ε$ for unit weights of Lee, Sviridenko and Vondrák (STOC 2010) and $k/2+o(k)$ of Singer and Thiery (SODA 2027). In the oracle model, $1/4$ is optimal unconditionally: for these problems and for Matroid $k$-Parity, no randomized algorithm making polynomially many independence queries achieves ratio $k/(4+ε)$.",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.DS",
+        "cs.CC"
       ],
       "tags": [
         "matroid"
