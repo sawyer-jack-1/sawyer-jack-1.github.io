@@ -1,8 +1,449 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-10T00:57:25+00:00",
+  "generated_at": "2026-12-11T03:35:48+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.16057",
+      "url": "https://arxiv.org/abs/2612.16057",
+      "title": "Discrete approximations of Feller's Brownian Motions",
+      "authors": [
+        "Liping Li",
+        "Zhangjie Wang"
+      ],
+      "abstract": "We establish discrete approximations of Feller's Brownian motions (FBMs) on the half-line with arbitrary admissible boundary parameters. Unlike previous approaches based on power-law scaling of boundary transition probabilities, our approximations are constructed by directly modifying the sample paths of the limiting processes. When the reflection parameter vanishes and the boundary jumping measure is finite, the construction proceeds by discretizing successive Brownian path segments, holding times, and restart locations. In the remaining cases, we use the pathwise representation of FBMs based on three successive operations: a generalized Skorokhod problem driven by Brownian motion and a subordinator, a time change accounting for boundary sojourn, and killing determined by boundary local time. The corresponding discrete approximations are obtained using simple random walks, compound Poisson random variables, and geometric holding times. Our results extend previous pathwise approximation theorems to general boundary jumping measures and, in particular, cover the purely jumping case left open by earlier approximation schemes.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.16630",
+      "url": "https://arxiv.org/abs/2612.16630",
+      "title": "Recurrence of local limits in hyperbolic three-space",
+      "authors": [
+        "Itai Benjamini"
+      ],
+      "abstract": "Every local (BS) limit $(G,o)$ of finite connected subgraphs of the dyadic box graph in hyperbolic three-space is almost surely recurrent. For every such limit, the expected range of simple random walk on $G$ from $o$ up to time $n$ is at most $C n/\\log\\log n$ for large $n$, averaging over the rooted graph and the walk. On the dyadic horoball, the BS limit of growing graph balls, the expected range is of order $n/\\log\\log n$.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.16592",
+      "url": "https://arxiv.org/abs/2612.16592",
+      "title": "Invariant Multi-Marginal Optimal Transport",
+      "authors": [
+        "Kevine Meugang Toukam"
+      ],
+      "abstract": "We study multi-marginal optimal transport under independent global transformations of the marginals. We first introduce a static invariant MMOT problem and establish existence of optimal alignments, a diagonal gauge reduction, and a comparison with pointwise quotient relaxation. For convex costs covered by the dynamical formulation of Pass--Shenfeld \\cite{pass2025dynamical}, we derive an invariant moving-frame problem and prove an exact dynamic--static equivalence. The connected group $SO(d)^n$ appears dynamically, while the full orthogonal group $O(d)^n$ is recovered through finitely many reflection branches. For quadratic barycentric costs, the invariant problem becomes a Procrustes--Wasserstein barycenter problem, and for Gaussian marginals we obtain explicit optimal values, alignments, barycenter covariances, and optimal couplings. Finally, under suitable fixed-endpoint action assumptions, we formulate an intrinsic Riemannian version of the Pass--Shenfeld dynamic problem through fixed-endpoint actions and extend the moving-frame construction to isometric Lie-group actions. A finite-volume primal--dual computation illustrates the moving-frame dynamics for three planar marginals.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.16418",
+      "url": "https://arxiv.org/abs/2612.16418",
+      "title": "Improved Approximation Algorithms for Two Spanning Tree Problems",
+      "authors": [
+        "Zhenrui Zhang",
+        "An Zhang"
+      ],
+      "abstract": "We present deterministic approximation algorithms for two spanning tree problems on connected undirected graphs, improving upon the previous $1/2$-approximation for both. For Maximum Weight Internal Spanning Tree with nonnegative vertex weights, we obtain a $7/10$-approximation algorithm. For Maximum Leaf Spanning Tree, we obtain a $(2/3+ε)$-approximation algorithm. For the first problem, we optimize a concave function of the fractional degrees and use a maximum-entropy rounding scheme on a sparse support with the same degrees. For the second, we round a fractional cover by small rooted trees via a random ordering of the trees followed by cycle repair. To exceed the local $2/3$ bound, we compare additional trees obtained from high-degree vertices, short cycles, and a large-girth leaf bound. Both rounding schemes are derandomized by the method of conditional expectations.",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.16427",
+      "url": "https://arxiv.org/abs/2612.16427",
+      "title": "Complementary spectral extremals for weighted joins",
+      "authors": [
+        "Xianhao Meng",
+        "Yuwan Zhang",
+        "Zhiyuan Zhang"
+      ],
+      "abstract": "Inspired by the research on Hermitian adjacency matrix of Mohar and Nordhaus-Gaddum type problem, we prove a series of results on complementary spectral extremal values and graphs for weighted joins. We firstly determine a sharp upper bound of the sum of the spectral radius of the adjacency matrix of weighted joins of balanced graphs and its complementary $M_γ(G_1,G_2)$ is $n-1+\\sqrt{(n-1)^2+4γ^2n^2}$, and show that the unique extremal pair for complementary weighted joins of balanced graphs is complete-empty pair $(K_n, \\overline{K_n})$. For unbalanced graphs, we prove that the maximum is attained by a pair of threshold graphs. Then we prove several analytic results for the extremal value when the parameter $τ\\to0$ or $τ\\to\\infty$. We also construct graphs of orders $2$ and $7$ whose sum exceeds the complete-empty value for every positive $τ$. Finally, we proposed an open problem on the extremal value and graph for fixed $(a,b,τ)$, which leads to our future research.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.16109",
+      "url": "https://arxiv.org/abs/2612.16109",
+      "title": "Affine invariant convergence of Fisher--Rao gradient flows and their discretizations for Gaussian variational inference",
+      "authors": [
+        "Zheyuan Lai",
+        "Yifan Chen"
+      ],
+      "abstract": "Gradient flows provide a common geometric approach to sampling and variational inference. We study the Fisher--Rao gradient flow, also known as the natural-gradient flow, for Gaussian variational inference. In addition to the often-quoted invariance under reparameterization of the variational family, the flow is \\emph{affine invariant}: applying an invertible affine map to the target and the initial Gaussian transforms the whole trajectory accordingly, unlike standard Wasserstein gradient flows in optimal transport geometry. For smooth, strongly log-concave targets, we first prove global convergence of the flow at a rate that depends only on the condition number in the best linear coordinates. We derive two natural affine-invariant discretizations using Riemannian gradient descent and Bregman proximal methods. Both have global convergence guarantees with exact or sampled Gaussian expectations, and variance reduction improves the sampling bounds. Near the optimum, the convergence rate of the flow exhibits \\textit{logarithmic} rather than linear dependence on the condition number in fixed dimension, and we also provide sharp rates when the dimension and condition number grow together in different scaling regimes. Experiments on synthetic targets and Bayesian logistic regression illustrate the theory and show practical advantages of the Fisher--Rao methods.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.ST",
+        "math.OC",
+        "stat.ML"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.16355",
+      "url": "https://arxiv.org/abs/2612.16355",
+      "title": "On the location of the minimal sample spacing: exact distributions and asymptotic properties",
+      "authors": [
+        "Ismihan Bayramoglu"
+      ],
+      "abstract": "We study the midpoint of the shortest interior spacing between consecutive order statistics in an independent sample from an absolutely continuous distribution. An exact joint density of the midpoint, the minimum spacing and its rank is obtained in terms of restricted ordered integrals, which admit a recursive evaluation. For uniform and exponential populations, conditional beta and exponential-spacing representations yield explicit finite-sample distribution functions and densities. In the exponential case, the midpoint is stochastically larger than an exponential random variable with twice the parent rate, and its exact Wasserstein distance from this limiting distribution is obtained. Under square integrability of the parent density, the midpoint converges to the normalized squared density, independently of the suitably normalized minimum spacing, as a consequence of the classical minimum-interpoint-distance theorem. A Monte Carlo study illustrates the finite-sample formulas and convergence for uniform and exponential samples.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.14143",
+      "url": "https://arxiv.org/abs/2612.14143",
+      "title": "On the number of edges of the convex hull of a planar random walk without the general position assumption",
+      "authors": [
+        "Aleksandr Mysliuk"
+      ],
+      "abstract": "We generalize the cyclic permutation lemma of Baxter to arbitrary planar vectors with nonzero sum. Using this generalization, we obtain an exact formula for the expected number of edges of the convex hull of a planar random walk in terms of probabilities associated with its partial sums. The formula requires only that the increments be independent and identically distributed. For the simple symmetric random walk on $\\mathbb{Z}^2$, we prove the asymptotic formula $\\mathbb{E}V_n=2\\ln n+c_0+O(\\frac{\\ln n}{\\sqrt{n}})$ as $n\\to\\infty$, where $V_n$ is the number of edges of the convex hull of the first $n+1$ partial sums and $c_0$ is given by a convergent series. The leading asymptotic term is the same as in the general position case.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.15157",
+      "url": "https://arxiv.org/abs/2612.15157",
+      "title": "A short proof of polynomial growth under nonnegative Ollivier--Ricci curvature",
+      "authors": [
+        "Yanlong Ding",
+        "Shiping Liu",
+        "Chiyu Zhou"
+      ],
+      "abstract": "We consider a weakly reversible Markov chain whose positive off-diagonal transition probabilities are bounded away from zero. We prove that such a chain has polynomial growth with respect to counting measure whenever it has nonnegative Ollivier-Ricci curvature. Our short proof relies on estimates for the Laplacian of the distance function to a sphere.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.PR",
+        "math.CO",
+        "math.DG"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.15319",
+      "url": "https://arxiv.org/abs/2612.15319",
+      "title": "Effective Resistance in Random Hierarchical Networks",
+      "authors": [
+        "Ido Galis",
+        "Ori Gurel-Gurevich",
+        "Yuval Peled"
+      ],
+      "abstract": "We define and explore the notion of Random Hierarchical Networks (RHN), which are a generalization of Hambly and Jordan's Series-Parallel graph. A RHN is a random sequence of graphs, where at each step we either replace or add to each edge of the graph an IID copy of some random doubly rooted graph. We prove general conditions for the sequence of effective resistances to tend to 0 or $\\infty$ and study the behavior of some natural RHNs.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "effective resistance"
+      ]
+    },
+    {
+      "id": "2612.14793",
+      "url": "https://arxiv.org/abs/2612.14793",
+      "title": "Community detection in AI-agent social networks: A comparative study of Moltbook",
+      "authors": [
+        "Jenan Moosa"
+      ],
+      "abstract": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.SI"
+      ],
+      "tags": [
+        "stochastic block model",
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.15340",
+      "url": "https://arxiv.org/abs/2612.15340",
+      "title": "When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport",
+      "authors": [
+        "Harrison Lemley"
+      ],
+      "abstract": "This paper builds on a recent line of research regarding the Bregman Douglas-Rachford splitting method (BDRS) introduced by Ma, Xiao, and Zhao for optimal transport by studying the question of its convergence as a matrix scaling algorithm. On the side of failure to converge, positive real matrices of shape $4\\times3$ and $3\\times4$ for which BDRS has an attracting cycle are presented, having much smaller shapes than Ma's original $36\\times6$ counterexample which is proved here to have a cycle which is a saddle. A lemma lifts these counterexamples to any shape $m\\times n$ with $m,n\\ge3$ and at least one greater than $3$, so that every such shape admits an explicit counterexample and a positive-measure set of inputs for which BDRS fails to converge. A $33\\times6$ counterexample with largest cross-ratio less than $2^{48}$, much smaller than that of Ma's counterexample, is also presented. On the side of convergence, the paper also proves convergence for all positive matrices with at most $2$ rows or at most $2$ columns, and for any positive matrix with any shape as long as its largest cross-ratio is at most $43$, improving on Ma's $7+4\\sqrt3\\approx13.93$. These results were produced by a team of four AI agents with distinct roles led by the author, followed by additional follow-up sessions to extend and finish verifying the original results, and the AI-assisted methodology is explained here in detail.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.15463",
+      "url": "https://arxiv.org/abs/2612.15463",
+      "title": "A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport",
+      "authors": [
+        "Di Hou",
+        "Tianyun Tang",
+        "Kim-Chuan Toh"
+      ],
+      "abstract": "We propose a Bregman proximal point method with bound identification, called BIPPA, for discrete linearly constrained optimal transport. Its tailored bounded entropy kernel keeps the entries of the transport matrix within their bounds and the slack variables of the inequality side constraints positive through its domain without introducing additional dual variables. BIPPA first applies inexpensive block coordinate updates to all entries and uses the resulting reduced costs to fix entries at zero or at their upper bounds. On the remaining entries, it then solves the proximal subproblems by a Newton conjugate gradient method, releases incorrectly fixed entries by pricing, and stops based on the KKT residual of the original problem. Under the Slater condition and exact proximal steps, we prove eventual identification of reduced-cost signs and of the inequality constraints active at all optimal solutions, and $R$-linear or $R$-superlinear convergence of the KKT residual. If the reduced problems also satisfy the Slater condition, BIPPA terminates after finitely many steps with the required accuracy. In our experiments on eleven test problems from four classes, BIPPA achieves substantial computational savings over state-of-the-art solvers on CPU and GPU platforms and solves instances with approximately 268 million variables to a relative KKT residual of $10^{-8}$ in less than two minutes on a single NVIDIA GeForce RTX 3090 GPU.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.14834",
+      "url": "https://arxiv.org/abs/2612.14834",
+      "title": "A Superquadratic Lower Bound on the Extension Complexity of the Spanning Tree Polytope",
+      "authors": [
+        "Nico Pelleriti",
+        "Sebastian Pokutta"
+      ],
+      "abstract": "We prove that every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $Ω(n^2\\log n)$ inequalities; explicitly, at least $\\bigl\\lfloor\\frac1{25}\\binom n2\\bigl(\\lfloor\\frac14\\log_2n\\rfloor-3\\bigr)\\bigr\\rfloor$ for all $n\\ge2^{20}$. This is the first lower bound on the (ordinary, not necessarily symmetric) extension complexity of this polytope that improves on the quadratic dimension bound; the best known upper bound remains $O(n^3)$, attained by the formulations of Wong and Martin. The proof is a weighted rectangle argument for the slack matrix of the subtour inequalities. We place a product measure of total mass $Θ(n^2\\log n)$ on pairs of subtour rows and double brooms, i.e., two stars whose centers are joined through a middle vertex, at $Θ(\\log n)$ dyadic scales, and show that every rectangle of the slack matrix without zero entries captures mass less than $25$. The cap combines Harris' inequality for the two connectivity tests of a double broom, an Erdős-Ko-Rado-type inequality for cross-intersecting families, and a telescoping sum over the scales. Since the rectangle covering number of the slack matrix is $O(n^2\\log n)$ by a result of Khoshkhah and Theis, the bound is the best possible for rectangle-based arguments, and our result shows that their covering is optimal up to a constant factor. The complete argument has been formalized in Lean 4 and is published in the Lemmata Repository.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO",
+        "math.OC"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.14990",
+      "url": "https://arxiv.org/abs/2612.14990",
+      "title": "Approximation for Connectivity Augmentation Problems on Temporal Graphs",
+      "authors": [
+        "Yantian Ding",
+        "Kyryl Veremiov",
+        "Iyad Wehbe"
+      ],
+      "abstract": "Journeys in temporal graphs use non-decreasing (non-strict) or strictly increasing (strict) time labels. Given a temporal graph, candidate temporal edges and a source $r$, Temporal Source Augmentation (TSA) asks for a minimum-size subset of candidates making every vertex reachable from $r$; Temporal Connectivity Augmentation (TCA) requires reachability between all ordered pairs. We establish cost-preserving equivalences with the $\\{0,1\\}$-weighted single-source and all-pairs Minimum Temporally Connected Subgraph problems, respectively, transferring known approximation and hardness results. Let $n$ be the number of vertices, $T$ the maximum time label, and $ε>0$ fixed. For strict journeys, we obtain a randomized $O(T\\log n)$-approximation for TSA in time $n^{O(T)}$, and $Ω(\\log n)$ poly-time inapproximability for every constant $T\\geq2$, unless $\\mathsf{NP}\\subseteq\\mathsf{RP}$. For non-strict journeys at $T=2$, we establish an equivalence with binary-cost Group Steiner Tree, giving a randomized polynomial-time $O(\\log^3 n)$-approximation and an $Ω(\\log^{2-ε}n)$ lower bound unless $\\mathsf{NP}\\subseteq\\mathsf{BPTIME}(n^{\\mathrm{polylog}\\,n})$. For TCA, a direct reduction to Directed Steiner Forest yields a randomized $O((nT)^{2/3+ε})$-approximation in expectation in both journey models. Under the same complexity assumption, TCA has subexponential inapproximability for non-strict $T\\geq6$ and strict $T\\geq24$. We also identify stronger inherited deterministic hardness for strict TCA via Minimum Aged Labeling.",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.DS",
+        "cs.DM"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.14593",
+      "url": "https://arxiv.org/abs/2612.14593",
+      "title": "Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs",
+      "authors": [
+        "Haoshuo Fu",
+        "Masood S. Mortazavi"
+      ],
+      "abstract": "Beginning with Volker Strassen's discovery, which reduced the rank for $2 \\times 2 \\times 2$ matrix multiplication from $8$ to $7$, a variety of schemes have been developed and used to discover rank reductions -- some direct and some dependent on earlier reductions. The problem poses challenges related to the large exploration space and the plethora of symmetries involved. In the present work, we first review and advance a scheme for finding reductions by random walks on (term-rewriting) ``flip graphs''. Next, inspired by reinforcement learning ideas, we develop a model for inferring more effective tours of flip graphs. We train a decision transformer using successful and efficient random-walk sequences that reduce the $2 \\times 2 \\times 2$ multiplication rank from $8$ to $7$. We use the trained decision transformer to infer rank reductions in other small-format matrix multiplications such as $2 \\times 3 \\times 3$, $2 \\times 3 \\times 4$, and $3 \\times 3 \\times 3$. This transition proves that our model has generalization capabilities, and that our scheme can be an effective method for rank reduction in a range of formats. Furthermore, our model significantly decreases the number of steps required to arrive at reduced ranks.",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "math.CO",
+        "math.OC"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.15756",
+      "url": "https://arxiv.org/abs/2612.15756",
+      "title": "An Alon-Boppana bound and degree bounds for the non-backtracking Laplacian",
+      "authors": [
+        "Aida Abiad",
+        "Raffaella Mulas",
+        "Leo Torres"
+      ],
+      "abstract": "The non-backtracking Laplacian of a graph is the random-walk Laplacian of its non-backtracking graph, and it can therefore be seen as the non-backtracking analogue of the normalized Laplacian investigated by Chung. For a simple graph $G$ on $N$ nodes, with minimum degree $δ\\geq 2$ and maximum degree $Δ$, we prove an Alon--Boppana bound for the non-backtracking Laplacian of $G$: at least $N$ of its eigenvalues lie at distance at least $1/\\sqrt{Δ-1}$ from $1$, and the constant $1/\\sqrt{Δ-1}$ is optimal. We also show that the distance of its spectrum from $1$ lies between the minimum and the maximum of $1/\\sqrt{(\\mathrm{deg} v-1)(\\mathrm{deg} u-1)}$ over all edges $\\{v,u\\}$ of $G$. This refines the previous lower bound $1/(Δ-1)$, and it proves a conjecture by Mulas, Zhang and Zucal stating that this distance is at most $1/(δ-1)$. Finally, we show how certain subgraphs produce explicit eigenvalues that depend on the vertex degrees, and we use this result to characterize the graphs for which the distance of the spectrum from $1$ equals $1/(Δ-1)$.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "normalized Laplacian"
+      ]
+    },
+    {
+      "id": "2612.14131",
+      "url": "https://arxiv.org/abs/2612.14131",
+      "title": "Orientable matroids representable only in characteristic $p$",
+      "authors": [
+        "Santiago Morales"
+      ],
+      "abstract": "Since Whitney's founding paper, one of the main goals of matroid research has been to characterize when a matroid can be represented. Let $p$ be a prime number; we construct a new class of orientable matroids that is representable only in characteristic $p$. In particular, these matroids cannot be assigned coordinates in the real numbers, or in any other field of characteristic zero. The construction disproves a longstanding conjecture of Brylawski and a 2018 conjecture of Campbell. We also give examples of these matroids for $p \\in \\{2,5,7,11,13\\}$.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.14264",
+      "url": "https://arxiv.org/abs/2612.14264",
+      "title": "Polynomial Exchange Distance of Basis Sequences in Graphic Matroids",
+      "authors": [
+        "Balagopal Komarath",
+        "Rahul CS"
+      ],
+      "abstract": "We show that any two compatible ordered sequences of k bases of a finite graphic matroid of rank r can be transformed into one another using O(kr^4) symmetric exchanges",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.14521",
+      "url": "https://arxiv.org/abs/2612.14521",
+      "title": "Generation of Matroids with Ten Elements",
+      "authors": [
+        "Giorgos Mousa"
+      ],
+      "abstract": "We complete the generation of all non-isomorphic matroids with $10$ elements. Let $\\mathcal{M}_{r,n}$ denote the number of non-isomorphic matroids of rank $r$ over a ground set of $n$ elements. In particular, we determine the previously unknown values of $\\mathcal{M}_{5,10}$ and $\\mathcal{M}_{3,13}$, and we generate the corresponding matroids. In order to achieve this, we implement the orderly algorithm described by Matsumoto, Moriyama, Imai, and Bremner, with extended pruning of the search space, and a DFS search over partial permutations for the expensive canonicity check. The implementation is made publicly available at https://github.com/gmou3/matroid-generator. We also design a fast procedure for the determination of some standard matroid properties, for which we provide the enumeration results.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.14866",
+      "url": "https://arxiv.org/abs/2612.14866",
+      "title": "Integral Rigidity of Tensor Products of Regular Matroids",
+      "authors": [
+        "Houshan Fu",
+        "Yujiao Ma",
+        "Suijie Wang"
+      ],
+      "abstract": "Consider two Kronecker products, each with two full-row-rank totally unimodular factors. We prove that every isomorphism between the rational vector matroids of the two products lifts to unimodular row operations and column sign changes, even if it does not preserve the fibres. The induced isomorphisms between the quotients by the integer spans of corresponding column subsets commute with the natural quotient maps. For each prime p, the subgroup of a quotient annihilated by p determines the rank drop of the corresponding column submatrix modulo p. Over any field, every full-row-rank representation of the rational product is projectively equivalent to the image of the Kronecker product matrix in that field. Thus the rational product is representable in characteristic p exactly when reduction modulo p preserves the rank of every column subset. Testing p=2 suffices to decide regularity. We compute the quotients recursively along a Seymour decomposition of one factor, using the images of the separator columns at 2- and 3-sums. For cycle matroids of connected simple graphs, the quotients are the first integral homology groups of square complexes on complete bipartite graphs. For all integers d greater than or equal to 1 and n greater than or equal to d+2, we give an explicit rational basis of the tensor square of the cycle matroid of K_n such that the associated quotient is cyclic of order d.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.14559",
+      "url": "https://arxiv.org/abs/2612.14559",
+      "title": "Unbounded Cost-Ratio Gaps and Cost-Gain Separation for Greedy Kirchhoff-Index Edge Augmentation",
+      "authors": [
+        "Nikola Balic"
+      ],
+      "abstract": "Kirchhoff-index edge augmentation adds $k$ missing edges to a connected unweighted graph to minimize its total effective resistance. For every fixed budget $k\\ge 2$, we construct a family on which exact greedy has an unbounded final-cost approximation factor. The gap holds for every tie-breaking rule and persists when the remaining $k-1$ edges are chosen optimally after the first greedy edge. On this family, the cost ratio (optimal cost divided by greedy cost) is $Θ(n^{-1/10})$ for each fixed $k$. At the same time, greedy captures a fraction of the optimal reduction that tends to one. Theorems 1-2 and Corollary 1 are verified in Lean 4. Exact computations also give smaller counterexamples, including a $7{,}925$-vertex graph with $k=3$ on which the cost ratio is less than $0.221$.",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "effective resistance"
+      ]
+    },
+    {
+      "id": "2612.14991",
+      "url": "https://arxiv.org/abs/2612.14991",
+      "title": "Perfect state transfer in oriented abelian Cayley graphs",
+      "authors": [
+        "Ming Jiang",
+        "Xiaogang Liu",
+        "Jing Wang"
+      ],
+      "abstract": "In this paper, we investigate perfect state transfer (PST) on oriented Cayley graphs over finite abelian groups. First, we establish foundational results showing that if an oriented Cayley graph over an abelian group admits PST from 0 to an element of order $\\ell$, then the spectrum of the skew-adjacency matrix lies in $\\mathrm{i}\\sqrtΔ\\mathbb{Z}$, with $(Δ,\\ell) \\in \\{(1,2),(1,4),(2,2),(3,3)\\}$. By decomposing the connection set into a union of fibres and using the Sylow decomposition of abelian groups, we derive necessary conditions on the connection set for the existence of PST and obtain explicit expressions for the spectral coefficients. We then provide a necessary and sufficient condition for PST in such graphs, proving in particular that the existence of PST implies that of PST on the Cayley graph on the central fibre. Furthermore, we characterize the fibre subsets of three classes of oriented Cayley graphs admitting PST. Finally, we determine which groups can generate connected oriented Cayley graphs admitting PST.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.14301",
+      "url": "https://arxiv.org/abs/2612.14301",
+      "title": "Global Optimality of Normalized Linear Maps Between Geodesic Spheres",
+      "authors": [
+        "Trinh T. Nguyen"
+      ],
+      "abstract": "We study the quadratic Gromov--Wasserstein distance between spheres equipped with geodesic distances. Let $n\\ge m\\ge1$. For every matrix $W\\in\\mathbb R^{(m+1)\\times(n+1)}$ such that $WW^{\\mathsf T}$ is positive definite, we prove that the normalized linear map $T_W(\\bx)=W\\bx/|W\\bx|$ induces a globally optimal coupling between the uniform measure $σ_n$ on $\\mathbb S^n$ and its image measure $ν_W=(T_W)_\\#σ_n$ on $\\mathbb S^m$. When $WW^{\\mathsf T}$ is a positive multiple of the identity, this answers an open question of Arya et al.~\\cite{AAC}. The key idea is to express the distance correlation in terms of the average distance energy of the preimages of hemispheres. We then use successive polarizations to show that hemispheres minimize this energy among all sets of measure $\\tfrac12$.",
+      "published": "2026-12-09",
+      "categories": [
+        "math.MG",
+        "math.OC"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.14042",
+      "url": "https://arxiv.org/abs/2612.14042",
+      "title": "Scaling limits of random walks on critical percolation clusters",
+      "authors": [
+        "Manuel Cabezas",
+        "David Croydon",
+        "Alexander Fribergh"
+      ],
+      "abstract": "We prove a scaling limit for discrete-time simple random walk on large critical percolation clusters under two assumptions known to hold in high dimensions. Building on the geometric limit of Blanc-Renaudie and Hutchcroft, we identify the limit as Brownian motion on a Brownian spatial tree. The main input is a bulk pattern theorem identifying the limiting density of bounded local observables. For the continuous-time walk we also obtain convergence of local times, cover times, heat kernels, mixing times and collision local times.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk",
+        "mixing time"
+      ]
+    },
     {
       "id": "2612.13056",
       "url": "https://arxiv.org/abs/2612.13056",
@@ -17,6 +458,43 @@
       ],
       "tags": [
         "optimal transport",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.13787",
+      "url": "https://arxiv.org/abs/2612.13787",
+      "title": "Conditional optimal transport with mean-variance constraints",
+      "authors": [
+        "Bingyan Han"
+      ],
+      "abstract": "We develop a constrained conditional Wasserstein gradient flow framework for training infinitely deep and wide residual neural networks, represented by mean-field neural ordinary differential equations. Motivated by parameter normalization in deep learning, we incorporate the mean-variance constraints of Carlen and Gangbo into the conditional optimal transport framework and study the resulting intrinsic geometry. We derive the associated nonlinear Fokker--Planck equation and prove its well-posedness. We establish chain rules, characterize the descending local slope of the free energy, and identify the solutions as constrained Wasserstein gradient flows. Exploiting the strong geodesic convexity of entropy under the moment constraints, we obtain a global Polyak--Lojasiewicz inequality and prove exponential convergence to the unique minimizer of the free energy under a quantitative condition. Finally, we verify our assumptions for three neural network architectures, including softmax attention with a bounded value matrix.",
+      "published": "2026-12-08",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.LG",
+        "math.AP",
+        "math.OC",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.14031",
+      "url": "https://arxiv.org/abs/2612.14031",
+      "title": "Gradient Descent Convergence and Second-Order Analysis of the Sliced-Wasserstein Distance",
+      "authors": [
+        "Christophe Vauthier"
+      ],
+      "abstract": "We provide a threefold contribution to the study of the optimization properties of the semi-discrete Sliced-Wasserstein (SW) distance. First, we prove convergence of the gradient descent of the SW distance, provided a certain condition on the target measure, covering discrete, radial and Gaussian measures, is met. Second, for arbitrary target measures, we show that the semi-discrete SW distance is continuously twice differentiable on the dense open set corresponding to point clouds with no three aligned points, and we derive an explicit expression for its Hessian. Third, we prove using the Hessian that local minima of the semi-discrete SW do not concentrate on one-dimensional sets and that their weak measure-theoretic limits present a finite 1-Riesz energy.",
+      "published": "2026-12-08",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
         "Wasserstein distance"
       ]
     },
@@ -692,25 +1170,6 @@
       ]
     },
     {
-      "id": "2612.08666",
-      "url": "https://arxiv.org/abs/2612.08666",
-      "title": "Maximum signless Laplacian spectral radius of bowtie-free graphs and characterization of extremals",
-      "authors": [
-        "Mainak Basunia",
-        "Pratima Panigrahi"
-      ],
-      "abstract": "Characterization of graphs that maximize spectral parameters under structural restrictions is a central problem in extremal spectral graph theory. A bowtie is the graph formed by two triangles sharing exactly one vertex, and a graph is bowtie-free if it contains no bowtie as a subgraph. In this paper, we determine the maximum signless Laplacian spectral radius of connected bowtie-free graphs with a prescribed number $m$ of edges and minimum degree at least two, and characterize the unique extremal graph for every admissible size. A notable feature of our characterization is that the extremal structure depends on the parity of $m$, with different graph families arising for odd and even sizes. For positive integers $a_1,\\ldots,a_s$, let $θ(a_1,\\ldots,a_s)$ denote the graph formed by $s$ internally disjoint paths of lengths $a_1,\\ldots,a_s$ joining the same pair of vertices. For odd $m=2k+1$ ($k\\ge1$), we prove that the unique extremal graph is $θ(1,2^k)$, where $2^r$ denotes $r$ repetitions of the entry $2$. The corresponding maximum signless Laplacian spectral radius is $\\frac{k+4+\\sqrt{k^2+8k}}{2}$. For even $m=2k$ ($k\\ge4$), we show that the unique extremal graph is $θ(1,2^{k-2},3)$, and the maximum signless Laplacian spectral radius is the largest root of $z^3-(k+6)z^2+(3k+14)z-16=0$. The exceptional small even-size cases are also determined. Furthermore, we establish a striking parity-dependent nonmonotonicity phenomenon: for every even $m\\ge8$, the maximum signless Laplacian spectral radius is strictly smaller than the corresponding maxima for both $m-1$ and $m+1$ edges.",
-      "published": "2026-12-05",
-      "categories": [
-        "math.CO"
-      ],
-      "tags": [
-        "signless Laplacian",
-        "spectral graph theory",
-        "spectral graph"
-      ]
-    },
-    {
       "id": "2612.09211",
       "url": "https://arxiv.org/abs/2612.09211",
       "title": "Character estimates in compact Lie groups and L^{q}-mixing of word measures",
@@ -730,6 +1189,23 @@
       "tags": [
         "random walk",
         "mixing time"
+      ]
+    },
+    {
+      "id": "2612.08666",
+      "url": "https://arxiv.org/abs/2612.08666",
+      "title": "Maximum signless Laplacian spectral radius of bowtie-free graphs and characterization of extremals",
+      "authors": [
+        "Mainak Basunia",
+        "Pratima Panigrahi"
+      ],
+      "abstract": "A bowtie is the graph formed by two triangles sharing exactly one vertex. In this paper, we determine the maximum signless Laplacian spectral radius of connected bowtie-free graphs with a prescribed number $m$ of edges and minimum degree at least two, and characterize the unique extremal graph for every admissible size. Our results reveal distinct extremal structures for odd and even values of $m$, with exceptional small even-size cases. Furthermore, we establish an interesting parity-dependent nonmonotonicity phenomenon: for every even $m\\ge8$, the maximum signless Laplacian spectral radius is strictly smaller than the corresponding maxima for both $m-1$ and $m+1$ edges.",
+      "published": "2026-12-05",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
       ]
     },
     {
