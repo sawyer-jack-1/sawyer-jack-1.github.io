@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-11T03:35:48+00:00",
+  "generated_at": "2026-12-12T03:27:23+00:00",
   "source": "arXiv metadata API",
   "papers": [
     {
@@ -39,6 +39,26 @@
       ]
     },
     {
+      "id": "2612.16968",
+      "url": "https://arxiv.org/abs/2612.16968",
+      "title": "Uniform duplication-divergence random graphs II: Fluctuation results for Subgraph counts",
+      "authors": [
+        "Partha S. Dey",
+        "Neeladri Maitra",
+        "Jaya M. Manthripragada",
+        "Grigory Terlov"
+      ],
+      "abstract": "We consider a dynamic random graph process evolving as follows. At every step, a new vertex arrives and chooses a vertex (its parent) in the existing network uniformly at random. The new vertex independently connects to the parent and each of its neighbors in the existing network with probability $r$ and $p$, respectively. In this paper, we focus on fluctuation results for counts of various subgraphs. Our results include the following. (a) Identifying exact critical points where the fluctuation scaling changes from diffusive to super-diffusive for counts of different subgraphs such as edges, stars, and cliques, and establishing Gaussian scaling limits in the diffusive regime and non-degenerate scaling limits in the super-diffusive regime. (b) A joint multivariate central limit theorem in the Gaussian regime for an arbitrary finite collection of connected subgraphs. (c) Joint central limit theorems for bounded functionals of degree counts (i.e., counts such as `the number of vertices with degree $k$'). Part of our results formalize numerous predictions from Physics (Lambiotte, Krapivsky, Bhat, Redner, in Physical Review Letters, 2016).",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random graph",
+        "graph process"
+      ]
+    },
+    {
       "id": "2612.16592",
       "url": "https://arxiv.org/abs/2612.16592",
       "title": "Invariant Multi-Marginal Optimal Transport",
@@ -69,6 +89,42 @@
       ],
       "tags": [
         "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.17118",
+      "url": "https://arxiv.org/abs/2612.17118",
+      "title": "Strong convergence of the degree regular block model by the polynomial method",
+      "authors": [
+        "Lewis Bowen"
+      ],
+      "abstract": "We study the degree regular block model (DRBM): a random graph on $N$ vertices, built from $d$ random permutations, in which the vertices are colored, with a prescribed number of vertices of each color and a prescribed number of edges between each pair of colors. Every vertex has degree $2d$. We prove that the permutation matrices of this model, restricted to the orthogonal complement of the constant vectors, converge strongly to the direct sum of the regular representation of the free group and a Koopman representation that records the color structure. The strong limit differs from the weak limit, which is the regular representation alone: the Koopman representation contributes eigenvalue outliers. In other words, for every fixed matrix-valued noncommutative polynomial, the norm of the polynomial evaluated at the random permutations converges in probability to the norm of the polynomial evaluated at the limiting representation, and the probability that the norm exceeds its limit by a fixed amount is $O(1/N)$. For the adjacency matrix, we express the first-order correction to the spectrum through the eigenvalues of an explicit finite matrix. We deduce that the second eigenvalue is at most $2\\sqrt{2d-1}+ε$ unless the color structure forces an outlier, and we locate the outlier in that case. The proof uses the polynomial method of Chen, Garza-Vargas, Tropp, and van Handel.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR",
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.16986",
+      "url": "https://arxiv.org/abs/2612.16986",
+      "title": "Counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids",
+      "authors": [
+        "Pengxiang Wang",
+        "Qi Yan"
+      ],
+      "abstract": "Andersen, Bouchet and Jackson (1996) proposed an odd-component condition and asked whether it guarantees the existence of two orthogonal directed Euler circuits in a connected \\(2\\)-regular digraph. We construct a connected loopless counterexample of every even order \\(n\\geq 12\\). We also show that the odd-component min--max identity for covering a tight \\(2\\)-matroid with two bases is equivalent to a conjecture of Bouchet on the diameter of even delta-matroids, recorded by Geelen in 1995. Our construction yields connected tight Eulerian \\(2\\)-matroids with zero odd-component bound and arbitrarily large covering deficiency, thereby disproving the conjecture even for binary delta-matroids.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
       ]
     },
     {
@@ -119,6 +175,25 @@
       "published": "2026-12-10",
       "categories": [
         "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.16942",
+      "url": "https://arxiv.org/abs/2612.16942",
+      "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits",
+      "authors": [
+        "Soumya Ganguly",
+        "Anirvan M. Sengupta"
+      ],
+      "abstract": "We study propagation of chaos for normalized Gaussian attention on R^d in discrete and continuous time. For initial laws with finite first moment, we prove global well-posedness, quantitative Wasserstein stability, and fixed-bandwidth propagation of chaos. We give sharp empirical approximation bounds in truncated Wasserstein distances for laws with bounded first moment. We obtain quantitative propagation of chaos in joint limits where particle number, inverse temperature, and time may grow. Admissible inverse-temperature ranges depend on the initial law and improve for compactly supported and Gaussian laws, certain orthogonal products, and Gaussian mixtures. Results include uniform-in-time convergence for compactly supported laws at fixed bandwidth and for products of uniform laws on positive-dimensional spheres at logarithmic inverse temperatures. For Gaussian laws, we obtain convergence on polynomially growing time intervals and uniform-in-time convergence of the maximum coupled trajectory error under explicit conditions. For atomic, mixed, and singular continuous initial laws, propagation of chaos holds on bounded rescaled time intervals for arbitrary vanishing bandwidths. Conversely, for every such initial law, the maximum particle displacement vanishes in mean and almost surely when inverse temperature grows sufficiently rapidly relative to particle number. We give dimension-dependent conditions for failure of chaos for Gaussian and spherical laws. For empirical Bayes estimation, we prove quantitative reconstruction and posterior-mean bounds for Gaussian priors with arbitrary covariance. We construct data-dependent stopping rules and determine optimal orders of reconstruction error and excess squared risk among common scalar stopping rules for positive-definite anisotropic and intermediate-rank priors, including dependence on the admissible stopping horizon.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR",
+        "cs.LG",
+        "math.AP"
       ],
       "tags": [
         "Wasserstein distance"
