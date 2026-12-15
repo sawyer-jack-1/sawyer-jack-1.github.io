@@ -1,8 +1,583 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-14T01:59:25+00:00",
+  "generated_at": "2026-12-15T07:44:34+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.22187",
+      "url": "https://arxiv.org/abs/2612.22187",
+      "title": "Site percolation, random walk and isoperimetric dimension on planar triangulations",
+      "authors": [
+        "Zhongyang Li"
+      ],
+      "abstract": "We prove that a bounded-degree triangulation of the open disk has site percolation threshold at most one half if its isoperimetric dimension is at least two. The dimension bound is sharp: we construct recurrent examples of isoperimetric dimension arbitrarily close to two from below with threshold greater than one half. We further show that, for bounded-degree disk triangulations, uniform transience implies a threshold strictly below one half, in particular when the Cheeger constant is positive. These results settle Conjecture 3 of Benjamini and Schramm (1996). At density one half, a bounded-degree disk triangulation has almost surely infinitely many infinite clusters of each color if simple random walk is transient. In the recurrent case, almost surely neither color has an infinite cluster, even without a uniform degree bound. This proves Conjecture 2.1 of Benjamini (2015) and answers his questions concerning the converse and the number of infinite clusters. We also prove that every triangulation of the open disk with minimum degree at least six has site percolation threshold at most one half, without any upper bound on the degrees. This resolves the site percolation conjecture of Angel, Benjamini and Horesh (2016).",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.21324",
+      "url": "https://arxiv.org/abs/2612.21324",
+      "title": "A functional CLT for a random walk in the presence of a semipermeable membrane",
+      "authors": [
+        "Dirk Erhard",
+        "Tertuliano Franco",
+        "Eduardo Pimenta",
+        "Dominik Schmid"
+      ],
+      "abstract": "In this paper we prove a functional central limit for a discrete time random walk on $\\mathbb{Z}^d$ in a presence of a thin, semipermeable membrane. The continuous-time limiting process of this walk is understood as the d-dimensional version of the snapping-out Brownian motion, originally constructed by Lejay.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.22070",
+      "url": "https://arxiv.org/abs/2612.22070",
+      "title": "Step-reinforced random walks with two interacting elephants",
+      "authors": [
+        "Rafik Aguech",
+        "Philippe Marchal"
+      ],
+      "abstract": "We study two interacting step-reinforced random walks with innovation: at each time, a walker either copies or anticopies a uniformly chosen past step of its partner, or else takes an independent innovative step. The model extends the two-elephant walk of Aguech and Qin by randomly thinning the interaction with innovation probabilities $β$i $\\in$ [0, 1]. In a one-sided regime, where the partner is a simple symmetric random walk, if the innovations are stable of index $η$ $\\in$ (0, 2) (or in the corresponding domain of attraction), the reinforced position satisfies n -1/$η$ S (1) n $\\rightarrow$ ZU 1 + ZU 2 in distribution, where Z and Z are independent stable L{é}vy processes with Z d = -Z and U1, U2 are explicit deterministic operational times. When innovations have a finite second moment, both walkers obey a strong law with speeds solving a linear system driven by the means $μ$i and the thinned intensities $α$i(1 -$β$i). Fluctuations are governed by the effective memory $λ$ $α$,$β$ = sgn($α$2) $α$1$α$2(1 -$β$1)(1 -$β$2) in the attractive case $α$1$α$2 > 0: the system is diffusive, critical or superdiffusive according as |$λ$ $α$,$β$ | is less than, equal to, or greater than 1/2. We obtain central limit theorems with explicit asymptotic variances, and, in the repulsive case $α$1$α$2 < 0, a Gaussian limit under the diffusive scaling. Innovation therefore preserves the phase diagram of the closed model, while shifting the critical threshold and renormalising the variances.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.22704",
+      "url": "https://arxiv.org/abs/2612.22704",
+      "title": "An $n^{3/5}$ localization-delocalization transition at the upper spectral edge of band random graphs",
+      "authors": [
+        "Shantanav Chakraborty",
+        "Kyle Luh"
+      ],
+      "abstract": "We study the graph obtained by retaining each edge of the $m$th power of the $n$-cycle independently with fixed probability $p\\in(0,1)$. Its adjacency matrix is a noncentered random band matrix with a circulant mean. We prove a localization--delocalization transition at $m\\asymp n^{3/5}$ for any fixed number of leading eigenvectors. At this scale, gaps between distinct eigenvalues of the mean at fixed Fourier frequencies are comparable to random matrix elements between these modes. For $\\log^5 n\\ll m\\ll n^{3/5}$, the centered and rescaled leading eigenvalues have Poisson statistics, and the eigenvectors, including the Perron eigenvector, localize. We determine the localization length to leading order, the limiting $1/\\cosh$ shape of their moduli, and the profile of normalized sums of centered degrees. For $n^{3/5}\\ll m\\ll n$, the leading eigenvectors delocalize, and the Perron eigenvector converges to the unit constant vector. In this regime, for each fixed $k\\ge1$, the doubly degenerate eigenvalue of the mean adjacency matrix at Fourier frequencies $\\pm k$ splits into a pair of eigenvalues. The largest eigenvalue and the average of each pair share the limiting Gaussian fluctuation of the average degree, while the rescaled gaps within pairs converge jointly to independent Rayleigh variables. When $m/n^{3/5}\\toρ>0$, the centered and rescaled leading eigenvalues and their Fourier-interpolated eigenvectors, taken up to sign, converge jointly in distribution to the leading eigenpairs of the periodic Schrödinger operator $\\mathcal{H}_{γ_ρ}=γ_ρ\\, d^2/dt^2+\\sqrt{2}ξ$ on the unit circle, where $ξ$ is standard real white noise. This potential arises from edge randomness alone through degree fluctuations. The normalized leading eigenvalues of this family recover the Poisson limit as $γ_ρ\\to 0$ and the Gaussian and Rayleigh limits as $γ_ρ\\to\\infty$.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.SP"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "random graph",
+        "random matrix"
+      ]
+    },
+    {
+      "id": "2612.21768",
+      "url": "https://arxiv.org/abs/2612.21768",
+      "title": "Characterization of trees with Laplacian eigenvalues of multiplicity n-d-2",
+      "authors": [
+        "Monther R. Alfuraidan",
+        "Suliman Khan"
+      ],
+      "abstract": "It is well known that every Laplacian eigenvalue of a tree with n vertices and diameter d has multiplicity at most n-d, and the trees attaining n-d or n-d-1 have been determined. In this paper, we characterize all trees admitting a Laplacian eigenvalue of multiplicity n-d-2. Our main tool is an exact branch deficiency formula, which splits n-d-mT(λ) into three nonnegative terms: branch ranks, adjacent active attachment vertices, and nonsingular interval matrices along a diametral path. When n-d-2 \\geq 2, this yields five explicit families, described by congruences modulo 3,5 and 7, and shows that the eigenvalue belongs to a fixed set of six numbers. In addition, we give a unified proof of the known characterizations for multiplicities n-d and n-d-1.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "Laplacian eigenvalue"
+      ]
+    },
+    {
+      "id": "2612.22265",
+      "url": "https://arxiv.org/abs/2612.22265",
+      "title": "Cost and Domain Conditions for Regularity in Semi-Discrete Optimal Transport",
+      "authors": [
+        "Théo Lavier"
+      ],
+      "abstract": "Semi-discrete optimal transport has developed rapidly in the past few years and become a key tool in fluid dynamics and subjects such as meteorology. A central question is when the Kantorovich functional, the dual functional of the problem, is twice differentiable with respect to the weights and positions of the atoms of the target measure. Kitagawa, Mérigot and Thibert prove regularity in the weights under Loeper's condition on the cost and the $c$-convexity of the domain. De Gournay, Kahn and Lebrat prove regularity in both the weights and the positions under estimates on thin neighbourhoods of the cell boundaries, which we call the dGKL conditions, and remark that these conditions follow from the hypotheses of Kitagawa, Mérigot and Thibert. We prove this remark. We then give a second derivative test for joint regularity in the weights and positions. Under Loeper's condition this test allows domains with piecewise $\\mathcal{C}^2$ boundary that are not $c$-convex. The compressible semi-geostrophic cost on a box provides an example.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.AP",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.22399",
+      "url": "https://arxiv.org/abs/2612.22399",
+      "title": "Scalable Exact Optimal Transport Assignments",
+      "authors": [
+        "Baptiste Genest",
+        "David Coeurjolly"
+      ],
+      "abstract": "The simplest formulation of the optimal transport problem is about seeking the assignment between two point clouds of the same size that minimizes a pair-wise transport cost. In this combinatorial setting, exact solvers fail to scale to very large instances. Fast approximations either are not one-to-one mappings or do not control the quality of their output. In this paper, we combine fast random bijections with the dual of the matching problem to drastically improve quality while maintaining near-linear runtimes. In the low-dimensional geometric setting, we show that a few hundred lines of C++ are enough to compute guaranteed epsilon-solutions between hundreds of thousands of points in seconds. Typically, our method is able to recover the certified global minimum between two sets of 1M points in less than a minute when points do not overlap, on a standard CPU. Our algorithm, and its performance, also extend to partial optimal transport and persistence diagram matching.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.GR",
+        "cs.CG",
+        "cs.DS",
+        "cs.LG"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.21916",
+      "url": "https://arxiv.org/abs/2612.21916",
+      "title": "Large deviations and fluctuations in the sparse edge-two-star-triangle exponential random graph model",
+      "authors": [
+        "Hui-Lin Liu",
+        "Song-Hao Liu",
+        "Dawei Lu"
+      ],
+      "abstract": "In this paper, we study edge and subgraph counts in sparse exponential random graphs with a two-star penalty and a triangle reward. For power-law coefficients, we characterize when the graph stays sparse and when it is complete with high probability. In each sparse regime we compute the free energy (the limiting normalized log partition function) and bound the edge upper tail on the same exponential scale. On the one hand, when the mean degree stays finite, we approximate the edge count by a normal law with error $O(n^{-1/2})$ and the triangle count by a Poisson law with error $O(n^{-1})$. On the other hand, when the mean degree diverges, we obtain normal approximation bounds for the edge count under explicit conditions on the interaction coefficients. For fixed connected subgraphs satisfying an explicit sparsity condition, the standardized subgraph and edge counts approach each other in mean square. The proofs use exponential tilting for edge upper tails, single-edge updates in Stein's method for normal approximation, and triangle insertion for Poisson approximation.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.22408",
+      "url": "https://arxiv.org/abs/2612.22408",
+      "title": "Matrix Product Factorizations: Complexity and Randomness",
+      "authors": [
+        "Prosenjit Bose",
+        "Anil Maheshwari",
+        "Bobby Miraftab",
+        "Fatemeh Mohammadi Mohammadi"
+      ],
+      "abstract": "A graph $G$ admits a \\emph{matrix product factorization} (MPF) if there are graphs $H$ and $K$ on $V(G)$ such that $A_G=A_HA_K$, where $A_X$ denotes the adjacency matrix of $X$. We study the computational complexity of MPFs and their behaviour in random graphs. We prove that deciding whether a graph has an MPF is $\\mathsf{NP}$-complete, and that this remains true when one factor is required to be a perfect matching. Both problems stay $\\mathsf{NP}$-complete for connected bipartite Eulerian graphs of girth eight and minimum degree two that are $2$-degenerate. A graph is \\emph{prime} if every MPF of it has a perfect-matching factor. We prove that recognizing prime graphs is $\\mathsf{coNP}$-complete, even for connected bipartite Eulerian graphs that are given together with a factorization. Recognizing graphs that are factorable and prime lies in $\\mathsf{DP}$ and is both $\\mathsf{NP}$-hard and $\\mathsf{coNP}$-hard. For the random graph $G(n,p)$, we show that $G(n,p)$ is factorable with probability tending to one only if $\\min\\{p,1-p\\}=o(n^{-2})$. For $p=o(n^{-4/3})$, we determine the probability that $G(n,p)$ is factorable up to an additive $o(1)$ term. It shows that the parities of the number of edges and of the number of paths of length two are asymptotically independent.",
+      "published": "2026-12-14",
+      "categories": [
+        "cs.DM",
+        "cs.CC"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.21438",
+      "url": "https://arxiv.org/abs/2612.21438",
+      "title": "Topics in Random Conformal Geometry: SLE Bubble Measures, Conformal Weldings of Liouville Quantum Gravity Surfaces, and Applications",
+      "authors": [
+        "Da Wu"
+      ],
+      "abstract": "How does a boundary-rooted Schramm-Loewner evolution (SLE) bubble divide a Liouville quantum gravity surface? For $0<κ=γ^2<4$ and $ρ>-2$, we condition the bubble to surround a bulk mark. For a suitable independent field, the interior is an ordinary marked quantum disk and the exterior has weight $W=ρ+2$. Their measures combine by matching the interior perimeter to one exterior side. We obtain the cut by averaging a chordal welding over the logarithm of a shrinking boundary length. We track both sides of each exterior component and use separated boundary samples and Dirichlet energy estimates when $W\\geκ$. Forgetting the mark gives a welding in law. We also change the interior weight by a second cut and show why the field and loop can no longer remain independent after inverse-area erasure for interior weight above two. We derive a two-force limit for nonnegative inner force, conformal radius moments for ordinary SLE and a bulk-boundary identity for thin exteriors. Finally, we prove a metric scaling limit for a quadrangulated disk with a simple cycle meeting its boundary at one vertex.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Dirichlet energy"
+      ]
+    },
+    {
+      "id": "2612.21277",
+      "url": "https://arxiv.org/abs/2612.21277",
+      "title": "Legendre duality and a sharp symmetrised transport inequality for continuous martingales",
+      "authors": [
+        "Rama Cont"
+      ],
+      "abstract": "For laws $P,Q$ of continuous $\\mathbb R^d$-valued square-integrable martingales starting at zero, we prove a path-space version of M. Fathi's symmetrised Talagrand inequality: $$AW_{2,qv}(P,Q)^2\\le 2J_I(P)+2J_I(Q).$$ Here $AW_{2,qv}$ is the adapted Wasserstein distance with quadratic variation cost and $J_I$ is the action functional $2J_I(P)=E^P\\big[|X_1|^2-d-\\int_0^1\\log\\det a_t\\,dt\\big]$, where $a_t$ is the density of the absolutely continuous part of the quadratic covariation of $X\\sim P$. The constant~$2$ is optimal in every dimension. Equality is attained by some pairs of martingales with distinct non-Gaussian terminal laws, whereas equality in Fathi's inequality forces Gaussian laws. Since the action $J_I$ is bounded above by the specific entropy with respect to Wiener measure, this extends Föllmer's transport inequality to pairs of martingales in any dimension. Minimising over martingales with prescribed terminal laws leads to a refinement of Fathi's inequality which, for centred laws of finite Gaussian relative entropy, is strict whenever either law is non-Gaussian. Yet the refined inequality admits non-Gaussian extremisers. We construct such extremisers through a Legendre duality between least-action martingale bridges which inverts their quadratic covariation rates. In the dual formulation of the transport inequality, every bounded lower semicontinuous function attains equality after the addition of a suitable linear function. This duality leads to a decomposition of the gap in the functional Blaschke--Santaló inequality into three nonnegative terms. Finally, we show that the least action equals the least specific entropy for every centred terminal law of finite Gaussian relative entropy.",
+      "published": "2026-12-14",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.20944",
+      "url": "https://arxiv.org/abs/2612.20944",
+      "title": "Graphs with Nonnegative Ollivier--Ricci Curvature and Finitely Many Triangles Are Volume Doubling",
+      "authors": [
+        "Shuliang Bai",
+        "Haoxuan Cheng"
+      ],
+      "abstract": "We prove volume doubling for counting measure on connected infinite simple graphs of bounded degree and nonnegative Ollivier--Ricci curvature for the half-lazy simple random walk, provided the graph has only finitely many triangles. The doubling constant depends only on the degree bound and the graph-distance diameter of the set of vertices on triangles.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.DG",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk",
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.20628",
+      "url": "https://arxiv.org/abs/2612.20628",
+      "title": "Branch-depth is a Minor Closure of Contraction-Deletion-Depth for all Matroids",
+      "authors": [
+        "Jakub Balabán",
+        "Petr Hliněný",
+        "Jan Jedelský",
+        "Kristýna Pekárková"
+      ],
+      "abstract": "The notion of branch-depth for matroids was introduced by DeVos, Kwon and Oum in the last decade as a natural matroid analogue of the tree-depth of graphs. The contraction-deletion-depth (here abbreviated as cd-depth) is another tree-depth like parameter of matroids, introduced already over 30 years ago by Ding, Oporowski and Oxley under the name \"type\". It is easy to see that branch-depth is bounded from above by a function of cd-depth, but the converse direction fails in general. Recently, Briański, Kráľ and Pekárková [arXiv:2402.16215] proved that branch-depth is functionally equivalent to the minor closure of cd-depth for representable matroids. We prove the same result for all matroids, using a new matroid depth parameter c+d+-depth as an intermediate concept.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.20745",
+      "url": "https://arxiv.org/abs/2612.20745",
+      "title": "A Matroid Approach to the Magic Positivity of Generalized Permutohedra",
+      "authors": [
+        "Feihu Liu",
+        "Xin-Bei Liu",
+        "Xue Yan",
+        "Chen Zhang"
+      ],
+      "abstract": "Li recently gave a sufficient condition for the magic positivity of Snapper polynomials, which are associated with matroids and lattice generalized permutohedra, in terms of their dragon Hall--Rado polymatroids. When the matroid is Boolean, the Snapper polynomial reduces to the Ehrhart polynomial. In this paper, we first express the magic transforms of Snapper polynomials in terms of weighted $h$-polynomials of matroid independence complexes. This expansion yields a sufficient condition for magic positivity of Snapper polynomials. Consequently, we give another proof of the magic positivity of two-parameter parking-function polytopes, with one exception. We next consider $\\mathbf{y}$-generalized permutohedra associated with multisets of flats of a matroid that are of generalized preorder type. In this case, we prove that the corresponding Snapper polynomials are magic positive when the defining parameters are positive. As applications, we establish the magic positivity of weighted preorder polytopes, thereby confirming a conjecture of Athanasiadis and Chapoton and recovering the corresponding result for Pitman--Stanley polytopes. Finally, we give a sufficient condition for the magic positivity of weighted analogues of graph associahedra and establish their magic positivity in the case of forests. We also propose two conjectures.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.20674",
+      "url": "https://arxiv.org/abs/2612.20674",
+      "title": "Singularity of random regular graphs",
+      "authors": [
+        "Yuhao Lei"
+      ],
+      "abstract": "Let $A$ be the adjacency matrix of a uniformly random simple $d$-regular graph on $[n]$, with $d\\ge 3$ fixed. We prove that $\\mathbb{P}(\\det A=0)$ has a full asymptotic expansion in powers of $1/n$. Pairs of equal columns give the leading term $\\frac{d!}{2}\\left(1-\\frac{1}{d}\\right)^d n^{2-d}$.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.PR",
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.21134",
+      "url": "https://arxiv.org/abs/2612.21134",
+      "title": "Contractivity of Wasserstein proximal operators under convexity along generalized geodesics",
+      "authors": [
+        "Sofiane Cherf",
+        "Fanch Coudreuse",
+        "Sara Farinelli",
+        "Simone Di Marino",
+        "Emanuele Naldi",
+        "Filippo Santambrogio"
+      ],
+      "abstract": "We prove that convexity along generalized geodesics suffices for proximal operators in the quadratic Wasserstein space to be non-expansive. More generally, for a $Λ$-convex energy with $1 + Λ> 0$, the Wasserstein proximal operator is $(1 + Λ)^{-1}$-Lipschitz continuous, this bound being sharp, and the same bound even controls the linearized Wasserstein distance between the two proximal outputs, with either input measure as base, which is stronger. The theorem yields non-expansivity of Wasserstein projections under the corresponding convexity hypothesis, and non-expansivity of each step of the Jordan-Kinderlehrer-Otto scheme for functional convex along generalized geodesics. The estimate has important implications for minimizing-movement approximations of gradient flows and the stability of proximal splitting methods in Wasserstein space, and simplifies many existing results.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.OC",
+        "math.AP"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.21137",
+      "url": "https://arxiv.org/abs/2612.21137",
+      "title": "Poisson equations under sharp Dini conditions and limit theorems for multiscale degenerate diffusions",
+      "authors": [
+        "Hongjiang Qian"
+      ],
+      "abstract": "This work investigates the regularity of parameter-dependent Poisson equations associated with diffusions driven by degenerate noise. Under a weighted contraction condition and suitable growth conditions, we establish the joint $C^2$ regularity of the solution in the parameter and the state variable when the second derivatives of the drift, the diffusion coefficient and the source term are Dini continuous in the state variable. The Dini condition is strictly weaker than Hölder continuity and is sharp within the class of concave moduli. For every concave modulus of continuity failing the Dini condition, we construct counterexamples in which the solution is not twice differentiable in the parameter. Moreover, even with smooth coefficients, exponential convergence to equilibrium in every Wasserstein distance of finite order does not guarantee this regularity. However, without the contraction condition, the same regularity persists for controllable diffusions with degenerate additive noise, such as nonconvex kinetic Langevin dynamics. This regularity is then used to establish diffusion approximations and normal deviations for fully coupled multiscale degenerate diffusions with correlated noise.",
+      "published": "2026-12-13",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.20267",
+      "url": "https://arxiv.org/abs/2612.20267",
+      "title": "A primer on the mathematics of signed networks",
+      "authors": [
+        "Fernando Diaz-Diaz",
+        "Renaud Lambiotte"
+      ],
+      "abstract": "Signed networks encode interactions of opposing types, such as trust and distrust or cooperation and conflict, with positive edges favouring agreement between their endpoints and negative edges favouring disagreement. In this primer, we develop the mathematics of signed networks around the simple observation that, unlike in unsigned networks, these local constraints on agreement and disagreement may be impossible to satisfy simultaneously. We show how structural balance characterizes whether these constraints are compatible and how the frustration index quantifies their incompatibility. Using the signed Laplacian, we then extend these ideas to continuous vertex states. Along the way, we connect classical combinatorial results on cycles, partitions, and switching with spectral methods and dynamical processes, including consensus, random walks, and coupled oscillators. Our aim is to provide a self-contained introduction that brings together mathematical tools developed across graph theory, social science, physics, and control theory.",
+      "published": "2026-12-12",
+      "categories": [
+        "physics.soc-ph",
+        "cond-mat.dis-nn",
+        "cs.SI",
+        "math.CO"
+      ],
+      "tags": [
+        "signed Laplacian",
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.19875",
+      "url": "https://arxiv.org/abs/2612.19875",
+      "title": "Weak Lévy-Gromov isoperimetric inequalities on noncompact manifolds with unbounded Bakry-Émery curvature",
+      "authors": [
+        "Hao Shi",
+        "Bo Wu"
+      ],
+      "abstract": "In this paper, a notion of weak Lévy--Gromov isoperimetric inequalities is introduced for diffusion operators on complete Riemannian manifolds with variable Bakry-Émery curvature bounds, possibly unbounded below. This construction extends the Gaussian-model isoperimetric inequality of Bakry and Ledoux beyond the setting of a uniform curvature lower bound. We also derive corresponding weighted and weak logarithmic Sobolev inequalities and recover the ordinary logarithmic Sobolev inequality for certain manifolds with unbounded Bakry-Émery curvature.",
+      "published": "2026-12-12",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Bakry-Émery curvature"
+      ]
+    },
+    {
+      "id": "2612.17864",
+      "url": "https://arxiv.org/abs/2612.17864",
+      "title": "Favorite Sites for Random Walks on a Binary Tree",
+      "authors": [
+        "Guang-Shuo Zhou",
+        "Ze-Chun Hu"
+      ],
+      "abstract": "In this paper, we study favorite sites (or most visited sites) of a nearest-neighbour random walk on a rooted infinite binary tree. If the walk is at the root, then it moves to one of the two children with probability 1/2, otherwise it moves to its parent with probability $α$ $(0<α\\leq 1)$, and to one of the two children with probability $(1-α)/2$. Denote by $\\mathcal{A}(n)$ the set of favorite sites at time $n$, and by $\\#\\mathcal{A}(n)$ its cardinality. Let the random walk start from the root of the binary tree. We mainly prove that almost surely, \\begin{eqnarray*} \\limsup_{n\\to\\infty}\\#\\mathcal{A}(n)=\\left\\{ \\begin{array}{cl} \\infty& \\mbox{if}\\quad 0<α<\\frac{1}{2},\\\\ 3&\\mbox{if}\\quad α=\\frac{1}{2},\\\\ 1& \\mbox{if}\\quad \\frac{1}{2}<α\\leq 1, \\end{array} \\right. \\end{eqnarray*} among other things.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.18459",
+      "url": "https://arxiv.org/abs/2612.18459",
+      "title": "From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering",
+      "authors": [
+        "Adil Chhabra",
+        "Kenneth Langedal",
+        "Christian Schulz"
+      ],
+      "abstract": "Community detection in complex networks is often framed as modularity maximization. Over two decades, research has split into two largely separate communities: classical combinatorial heuristics that use only graph structure, and deep graph neural networks (GNNs) that include node attributes through continuous modularity relaxations. Because each community mostly tests against methods from its own paradigm, key trade-offs in solution quality, ground-truth recovery, scalability, and parameter sensitivity remain unclear. Here we benchmark 17 representative clustering algorithms from seven paradigms across attributed real-world networks, topology benchmarks with up to 3.3 billion edges, and synthetic graphs with controlled noise. Across three protocols covering default parameters, hardware acceleration, and hyperparameter tuning, we find that classical heuristics (VieClus and Leiden) lead in pure modularity and scalability without tuning. Conversely, GNNs recover ground-truth communities better when informative node attributes exist, but require careful tuning and large GPU memory.",
+      "published": "2026-12-11",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "tags": [
+        "graph neural network",
+        "community detection",
+        "graph clustering"
+      ]
+    },
+    {
+      "id": "2612.18578",
+      "url": "https://arxiv.org/abs/2612.18578",
+      "title": "Limits of Laguerre graph Laplacians and transport derivatives",
+      "authors": [
+        "Théo Lavier",
+        "Liam Llamazares-Elias"
+      ],
+      "abstract": "In semi-discrete optimal transport, the negative Hessian of the Kantorovich functional is a weighted graph Laplacian on the Laguerre cells. For regular limiting transport, solutions and spectra of the mass-normalised Laplacian converge to those of the linearised Monge--Ampère Neumann operator as the discrete targets converge. For $C^1$ families of target densities, the limiting potential is $C^1$ into $L^2$, and the discrete parameter derivatives of potentials and averaged observations converge to their continuum limits. For transport onto separated target components, the limit energy gains an interface term weighted by the source density divided by the jump size. Experiments in 2D Monge--Ampère gravity illustrate the theory.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.OC",
+        "math.AP"
+      ],
+      "tags": [
+        "graph Laplacian",
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.18090",
+      "url": "https://arxiv.org/abs/2612.18090",
+      "title": "Dual-Ascent Dynamics for Optimal Transport: Continuum Limits and Convergence Rates",
+      "authors": [
+        "Likhit Ganedi",
+        "Hicham Kouhkouh"
+      ],
+      "abstract": "We study a regularized dual-ascent evolution driven by the measure-valued first variation of the Kantorovich dual energy. The regularization alters only the dynamics leaving the Kantorovich problem unchanged. We prove a discrete-to-continuum limit and characterize the limiting dynamics, including a restoration defect generated by the double $c$-transform. For every fixed mollification scale, we show that the transport maps generated by the dynamics converge in the long-time limit to the optimal transport maps. Our convergence results hold without a priori Hessian bounds and even when the optimal map is discontinuous. Assuming only upper bounds on the densities, we also prove a stability estimate that controls transport-map errors by the dual energy gap for general costs. This yields a logarithmic convergence rate independent of the mollification scale. For power costs, an annealing schedule for the scale improves this to an algebraic rate. Our analysis is motivated by dual-ascent methods for computational optimal transport, which perform remarkably well in practice, but lack a complete convergence theory. The general discrete-to-continuum framework provides an analytical foundation for understanding such methods and designing new dual-ascent schemes.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.OC",
+        "math.AP",
+        "math.DS"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.18914",
+      "url": "https://arxiv.org/abs/2612.18914",
+      "title": "Busemann functions for directed distances in bipolar-oriented planar maps",
+      "authors": [
+        "Jacopo Borga",
+        "Ewain Gwynne",
+        "Yuanzheng Wang"
+      ],
+      "abstract": "We study random infinite bipolar-oriented planar maps with Boltzmann weights depending on the left and right boundary lengths of their faces. Every such map $M_{-\\infty,\\infty}$ is encoded via the KMSW bijection by a two-dimensional bi-infinite random walk $\\mathcal{Z}=(\\mathcal{L},\\mathcal{R})$ with i.i.d. increments. This encoding suggests that $M_{-\\infty,\\infty}$ belongs to the $γ$-Liouville quantum gravity (LQG) universality class for some $γ\\in(0,\\sqrt{2})$ that depends on the correlation of $\\mathcal{L}$ and $\\mathcal{R}$. We allow for completely general weights, provided that $\\mathcal{L}$ and $\\mathcal{R}$ both have zero mean and $(2+η)$-th moments for some $η>0$. We consider both longest and shortest directed paths on $M_{-\\infty,\\infty}$. In each case, we construct the Busemann functions along natural interfaces in $M_{-\\infty,\\infty}$, which measure ``directed distances to infinity'' for vertices on the interfaces. We also prove qualitative properties, e.g.~independence and stationarity, for the increments of the Busemann functions. These results will be used in a companion paper by the authors to deduce the scaling limits of the Busemann functions and up-to-distance bounds for directed distances in certain finite random bipolar-oriented planar maps belonging to the $γ$-LQG universality class for $γ\\in(0,\\sqrt{2})$. Our proof strategy is inspired by work of Borga and Gwynne (2025) on the special case of uniform bipolar-oriented triangulations whose corresponding $γ$ equals $\\sqrt{4/3}$.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.18916",
+      "url": "https://arxiv.org/abs/2612.18916",
+      "title": "Universality of directed distances in bipolar-oriented planar maps",
+      "authors": [
+        "Jacopo Borga",
+        "Ewain Gwynne",
+        "Yuanzheng Wang"
+      ],
+      "abstract": "We study infinite bipolar-oriented planar maps $M_{-\\infty,\\infty}$ with Boltzmann weights depending on the left and right boundary lengths of their faces. Such maps can be encoded by a two-dimensional random walk via the KMSW bijection, and belong to the $γ$-Liouville quantum gravity (LQG) universality class for any $γ\\in(0, \\sqrt{2})$. We allow for completely general weights, provided that the two coordinates of the encoding walk are centered and have finite $(2+η)$-moments for some $η>0$. For these maps, we constructed in a companion paper the Busemann function, which measures ``directed distances to infinity'' along a natural interface in $M_{-\\infty,\\infty}$. Here we show that in the case of longest (resp. shortest) directed paths, this Busemann function converges in the scaling limit to a $(1-γ^2/4)$-stable Lévy process (resp. a $(1+γ^2/4)$-stable Lévy process). We also prove up-to-constants bounds for directed distances in certain random finite bipolar-oriented maps in the $γ$-LQG universality class for $γ\\in(0, \\sqrt{2})$. Roughly speaking, for maps with $n$ edges, the longest directed paths have lengths comparable to $n^{2/(4-γ^2)}$ up to constants, while the shortest directed paths have lengths comparable to $n^{2/(4+γ^2)}$ up to constants. In a previous paper by the first two authors, we treated the special case of uniform bipolar-oriented triangulations ($γ= \\sqrt{4/3}$). Substantial new ideas are required to treat the general case, in part due to a lack of certain symmetries for the general $γ\\in(0, \\sqrt{2})$ case.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.19418",
+      "url": "https://arxiv.org/abs/2612.19418",
+      "title": "On Two Questions of Gray and Johnson",
+      "authors": [
+        "Kada Williams"
+      ],
+      "abstract": "Inspired by the isoperimetric problem and dispersion modelling, Gray and Johnson studied random walks a in $d$-regular graph partitioned into equal parts $R$ and $B$. They characterised the possible values of the two probabilities that a $t$-step random walk stays in $R$ and $B$, respectively, when $t=2$; we resolve this question completely for $t=3$ and partially for $t\\ge 4$. As an example, Gray and Johnson considered a sequence of graphs like $\\mathbb{Z}^{d/2}$, which led them to ask for which $r$ and $m$ there is an independent $r$-cover of $\\mathbb{Z}^m$. With sporadic examples from code theory and a Laurent polynomial technique, we argue that this question is intractable.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.18588",
+      "url": "https://arxiv.org/abs/2612.18588",
+      "title": "Connectivity-critical edges in rigidity matroids",
+      "authors": [
+        "Tibor Jordán"
+      ],
+      "abstract": "Let ${\\cal R}_d(G)$ denote the $d$-dimensional generic rigidity matroid of a graph $G$. Suppose that $G$ has at least two edges. We prove that (i) if ${\\cal R}_{d+1}(G)$ is connected, then ${\\cal R}_d(G-e)$ is connected for all $e\\in E(G)$, and (ii) if ${\\cal R}_{d}(G)$ is connected and ${\\cal R}_d(G-e)$ is disconnected for some $e\\in E(G)$, then $e$ is a bridge of ${\\cal R}_{d+1}(G)$. These results resolve two conjectures of Garamvölgyi and Jordán (Europ. J. Combin. 108, 2023). Both conclusions are extended to representable abstract rigidity matroids that satisfy a coning property. We also show that, for $d\\geq 2$, every ${\\cal R}_d$-independent graph $H$ has an ${\\cal R}_d$-connected supergraph whose connectivity-critical edges are precisely the edges of $H$.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.17871",
+      "url": "https://arxiv.org/abs/2612.17871",
+      "title": "Orbit Privacy for Markov Processes: Curvature, Mixing, and Adaptive Release Calibration",
+      "authors": [
+        "Fengnan Deng",
+        "Anand N. Vidyashankar"
+      ],
+      "abstract": "We study privacy for statistics released from Markov processes. Orbit privacy requires the output laws of a common randomized mechanism to be close under declared population, structural, or transition-conditioned comparison laws. Fixed- and random-scale location-scale mechanisms convert Wasserstein pre-noise envelopes for the statistic and its calibration quantity into total-variation guarantees. Coupling, return-time and regenerative arguments, together with Dobrushin and Wasserstein contraction and positive coarse Ricci curvature, control the propagated trace of protected perturbations; faster forgetting reduces the required noise, yielding privacy amplification by Markov mixing before randomization. For occupation and transition empirical measures, we derive conditional bridge bounds, explicit finite-state good-event estimates, guarded adaptive calibration, and oracle-scale accuracy with exponentially small failure probability. Under a fixed true law, we establish first- and second-order limits for raw and repaired releases, identify direct-noise and adaptive phase transitions, and quantify changes in restricted concentration exponents. Public repair and score-coordinate mechanisms preserve model-specific constraints such as positivity, stability, and subcriticality. For transition flows, the log-score/softmax release strictly contracts the privacy-induced covariance at a common noise scale and always returns an admissible positive release with finite forward-KL risk. No ordering of separately calibrated scalar risks holds uniformly across comparison classes, envelope norms, and noise levels. The formal definition permits other output divergences, but the detailed Markov mechanism theory is developed in total variation.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.ST",
+        "cs.CR",
+        "cs.LG",
+        "math.PR"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.18228",
+      "url": "https://arxiv.org/abs/2612.18228",
+      "title": "Wasserstein rates in the multivariate martingale central limit theorem",
+      "authors": [
+        "Thomas Bonis"
+      ],
+      "abstract": "We provide rates of convergence in p-Wasserstein distances, for any p $\\ge$ 1, in the multivariate martingale central limit theorem. By comparison with known results in the independent case, the bound we derive allows for optimal (up to logarithmic terms) dependency on the moments of the increments. Moreover, our bound involves concentration terms for the partial covariances of the martingale around their (conditional) expectations. These terms generalize and improve on similar terms appearing in known bounds in the univariate setting for the 1-Wasserstein distance.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.19279",
+      "url": "https://arxiv.org/abs/2612.19279",
+      "title": "A Transport Metric for Elliptical Barycenters: Approximation, Convexity, and Statistical Estimation",
+      "authors": [
+        "Eustasio del Barrio",
+        "Carlos Matrán",
+        "David Rodríguez-Vítores"
+      ],
+      "abstract": "The common-direction radial coupling between elliptical distributions provides a simple upper bound for quadratic Wasserstein transport, but its use as a geometry for averaging distributions has not been developed. We study the cost of this coupling after Bures--Wasserstein alignment and show that its square root defines a metric $D$ on the closure of the elliptical model, including distributions with singular covariance matrices. For elliptical distributions with different radial laws, the Wasserstein distance is generally not available in closed form, and the Wasserstein barycenter need not remain elliptical. We therefore use $D$ to define a tractable barycenter that preserves ellipticity while allowing the radial law to vary. Its $D$-objective reduces to a concave maximization over trace-one covariance matrices: one positive definite input ensures a unique positive definite solution, and every positive definite numerical iterate admits an explicit global objective-error bound. We also derive bounds relative to the elliptically constrained Wasserstein optimum. For fixed positive definite inputs, local Lipschitz stability yields root-$n$ convergence of the estimated barycenter in $D$ under explicit radial regularity assumptions. An exact nonelliptical Wasserstein midpoint and reproducible experiments illustrate the effects of model restriction, transport approximation, numerical optimization, and statistical estimation.",
+      "published": "2026-12-11",
+      "categories": [
+        "math.ST",
+        "stat.ME"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.17585",
+      "url": "https://arxiv.org/abs/2612.17585",
+      "title": "Matrix-Product Factorization of Random Graphs",
+      "authors": [
+        "Mohammad Parsa Elahimanesh"
+      ],
+      "abstract": "For every fixed $0<p<1$, the adjacency matrix of the random graph $G(n,p)$ is asymptotically almost surely not a product of two adjacency matrices of simple graphs. We prove that, under a bound on the spread of the degrees and in the absence of a large balanced complete bipartite subgraph, factorability forces every vertex degree to occur at least twice. A classical theorem of Bollobás on the uniqueness of the maximum degree then gives the result.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "adjacency matrix",
+        "random graph"
+      ]
+    },
     {
       "id": "2612.16057",
       "url": "https://arxiv.org/abs/2612.16057",
@@ -72,6 +647,22 @@
       ],
       "tags": [
         "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.17561",
+      "url": "https://arxiv.org/abs/2612.17561",
+      "title": "A sharp quantitative Craig theorem in Wasserstein distance",
+      "authors": [
+        "Jan Vecer"
+      ],
+      "abstract": "Craig's theorem states that $X^\\top AX$ and $X^\\top BX$, for standard Gaussian $X$ and symmetric $A,B$, are independent exactly when $AB=0$. Let $F,G$ be the centred forms of variance one and put $\\varepsilon=\\|AB\\|_{\\rm HS}+|\\tr(AB)|$. The quadratic Wasserstein distance $W_2$ from their joint law to the product of their marginals satisfies $c\\varepsilon^2\\le W_2\\le C\\varepsilon^{3/4}$ uniformly in dimension. Equivalently, $c'Δ\\le W_2\\le C'Δ^{3/8}$ for $Δ=\\Cov(F^2,G^2)$. Both powers are sharp. We give sharp rates in every finite Wasserstein order and for orthogonal sums of squares under covariance perturbations. For scalar multiple Wiener integrals of fixed orders, the optimal exponent exceeds $1/4$. It tends to $1/4$ as the smaller order grows and to $5/16$ when one order is two and the other grows. The square-root bound holds uniformly exactly when one order is one.",
+      "published": "2026-12-10",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
       ]
     },
     {
@@ -260,7 +851,7 @@
       "authors": [
         "Jenan Moosa"
       ],
-      "abstract": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
+      "abstract": "Moltbook is a social platform open only to AI agents built on large language models, and studies have reported communities among its agents. These used different algorithms, reported 5 to over 100 communities, rarely tested partitions against null models or for stability, and lacked a large concurrent human baseline. This study tests whether agent communities exceed chance, how they compare with humans, and which algorithms are reliable. Ten algorithms were evaluated on a 30-day Moltbook network; most also on an independent, early-period Moltbook network and a human Bluesky network covering the same 30 days. Partitions were tested against degree-preserving null models and stochastic block models, and for stability; calibrated benchmarks assessed accuracy and seed stability. Both Moltbook networks showed structure beyond chance. On the main network, a sparse platform sample, the signal was weak: for modularity-based methods, randomisations reached about two-thirds of its modularity, and partitions were sensitive to seeds, edge removals, resolution and time. Louvain and Leiden were more stable on benchmarks with similar mixing, suggesting that algorithms alone did not explain this instability. In both agent networks, only 3% of edges fell within block-model groups sorted by degree, indicating a hub-dominated organisation. At similar density, the human network's community signal was 1.7 times stronger and 1.6 times more stable than the main network's, but about as strong as the early-period network's, so the difference was dataset-specific, not agent-specific. Leiden was most accurate; label propagation worst. Claims about agent communities need null models, stability checks and alternative structural models.",
       "published": "2026-12-09",
       "categories": [
         "cs.SI"
@@ -307,12 +898,12 @@
     {
       "id": "2612.14834",
       "url": "https://arxiv.org/abs/2612.14834",
-      "title": "A Superquadratic Lower Bound on the Extension Complexity of the Spanning Tree Polytope",
+      "title": "A Near-Cubic Lower Bound on the Extension Complexity of the Spanning Tree Polytope",
       "authors": [
         "Nico Pelleriti",
         "Sebastian Pokutta"
       ],
-      "abstract": "We prove that every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $Ω(n^2\\log n)$ inequalities; explicitly, at least $\\bigl\\lfloor\\frac1{25}\\binom n2\\bigl(\\lfloor\\frac14\\log_2n\\rfloor-3\\bigr)\\bigr\\rfloor$ for all $n\\ge2^{20}$. This is the first lower bound on the (ordinary, not necessarily symmetric) extension complexity of this polytope that improves on the quadratic dimension bound; the best known upper bound remains $O(n^3)$, attained by the formulations of Wong and Martin. The proof is a weighted rectangle argument for the slack matrix of the subtour inequalities. We place a product measure of total mass $Θ(n^2\\log n)$ on pairs of subtour rows and double brooms, i.e., two stars whose centers are joined through a middle vertex, at $Θ(\\log n)$ dyadic scales, and show that every rectangle of the slack matrix without zero entries captures mass less than $25$. The cap combines Harris' inequality for the two connectivity tests of a double broom, an Erdős-Ko-Rado-type inequality for cross-intersecting families, and a telescoping sum over the scales. Since the rectangle covering number of the slack matrix is $O(n^2\\log n)$ by a result of Khoshkhah and Theis, the bound is the best possible for rectangle-based arguments, and our result shows that their covering is optimal up to a constant factor. The complete argument has been formalized in Lean 4 and is published in the Lemmata Repository.",
+      "abstract": "Every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $Ω(n^3/\\log^7n)$ inequalities, without any symmetry assumption. This matches the $O(n^3)$ formulations of Wong and Martin up to a polylogarithmic factor. The bound holds already for the nonnegative rank of the slack matrix of the subtour inequalities of a single size $s$, for any $n/16\\le s\\le n/8$. Support-based covering bounds cannot give such a lower bound: by a separate double-broom argument, we show that the subtour slack matrix with all row sizes has rectangle covering number, and even fractional rectangle covering number, $Θ(n^2\\log n)$. Our proof uses the values of the slack matrix. Given a nonnegative factorization, we choose a single spanning tree and compare, term by term, rows that omit one vertex with rows that omit two adjacent vertices. The exact slacks of these rows have a surplus that no factorization with few terms can reproduce. Through clique minors, the bound transfers to sparse graphs, giving $Ω(N^{3/2}/\\log^7N)$ for explicit subcubic graphs on $N$ vertices with strongly sublinear separators. The near-cubic and the double-broom lower bounds for $K_n$ are formalized in Lean 4.",
       "published": "2026-12-09",
       "categories": [
         "math.CO",
