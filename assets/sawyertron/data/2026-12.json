@@ -1,8 +1,268 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-15T07:44:34+00:00",
+  "generated_at": "2026-12-16T04:46:31+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.24071",
+      "url": "https://arxiv.org/abs/2612.24071",
+      "title": "Universality of loop-erased random walks, uniform spanning trees and random walk loop-catchers in three dimensions",
+      "authors": [
+        "Gefei Cai",
+        "David A. Croydon",
+        "Xinyi Li",
+        "Daisuke Shiraishi"
+      ],
+      "abstract": "We prove the existence and universality of scaling limits of loop-erased random walks (LERWs), wired uniform spanning trees (USTs), and random walk loop-catchers on reversible networks embedded in $\\mathbb{R}^3$. Under a local jump bound and suitable Green function estimates, the limiting laws coincide with their counterparts on $\\mathbb{Z}^3$. Examples include finite-range periodic networks (after a suitable linear change of coordinates), i.i.d. uniformly elliptic conductances on $\\mathbb{Z}^3$, the infinite cluster of supercritical Bernoulli bond percolation, and uniformly regular orthogonal tilings. In particular, we settle the supercritical percolation case of a universality conjecture of Kozma [arXiv:math/0508344]. The proof relies on a Brownian recovery property of the limiting laws. Specifically, adding to the limiting LERW all loops of an independent intensity-one Brownian loop soup that intersect it yields the law of the Brownian range. We use the Green function test introduced by Cai in [arXiv:2607.18070] to prove that this property characterizes the limiting LERW, resolving a conjecture of Sapozhnikov and Shiraishi [arXiv:1512.04864]. We then establish the recovery property for subsequential limits on general networks by deriving Brownian approximation, loop-measure convergence and hittability from the network hypotheses. The characterization and our results on the existence and universality of scaling limits extend to Cai's loop-catchers [arXiv:2607.18070], which interpolate between the random walk range and its loop erasure. The characterization also implies invariance of the whole-space LERW scaling limit under inversion followed by reversal of orientation.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.24247",
+      "url": "https://arxiv.org/abs/2612.24247",
+      "title": "Incremental All-Pairs Effective Resistance in Almost-Linear Time",
+      "authors": [
+        "Gramoz Goranci",
+        "Rasmus Kyng",
+        "Maximilian Probst Gutenberg",
+        "Yibin Zhao",
+        "Gernot Zöcklein"
+      ],
+      "abstract": "We study the problem of maintaining $(1\\pmε)$-approximate effective resistances between all pairs of vertices in a graph undergoing edge insertions. We present the first algorithm that achieves subpolynomial amortized update and query time for any $ε\\geq 1/\\mathrm{polylog}(n)$, vastly improving upon the previous $n^{2/3+o(1)}$ bound [STOC'2019, FOCS'2020]. The algorithm is randomized and correct with high probability against an oblivious adversary. Our main contribution resolves the \\emph{recourse bottleneck} in recursively maintaining approximate Schur complements onto terminal sets of geometrically decreasing size. Prior work [STOC'2019, FOCS'2020] maintains these Schur complements under terminal insertions, but the recourse upon such insertions is polynomial in the size-reduction factor $k$. In contrast, subpolynomial time requires recourse that is independent of $k$. We resolve this recourse obstruction by introducing \\emph{terminal-robust} Schur complements, for which any additional terminal insertion changes only $\\widetilde{O}(1)$ edges in expectation. We show that every terminal set can be augmented to become terminal-robust while at most doubling in size. To efficiently maintain such augmentations we need two technical ingredients: (i) a stochastic multiplicative weights framework that constructs and maintains these terminal-robustness augmentations using only sparse gradient estimates, and (ii) a random-walk data structure that supplies these estimates by querying leverage degrees in implicitly represented Schur complements.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "effective resistance"
+      ]
+    },
+    {
+      "id": "2612.24244",
+      "url": "https://arxiv.org/abs/2612.24244",
+      "title": "Optimal transportation networks with non-Newtonian flows",
+      "authors": [
+        "Ahmad Alkhaled",
+        "Jan Haskovec",
+        "Katerina Nik"
+      ],
+      "abstract": "We introduce and analyze a generalization of the Hu--Cai model for optimal transportation networks to non-Newtonian power-law fluids. The model is based on minimization of an energy functional combining pumping and metabolic costs, constrained by a nonlinear Kirchhoff system. We derive dual and flux-based variational formulations and characterize the minimizers for different regimes of the metabolic exponent $γ>0$. For $γ>1$, the unique global minimizer is characterized through a discrete $p$-Laplacian equation. For $γ=1$, the extreme points of the set of global minimizers have acyclic support, while for $0<γ<1$, every local minimizer has acyclic support and every spanning tree supports a local minimizer. The suitably rescaled $γ\\to 0^+$ limit leads to a minimum-length forest problem. Using subdifferential calculus, we construct and explicitly characterize global energy-dissipating gradient flows, including the activation and extinction of edges. The flows are unique for $γ\\geq1$ and unique within the absorbing class for $0<γ<1$. Finally, we compare numerical methods based on iteratively reweighted $\\ell^1$ minimization and discrete descent on spanning trees. Numerical experiments demonstrate the effectiveness of hybrid methods combining flux optimization with single-edge exchanges, both in terms of energy minimization and computational efficiency.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.23641",
+      "url": "https://arxiv.org/abs/2612.23641",
+      "title": "Edge-enhancing template-based CT reconstruction with $L^1$-Wasserstein distance and weighted anisotropic total variation",
+      "authors": [
+        "Yiming Gao",
+        "Yuchao Guan"
+      ],
+      "abstract": "To mitigate image degradation in sparse-view CT reconstruction, template-based reconstruction models have attracted increasing attention in recent years. In this work, we propose a template-based CT reconstruction model based on the $L^1$-Wasserstein distance, combined with a weighted anisotropic total variation (WATV) regularizer to better preserve edge structures. We further establish the existence and stability of solutions to the proposed model and develop an efficient numerical algorithm that handles the WATV term via an alternating update strategy for the weights and reconstruction. Unlike template-based approaches built on the large deformation diffeomorphic metric mapping (LDDMM) framework, our model transfers template information via the $L^1$-Wasserstein distance between the reconstruction and the template, and therefore does not require the template and the target image to be diffeomorphic. The proposed method demonstrates robustness even when topological discrepancies exist between the template and target images. In addition, compared with prior CT reconstruction models using the $L^2$-Wasserstein distance, our formulation decouples the variables, thereby providing substantial computational benefits. Experimental results show that the proposed model achieves high-quality image reconstruction and enhanced edge preservation compared to existing template-based variational models in sparse-view CT settings for piecewise constant images.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC",
+        "math.NA"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.23826",
+      "url": "https://arxiv.org/abs/2612.23826",
+      "title": "Solving the marginal-constrained stochastic inverse problem via optimal transport",
+      "authors": [
+        "Basu Samopriya",
+        "Kim Jakwang"
+      ],
+      "abstract": "In this paper we study the stochastic inverse problem with a marginal constraint. Given a measure $P$ on $\\mathbb{U}\\times\\mathbb{V}$ and its pushforward $P_{\\mathbb{X}} = g_{\\#}P$ on $\\mathbb{X}$, we assume that the $\\mathbb{V}$-marginal of $P$ is a prescribed measure $P_{\\mathbb{V}}$. The \\emph{Uniform Ansatz}---the maximum-entropy measure obtained by disintegrating the uniform measure on each fibre $g^{-1}\\{x\\}$ with respect to $P_{\\mathbb{X}}$---need not satisfy this additional marginal constraint. To resolve this, we propose three ways of selecting a measure for the constrained stochastic inverse problem that is closest to the Uniform Ansatz, based respectively on the $f$-divergence, optimal transport and weak optimal transport. Minimizing these functionals over the set of probability measures satisfying the pushforward and marginal constraints---that is, solving the corresponding projection problems---yields a solution of the inverse problem. Under suitable conditions we prove existence, uniqueness and characterization of the solutions to the three problems. Using $Γ$-convergence, we further show that the solution maps are stable in the weak topology: for any convergent sequence of input data, the associated solutions admit a subsequence converging to a solution of the problem corresponding to the limiting data. In particular, the optimal transport and weak optimal transport projections are computable via multimarginal optimal transport and shadow projection, respectively. As a byproduct of the proofs, we establish the existence of a disintegration family of $P_{\\mathbb{V}}$ with respect to $P_{\\mathbb{X}}$ by a multifunction argument, which is a new result in this literature.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC",
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.24153",
+      "url": "https://arxiv.org/abs/2612.24153",
+      "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models",
+      "authors": [
+        "Marco Bertolini",
+        "Tuan Le",
+        "Djork-Arné Clevert"
+      ],
+      "abstract": "We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized'' entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schrödinger Bridge algorithms. Crucially, by training a single joint diffusion model with standard score matching, our approach avoids complex iterative training schemes while achieving near state-of-the-art performance on several challenging tasks: molecular detoxification (mapping toxic molecules to inactive counterparts), single-cell perturbation response prediction, and transition path sampling in molecular dynamics.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.LG",
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.24217",
+      "url": "https://arxiv.org/abs/2612.24217",
+      "title": "An Improved Combinatorial FPT Algorithm for Stretched Periodic Temporal Graph Realisation",
+      "authors": [
+        "Efthyvoulos Drousiotis",
+        "George B. Mertzios",
+        "Paul G. Spirakis",
+        "Alessandro Varsi"
+      ],
+      "abstract": "Stretched Periodic Temporal Graph Realisation asks whether the edges of an undirected graph can be assigned availability labels repeating with period $Δ$, so that the fastest temporal journey between every ordered pair of vertices satisfies a stretch bound $α$ relative to their static distance. It has been previously proved that the problem is fixed-parameter tractable with respect to the parameter $k+D+Δ$, where $k$ and $D$ are the treewidth and the diameter of the underlying graph, respectively. This parameterised algorithm was established using Courcelle's theorem, thus the parameter dependence in the running time involves a tower of exponentials. In this paper we provide an explicit combinatorial fixed-parameter algorithm with only a doubly-exponential parameter dependency $2^{2^{\\operatorname{poly}(k,Δ,D)}}$. More precisely, we develop an explicit and constructive dynamic program over a tree decomposition, which comprises a \\textit{bottom-up} part and a \\textit{top-down} part. The bottom-up part of the algorithm groups partial realisations into states using static distances and travel times to, from, and between bag vertices. The top-down part accounts for journeys through the rest of the graph to certify the global stretch constraints without enumerating all complete realisations. We prove soundness and completeness and show how to reconstruct a feasible labelling.",
+      "published": "2026-12-15",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.23855",
+      "url": "https://arxiv.org/abs/2612.23855",
+      "title": "Near-optimal extended formulations for regular matroids",
+      "authors": [
+        "Manuel Aprile"
+      ],
+      "abstract": "Aprile and Fiorini (2022) gave the first polynomial-size extended formulation of the independence polytope of regular matroids, of size $O(n^6)$. In this paper, we improve on this by obtaining an extended formulation of size $O(r\\cdot n)$ for a regular matroid on $n$ elements and rank $r$. This matches the best known bounds for graphic matroids by Wong and Martin, and is tight up to polylogarithmic factors in the worst case, by recent results of Pelleriti and Pokutta. Our proof combines ideas of Aprile and Fiorini with a new gadget for the 3-sum of matroids, which leads to a cleaner construction.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "math.OC"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.23976",
+      "url": "https://arxiv.org/abs/2612.23976",
+      "title": "The sum of the largest and smallest adjacency eigenvalues of triangle-free graphs",
+      "authors": [
+        "Dongxiu Cai",
+        "Zhengbo Chen",
+        "Xiao-Dong Zhang"
+      ],
+      "abstract": "We prove that for every finite simple triangle-free graph $G$ on $n\\ge 1$ vertices, the sum of the largest and smallest adjacency eigenvalues is at most $7n/50$, as conjectured by Abiad, Kumar and Pragada. Equality holds precisely for balanced blow-ups of the Higman--Sims graph. The proof applies the sharp signless Laplacian bound to blow-ups whose part sizes are chosen by maximizing a quadratic form.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2612.24318",
+      "url": "https://arxiv.org/abs/2612.24318",
+      "title": "A coercivity framework for stability and numerical solution of elliptic optimal control problems",
+      "authors": [
+        "Herbert Egger",
+        "Stefan Takacs",
+        "Benedikt Oppeneiger"
+      ],
+      "abstract": "We study linear-quadratic optimization problems in Hilbert spaces covering a wide class of applications, including the optimal control of partial differential equations or graph Laplacians. The well-posedness of the optimization problems and the associated optimality systems is established under coercivity conditions on certain operators, closely related to the control-theoretic concepts of stabilizability and detectability. Our abstract framework is motivated by infinite-dimensional systems that are controlled with a finite but possibly large number of actuators and sensors, which are sufficiently well distributed in space. For such problems, the coercivity conditions required for our analysis hold locally and then also globally with constants independent of the problem size. Since we formulate the well-posedness in terms of coercivity conditions, well-posedness and all further results carry over immediately to finite-dimensional problems obtained by Galerkin approximation of the state equation. We will further show that the resulting problems can be solved efficiently via Krylov subspace methods with appropriate preconditioners, including approximate Riesz mappings and overlapping Schwarz methods without coarse solver. The latter is a direct consequence of the above-mentioned locality. The theoretical findings are further illustrated with numerical experiments.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC",
+        "math.NA"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.24076",
+      "url": "https://arxiv.org/abs/2612.24076",
+      "title": "The Cost of Solving a Discounted Bellman Equation at One State",
+      "authors": [
+        "Denis Belomestny"
+      ],
+      "abstract": "How many simulator calls are required to estimate the optimal discounted return starting from a given state? We examine a Markov decision process with two actions on the $d$-dimensional unit cube. The rewards are known, lie within the interval $[0, 1]$, and are 1-Lipschitz continuous with respect to the maximum norm. For both actions, the Wasserstein distance between the distributions of the successor states is at most equal to the initial distance. Let $H=1/(1-γ)$ be the effective horizon, given a discount factor $1/2 \\le γ< 1$. For a small absolute error $\\varepsilon$, let $N$ be the expected number of simulator calls in the minimax sense. We prove that $\\log(1+N)$ is of the order $\\min\\{d, H\\} \\log(H/\\varepsilon)$. This lower bound holds even for deterministic dynamics, and even when queries can be made at arbitrary points within the cube. Our algorithm achieves the upper bound even in the presence of stochastic transitions; it specifies how many decisions are to be simulated before intermediate values are stored on a grid. Furthermore, we derive corresponding bounds for the case where the error is measured as a fraction of the total range of possible returns.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC",
+        "stat.ML"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.24152",
+      "url": "https://arxiv.org/abs/2612.24152",
+      "title": "Sensitivity of Distributionally Robust Optimization in the Adapted Bures--Wasserstein Space",
+      "authors": [
+        "Beatrice Acciaio",
+        "Daniel Bartl",
+        "Annemarie Grass",
+        "Songyan Hou",
+        "Gudmund Pammer"
+      ],
+      "abstract": "We study the sensitivity of multiperiod stochastic optimization and optimal stopping problems to small perturbations of the underlying probabilistic model. In many applications, such perturbations should preserve structural properties of the reference model. For Gaussian processes in finite discrete time, endowed with the adapted Wasserstein distance, we derive explicit first-order expansions of the corresponding optimal values. Our analysis builds on the recently established geometry of the adapted Bures--Wasserstein space. The proof also employs a probabilistic compactification via randomized controls and stopping times, allowing us to circumvent the restrictive uniqueness assumptions on optimal controls imposed in earlier works.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.24259",
+      "url": "https://arxiv.org/abs/2612.24259",
+      "title": "Information Loss in Bayesian Decision Problems: A Partial-Matching Perspective",
+      "authors": [
+        "Rami V. Tabri"
+      ],
+      "abstract": "Processing observations can make previously avoidable losses unavoidable. Which distinctions between original observations matter for recovering lost information? I approach this question through partial optimal transport. Each action's residual loss measure weights the distribution of original observations by the additional conditional expected loss from choosing that action instead of an optimal one. The increase in minimum Bayes risk equals the common mass that processing creates among these measures. The matched mass is determined, but contributions from original observations may vary. I derive sharp bounds on these contributions. Retaining a statistic reduces minimum Bayes risk by the smallest mass, across optimal matching plans, assigned to matches among original observations that the statistic distinguishes. A binary statistic recovers all lost decision-relevant information in a Gaussian classification example without reconstructing the discarded variable. An inventory example shows that equal increases in minimum expected cost need not imply equal values of retaining additional statistics.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.24631",
+      "url": "https://arxiv.org/abs/2612.24631",
+      "title": "Quadratic Regularization and Penalization of the Kantorovich Problem",
+      "authors": [
+        "Christian Meyer",
+        "Nicolas Borchard",
+        "Jacob Beyer"
+      ],
+      "abstract": "We consider the quadratic regularization of the Kantorovich problem of optimal transport w.r.t. to the product measure of the marginals. Additionally, the marginal constraints are penalized by quadratic penalty terms. It turns out that the combination of quadratic regularization and quadratic penalization is well suited for numerical computations as the corresponding optimality system is a nonsmooth system in Hilbert space that can be solved by a semismooth Newton method. We analyze the convergence properties of the combined regularization and penalization and show that weak-* accumulation points for vanishing regularization parameters are solutions of the original Kantorovich problem. Moreover, we establish a convergence rate for the optimal transportation costs. Furthermore, we show that the mapping of the regularization parameters to the optimal transportation cost is Bouligand differentiable, which allows us to improve the approximation of the original costs by means of extrapolation. Numerical experiments confirm the correctness of our theoretical results. Lastly, the approach is applied to the Wasserstein-barycenter problem.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.22187",
       "url": "https://arxiv.org/abs/2612.22187",
