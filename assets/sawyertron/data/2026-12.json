@@ -1,8 +1,426 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-16T19:56:57+00:00",
+  "generated_at": "2026-12-17T16:40:30+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.25752",
+      "url": "https://arxiv.org/abs/2612.25752",
+      "title": "A super-Brownian scaling limit for a self-avoiding branching random walk in four or more dimensions",
+      "authors": [
+        "Ziyi Chen",
+        "Jieliang Hong"
+      ],
+      "abstract": "We prove a functional scaling limit for the discrete-time self-avoiding branching random walk introduced by Hong for range-$R$ bond percolation. The process suppresses births at sites occupied in earlier generations and retains all successful births at a new site. For $d\\geq 4$, set $N_R=R^4/\\log R$ when $d=4$ and $N_R=R^d$ when $d\\geq 5$, and take the unrestricted offspring mean to be $1+θ/N_R$. We accelerate time by $N_R$, divide positions by $\\sqrt{N_R}$, and give each particle mass $1/N_R$. If the rescaled deterministic initial measures converge weakly to a finite nonatomic measure, the rescaled process converges in law on path space to super-Brownian motion started from that measure, with branching rate $1$, diffusion coefficient $1/3$, and drift $θ-b_d$. We show that the cumulative birth losses in two coupled branching random walks have the same first-order approximation, uniformly on bounded time intervals. Its coefficient is the constant $b_d$ from Hong's lower-bound analysis, with $b_4=9/(2π^2)$ and a convergent random-walk series for $d\\geq 5$.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.26401",
+      "url": "https://arxiv.org/abs/2612.26401",
+      "title": "Non-Intersection of Branching Random Walks in Low Dimensions",
+      "authors": [
+        "Joelle Ishak"
+      ],
+      "abstract": "We study the non-intersection probability between the ranges of two independent infinite branching random walks on $\\mathbb{Z}^d$, for $d \\in \\{5,6,7\\}$. We prove that this probability converges to zero when the starting points are macroscopically close to one another. Moreover, we establish polynomial decay estimates for the non-intersection probability.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.26490",
+      "url": "https://arxiv.org/abs/2612.26490",
+      "title": "Optimizing Expected Random-Walk Escape via Link Insertions",
+      "authors": [
+        "Aristides Gionis",
+        "Alessio Mazzetto",
+        "Ilie Sarpe"
+      ],
+      "abstract": "We study the problem of strategically adding links to a graph to reduce the separation between two groups of nodes, which we denote by $R$ and $B$. This problem has several applications, including in bridging polarized groups with opposite views and in the design of graph neural networks. While the general class of such problems is NP-hard, we show that under a novel objective capturing the expected one-step probability of reaching the opposite group, the problem can be solved in polynomial-time. We present a simple and efficient optimal greedy strategy. Remarkably, our method applies to both directed and undirected graphs and to a broad class of random-walk models, including simple random walks and personalized PageRank. We also show, both in theory and in practice, that our new objective is an effective proxy for established formulations based on hitting-time metrics. Our experiments demonstrate that our new algorithm matches or exceeds the solution quality of state-of-the-art methods, even though those methods target a different objective. At the same time, our method is up to four orders of magnitude faster than current methods and scales to networks with millions of edges beyond the reach of these methods.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.SI",
+        "cs.DS"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk",
+        "graph neural network"
+      ]
+    },
+    {
+      "id": "2612.25831",
+      "url": "https://arxiv.org/abs/2612.25831",
+      "title": "Graphs with the maximum number of spanning trees are almost regular",
+      "authors": [
+        "Gregory P. Constantine"
+      ],
+      "abstract": "We prove that every simple graph that maximizes the number of spanning trees among graphs with $n\\ge3$ vertices and $m\\ge n$ edges is almost regular, that is, its maximum and minimum degrees differ by at most one. This is the degree conjecture attributed to Boesch. The theorem has also been formally proved in Lean. The proof compares a maximizer with the graphs obtained from it by replacing one edge, by switching two edges, and, when the minimum degree is two, by contracting an edge and splitting a vertex. Each comparison is expressed through the ratios $F_{xy}/τ(G)$, where $F_{xy}$ counts spanning forests with two components separating $x$ and $y$; on the Laplacian side these are effective resistances. Single replacements exclude a degree gap of three or more, and the complete bipartite graphs $K_{b,b+2}$ show that they cannot exclude a gap of two. For a gap of two we sum the inequalities coming from degree-preserving switches over a matching of the private neighbours of two vertices, and obtain an upper bound on the ratio of an arbitrary pair that improves with each common neighbour. Combining this with a variational lower bound yields a single inequality in the edge counts between the neighbourhoods of a vertex of maximum degree and a vertex of minimum degree. It is contradicted by a polynomial sign computation when the minimum degree is at least ten and by finite computations in exact rational arithmetic for minimum degrees three to nine.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "effective resistance",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.26435",
+      "url": "https://arxiv.org/abs/2612.26435",
+      "title": "Ramsey threshold for matchings in random graphs",
+      "authors": [
+        "Zijian Ren",
+        "Zhifei Yan"
+      ],
+      "abstract": "Cockayne and Lorimer proved that every $r$-edge-colouring of $K_n$ contains a monochromatic matching of size $\\lfloor(n+r-1)/(r+1)\\rfloor$. We determine the sharp threshold for this exact bound appearing in $G(n,p)$. For $r\\ge2$ and $n=(r+1)m$, the threshold for $G(n,p)$ containing a monochromatic matching of size $m$ in any $r$-edge-colouring is $$ p_0=1-\\left(\\frac{2}{r+1}\\right)^{1/r}. $$ The obstruction is an independent $r$-set with at least $2m-1$ common non-neighbours outside the set. We also give a hitting-time characterization: with high probability, the matching property first holds in the random graph process when the last such obstruction disappears.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph",
+        "graph process"
+      ]
+    },
+    {
+      "id": "2612.27038",
+      "url": "https://arxiv.org/abs/2612.27038",
+      "title": "The Density of Yule's Nonsense Correlation",
+      "authors": [
+        "Unnikrishna Pillai"
+      ],
+      "abstract": "The Pearson correlation of two independent random walks does not concentrate near zero as the walks grow long. It stays widely dispersed and often large, an effect Yule called nonsense correlation. Its limit is the empirical correlation of two independent centered Wiener paths. The joint transform of the two integrated squares and the integrated product is known, as are the variance and moments of the limit, and its density has been approximated by fitted polynomials. This paper derives the density from the fact that these three quadratic functionals form a random matrix with a rotation-invariant law. The correlation is a function of the eccentricity of this matrix and an independent uniform angle, and the eccentricity is tied by an Abel transform to the ratio of the difference to the sum of two independent Cramer-von Mises variables. The density of the correlation is an elliptic-integral transform of the density of that ratio, and a convergent expansion in polynomials with rational coefficients and an inverse-square-root factor, whose coefficients have an explicit asymptotic form. A rearrangement of this expansion in cosines converges uniformly up to the ends. The even moments of the eccentricity are rational linear combinations of one and the odd zeta values. The same form holds for Gaussian walks of four or more samples. Near the ends the limiting density vanishes faster than any power, by an explicit law. For walks with correlated increments the density follows from the same eccentricity law, and at independence the limiting correlation carries finite Fisher information about the increment correlation.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.PR",
+        "math.ST"
+      ],
+      "tags": [
+        "random walk",
+        "random matrix"
+      ]
+    },
+    {
+      "id": "2612.26989",
+      "url": "https://arxiv.org/abs/2612.26989",
+      "title": "Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances",
+      "authors": [
+        "Abel Douzal",
+        "Aymeric Dieuleveut",
+        "Erwan Scornet"
+      ],
+      "abstract": "Wasserstein distance can be used to measure the dissimilarity between probability measures, a prevalent question in machine learning problems. Due to its computational complexity, alternatives based on Sliced Wasserstein (SW) distance, estimated via projecting the two measures onto several directions, have been proposed. Recent works estimate SW distances via solving a linear regression problem with additional control variate functions. Following such approaches, we propose in this work a variant of the algorithm introduced by R. Leluc et al. We first establish the minimax rate of convergence over the class of Sobolev probability distributions for estimating the Sliced Wasserstein distance. Our result is based on a new regularity transfer by Radon transform and the local inverse theorem for Sobolev functions. We prove theoretically that our proposed estimator reaches the minimax rate of convergence over the class of Sobolev probability distributions. Our analysis makes explicit an asymptotically sufficient scaling of the numbers of projections, control variates and resampling attempts, which have to grow with the sample size to yield the minimax rate. In particular, this result highlights that default settings, where these hyperparameters were fixed independently of the sample size, do not guarantee convergence towards the true target value. We also analyze the time complexity of this algorithm and show that it is the fastest among the standard Sliced Wasserstein estimators reaching minimax rate of convergence. When the distributions are Sobolev $H^s$, our asymptotic time complexity in the number of samples is arbitrary close to a linear behavior, for $s$ large enough. This proves that our procedure is not only statistically optimal but also computationally significantly better than any standard estimator of the literature.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.ST",
+        "cs.LG"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.25823",
+      "url": "https://arxiv.org/abs/2612.25823",
+      "title": "Optimal Edge-Differentially Private Triangle Counting in Fully Dynamic Graph Streams",
+      "authors": [
+        "Sofya Raskhodnikova",
+        "Satchit Sivakumar",
+        "Connor Wagaman",
+        "Anatoly Zavyalov"
+      ],
+      "abstract": "We study triangle counting in fully dynamic graph streams with edge-differential privacy. Given a stream of $T$ edge insertions and deletions on $n$ nodes, the algorithm must estimate the triangle count at every timestep. We investigate event-level and item-level edge privacy, which protect a single update and all updates to an edge, respectively. Prior work gave tight bounds on additive error only in some parameter regimes, and it was unknown whether event-level privacy permits smaller error than item-level privacy in all regimes. This reflects a broader challenge in the continual release model of differential privacy: for many fundamental problems, it is unclear how to exploit less restrictive event-level privacy guarantees to improve accuracy. We determine the error required for triangle counting in both event-level and item-level settings (up to polylog factors in $n$ and $T$). Our algorithms build significantly on the standard approach of private recomputation at periodic checkpoints. For event-level privacy, we introduce a checkpoint-and-interpolate framework that uses private estimates of adjacency matrices to track changes in the triangle count between checkpoints. This reduces error between checkpoints, allowing less frequent recomputation. We further refine our estimate using a subtler private estimate of the length-two walk matrix. For item-level privacy, we construct proxy functions for the triangle count that trade off approximation error for lower sensitivity, reducing the overall error at checkpoints. Our event-level lower bounds rely on a new reconstruction attack that simplifies and generalizes existing attacks based on outer-product queries. It accommodates rectangular rather than just square data and query matrices, making it more flexible in reductions. It also uses fixed rather than random query matrices, significantly simplifying the attack's analysis.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "dynamic graph"
+      ]
+    },
+    {
+      "id": "2612.25887",
+      "url": "https://arxiv.org/abs/2612.25887",
+      "title": "On random spanning line and spanning tree approximations",
+      "authors": [
+        "Cosmas Kravaris",
+        "Konstantin Recke"
+      ],
+      "abstract": "We study the optimal expected distortion of distances in random spanning lines of finitely generated, infinite, amenable groups. We give upper and lower bounds in terms of the isoperimetric profile. Our main result is a lower bound which is based on a homotopy argument for spanning lines, building on a classical idea of Harper (J. Soc. Indust. Appl. Math. 12 (1964)). The upper bound is based on a multiscale argument in the spirit of Benjamini, Lyons, Peres and Schramm (Geom. Funct. Anal. 9 (1999)) and Delabie, Koivisto, Le Maître and Tessera (Ann. Henri Lebesgue 5 (2022)). The bounds are sharp for several examples; we determine for which regular sublinear functions $\\varphi: [1,\\infty) \\to [1,\\infty)$ the groups $\\mathbb{Z}$ and $G$ are $(\\varphi,L_0)$-orbit equivalent when $G = \\mathbb{Z}^d$, $d\\ge2$, or the lamplighter group $G = \\mathbb{Z}_2 \\wr \\mathbb{Z}$. Finally, we introduce a parameter associated to a finitely generated infinite group, which we call the tree exponent, and compute it for the lamplighter groups $\\mathbb{Z}_2 \\wr \\mathbb{Z}^d$ for every $d \\in \\mathbb{N}$.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.MG",
+        "math.GR",
+        "math.PR"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.26620",
+      "url": "https://arxiv.org/abs/2612.26620",
+      "title": "Universality thresholds in random graphs via polynomial transfer",
+      "authors": [
+        "Jie Han",
+        "Feihao Zhan"
+      ],
+      "abstract": "How large must $p$ be for one random graph $G(n,p)$ to contain every member of a family $\\mathcal H$? For a graph $H$ on at most $n$ vertices, let $q_n(H)$ be the least $p$ for which every subgraph of $H$ has expected copy count at least $1/2$. If the maximum degrees are at most $D$, we bound the median threshold for universality by $C_D\\max_{H\\in\\mathcal H}\\{q_n(H)\\log(2+e(H))\\}$. For monotone classes of bounded degree closed under adjoining isolated vertices, we determine the exponent of $n$ in the universality threshold. If the supremum of the $1$-densities of graphs that can be repeated arbitrarily often exceeds the supremum of the ordinary densities, we also determine the exponent of $\\log n$. In particular, the threshold for all spanning graphs of maximum degree at most $D$ has the order of the $K_{D+1}$-factor threshold. For planar graphs of maximum degree at most a fixed $D\\ge6$ the order is $n^{-1/3}$. We expand embedding counts in centred edge indicators and prove a single estimate on the host that makes all these counts positive.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.26914",
+      "url": "https://arxiv.org/abs/2612.26914",
+      "title": "Tight Low-Diameter Decompositions and Tree Embeddings in Partially Dynamic Graphs",
+      "authors": [
+        "Ioannis Dorkofikis",
+        "Maximilian Probst Gutenberg"
+      ],
+      "abstract": "We present the first algorithms to efficiently maintain low-diameter decompositions and probabilistic tree embeddings with tight $O(\\log n)$ approximations in partially dynamic graphs. Both algorithms achieve $m^{1+o(1)}$ expected total update time and $\\widetilde{O}(n)$ expected total recourse, and succeed with high probability against an oblivious adversary. Our results rely on three technical ingredients of general interest: (1) Stability of exponential shifts: We give a robust analysis of random-shift decompositions under partially dynamic updates. In particular, we show stability in that the expected number of cluster changes per vertex is polylogarithmic over the entire course of the algorithm. This establishes the first low-recourse tree embedding with tight approximation guarantees in partially dynamic graphs. (2) Dynamic blurry ball growing: We then dynamize the blurry ball growing technique to implement these decompositions using partially dynamic approximate shortest-path computations. This turns the stability of exponential shifts into a fast algorithm for maintaining both tree embeddings and low-diameter decompositions. (3) Tight tree embeddings via exponential CKR: We give the first proof that CKR partitions with independent, exponentially distributed radii yield tight tree embeddings. We use this variant because it is particularly amenable to dynamization, and we believe the proof is of independent interest.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "dynamic graph"
+      ]
+    },
+    {
+      "id": "2612.26151",
+      "url": "https://arxiv.org/abs/2612.26151",
+      "title": "Thick points of planar Brownian motion via excursion counts",
+      "authors": [
+        "Elie Aïdékon",
+        "Dongjian Qian",
+        "Ofer Zeitouni"
+      ],
+      "abstract": "A point in $\\mathbb{R}^2$ is called $α$-thick (for a planar Brownian motion) if the number of excursions of the Brownian path from this point reaching distance $\\varrho$, before exiting the unit disc, is asymptotic to $α\\log(1/\\varrho)$, as $\\varrho\\to 0$. We show that, for a constant $c^*\\in(0.61,0.76)$, the set of $α$-thick points has, almost surely, Hausdorff dimension $2-c^*α$, for $α\\le {2}/{c^*}$, and is empty otherwise. This answers a question of Bass, Burdzy and Khoshnevisan, and shows in particular that this notion of thickness differs from the one based on the occupation measure, for which the dimension is $2-α$. The proof relies on a multi-type branching structure of the excursions. We show that the same results hold for $α$-thick points for random walk on the infinite rooted binary tree reflected at infinity.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.26211",
+      "url": "https://arxiv.org/abs/2612.26211",
+      "title": "The Multicolour Induced Size--Ramsey Numbers of Paths and Even Cycles",
+      "authors": [
+        "Xiaolin Wang",
+        "Guangmiao Yu"
+      ],
+      "abstract": "Recently, Wang and Wang determined the induced size--Ramsey numbers of odd cycles, showing that $\\widehat R_{\\mathrm{ind},k}(C_n)=e^{Θ(k)}n$ for sufficiently large odd $n$ and resolving a conjecture of Bradač, Draganić and Sudakov. This shows that the induced and ordinary size--Ramsey numbers of odd cycles have the same exponential dependence on $k$. In this paper, we prove that, for every $k\\ge3$ and every sufficiently large $n$, \\[ \\widehat R_{\\mathrm{ind},k}(P_n), \\ \\widehat R_{\\mathrm{ind},k}(C_{2n}) =Θ\\left(\\frac{k^2(\\log k)^2}{\\log\\log k}\\right)n. \\] Thus, compared with the ordinary size--Ramsey numbers $\\widehat R_k(P_n),\\widehat R_k(C_{2n})=Θ(k^2\\log k)n$, requiring induced copies of paths and even cycles leads to an additional factor of order $\\log k/\\log\\log k$. For the lower bound, we follow the strategy of Beke, Li and Sahasrabudhe for $\\widehat R_k(P_n)$. For the upper bound, we use random walks to grow and close an induced path, assigning weights to vertices and edges to control edge losses during the construction.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.26932",
+      "url": "https://arxiv.org/abs/2612.26932",
+      "title": "Eigenvalues of locally positive semidefinite matrices: Frames, Grassmannians, Graphs, and the GTZ Conjecture",
+      "authors": [
+        "Jose Acevedo",
+        "Grigoriy Blekherman",
+        "Sebastian Debus",
+        "Seokbin Lee",
+        "Cordian Riener"
+      ],
+      "abstract": "We develop polynomial optimization formulations, in Plücker coordinates, of some problems related to locally positive semidefinite (psd) matrices and the conjecture by Goreinov, Tyrtyshnikov, and Zamarashkin (GTZ) in matrix approximation \\cite{goreinov1997theory}. Our formulations are suitable for certified computational methods. We partially resolve two conjectures posed in \\cite{acevedo2026nonconvexity} and settle the GTZ conjecture for all $n\\leq 7$. We describe interesting connections between spectra of locally psd matrices and real equiangular tight frames and inertia of graphs in spectral graph theory. We also disprove a conjecture of \\cite{blekherman2022hyperbolic} on realizability of spectra of locally psd matrices via diagonal rescalings.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.RA",
+        "math.AG",
+        "math.OC"
+      ],
+      "tags": [
+        "spectral graph theory",
+        "spectral graph"
+      ]
+    },
+    {
+      "id": "2612.26738",
+      "url": "https://arxiv.org/abs/2612.26738",
+      "title": "Optimal Mixing of Glauber Dynamics for Multi-spin Systems Near the Tree Uniqueness Threshold",
+      "authors": [
+        "Mathews Boban",
+        "Xiaoyu Chen",
+        "Weiming Feng",
+        "Heng Guo",
+        "Jingcheng Liu",
+        "Kuikui Liu",
+        "Xiongxin Yang",
+        "Xinyuan Zhang"
+      ],
+      "abstract": "We show optimal $O(n\\log n)$ mixing time bounds, where $n$ is the number of vertices, for single-site Glauber dynamics in graphs of maximum degree $Δ$ in the following settings: $\\bullet$ for proper $q$-colorings if $q\\ge(1+δ)Δ$ for sufficiently large $Δ\\geΔ_0(δ)$; and $\\bullet$ for the antiferromagnetic Potts model with monochromatic edge weight $β\\in[0,1]$ if $q\\ge(1+δ)(1-β)Δ$ and $Δ\\geΔ_0(β,δ)$ is sufficiently large. Both thresholds are close to the tree-uniqueness threshold and almost sharp, since if $Δ>q\\ge3$ for colorings, or $(1-β)Δ>q\\ge 3$ for the antiferromagnetic Potts model, sampling becomes $\\mathsf{NP}$-hard, even in bipartite graphs (Galanis, Guo, He, Štefankovič, Vigoda, 2026).",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "math.PR"
+      ],
+      "tags": [
+        "mixing time"
+      ]
+    },
+    {
+      "id": "2612.26370",
+      "url": "https://arxiv.org/abs/2612.26370",
+      "title": "Skew Characteristic Sets of Matroids",
+      "authors": [
+        "Yanru Chen",
+        "Ang Li",
+        "Suijie Wang"
+      ],
+      "abstract": "We answer Ingleton's question and classify the skew characteristic sets of finite matroids for every fixed fold. They are the finite sets of primes and the sets containing zero whose excluded primes are computably enumerable. For each such set and each rank at least three, a single simple connected matroid realizes the set at every fold. We encode an enumeration program by group equations and one addition. In rank three we can prescribe arbitrarily many disjoint circuit-hyperplanes so that relaxing any one yields a matroid representable over every infinite field. Answering a question of Bérczi et al., we prove that deciding skew representability in positive characteristic outside a fixed finite set of primes is $Σ^0_2$-complete in each fixed rank at least three, both for ordinary skew representations and when the fold may vary. For sets containing zero, we determine the minimum realization size in a sparse rank-three class up to constant factors in terms of the length of a shortest program enumerating the excluded primes.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.26393",
+      "url": "https://arxiv.org/abs/2612.26393",
+      "title": "Fibers of oriented matroids, gated amalgams, and Coxeter groups",
+      "authors": [
+        "Tilen Marc"
+      ],
+      "abstract": "A complex of oriented matroids (COM) is a fiber of an oriented matroid if it consists of the covectors of an oriented matroid that are positive on a fixed set of elements, with these elements deleted. For simple COMs this means that the tope graph is a convex subgraph of the tope graph of an oriented matroid. We solve several open problems on which COMs, and which partial cubes, arise in this way. First, we disprove the conjecture of Bandelt, Chepoi and Knauer that every COM is a fiber of an oriented matroid. We give two COMs on six elements, of ranks $2$ and $3$, all of whose faces are realizable, that are not fibers of any oriented matroid. We also show that fibers are not closed under gated amalgamation: two realizable oriented matroids of rank $4$, glued along a common face, can form a COM that is not a fiber. For repeated gated amalgams of simple oriented matroids the rank threshold is sharp: the resulting COMs are fibers when all pieces have rank at most $2$, but six realizable pieces of rank $3$ give one that is not. Second, we show that gated amalgamation does preserve fibers when the pieces are Cayley graphs of finite Coxeter groups. The resulting graphs, which we call Coxeter amalgams, are exactly the finite gated subgraphs of Cayley graphs of Coxeter groups, and they are convex subgraphs of tope graphs of realizable oriented matroids. Every hypercellular graph is a gated subgraph of a Coxeter Cayley graph, a Coxeter amalgam when finite, and its cell complex is CAT(0). This answers a problem of Chepoi, Knauer and Marc and proves the CAT(0) part of their conjecture on these complexes, and it answers a question of Genevois for hypercellular graphs.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO",
+        "math.GR",
+        "math.MG"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.26857",
+      "url": "https://arxiv.org/abs/2612.26857",
+      "title": "Coherent Colorings of Matroids",
+      "authors": [
+        "Kristóf Bérczi",
+        "Karthekeyan Chandrasekaran",
+        "Tamás Király",
+        "Daniel P. Szabo"
+      ],
+      "abstract": "If two matroids on a common ground set can each be covered by $k$ independent sets, then $2k-1$ common independent sets always suffice to cover the ground set, and a conjecture of Aharoni, Berger and Ziv asserts that even $k+1$ are sufficient. We study a version of the problem where the two matroids are related: both arise from a single matroid by making a subset of the elements co-loops. This can be formulated as the following coloring problem: given a matroid $M$ on $E$ and $X,Y\\subseteq E$, a \\emph{coherent coloring} is a partition of $E$ into sets $F$ such that both $F\\setminus X$ and $F\\setminus Y$ are independent in $M$. Assuming that $E\\setminus X$ and $E\\setminus Y$ can both be partitioned into $k$ independent sets, we show that a coherent coloring with $\\lceil 3k/2\\rceil$ colors exists and can be found in polynomial time, and that $\\lceil 4k/3\\rceil$ colors always suffice. In particular, the conjectured bound $k+1$ holds in this setting for $k\\le 3$. On the other hand, already for graphic matroids, deciding whether two colors suffice when $k=2$ is NP-complete. We complement this by showing that two colors suffice for graphic matroids when $X$ and $Y$ are single edges and $k=2$, along with a binary example showing that this fails in general.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CO",
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.26287",
+      "url": "https://arxiv.org/abs/2612.26287",
+      "title": "Breaking the Quadratic Time Barrier for Flow Sparsifiers via Schur Complement Localization",
+      "authors": [
+        "Gramoz Goranci",
+        "Monika Henzinger",
+        "Ali Momeni",
+        "Harald Räcke",
+        "A. R. Sricharan"
+      ],
+      "abstract": "Vertex sparsification is a powerful graph reduction tool for solving optimization problems in sequential, dynamic, and distributed settings. We study flow sparsification: given a capacitated undirected graph $G$ and a set $S \\subseteq V(G)$ of $k$ terminals, the goal is to construct a graph $H$ on $S$ that preserves the minimum congestion required to route every demand on $S$, up to a small multiplicative factor called the quality. General graphs admit flow sparsifiers of quality $O(\\log k / \\log \\log k)$~[Charikar, Leighton, Li, and Moitra (FOCS'10), Englert, Gupta, Krauthgamer, Räcke, Talgam-Cohen, and Talwar (APPROX'10), Makarychev and Makarychev (FOCS'10)], but the fastest known algorithm for constructing such sparsifiers takes $\\tilde{O}(km^2)$ time~[Moitra'11], where $m$ is the number of edges in $G$. We give an algorithm that constructs a flow sparsifier in $\\tilde{O}(m^{3/2})$ time with quality $O(\\log^{5/2} k)$. This breaks the quadratic runtime barrier at the cost of a larger quality bound that remains polylogarithmic in the number of terminals and thus independent of the input graph's size. Our construction also yields similar runtime improvements for Steiner variants of oblivious routing, $\\ell$-multicut, and graph bisection, achieving competitive ratios and approximation factors that are polylogarithmic in $k$. Our main technical contribution is a new localization result for Schur complements of graph Laplacians: we show that reweighted approximate Schur complements can, on average, serve as flow sparsifiers with quality polylogarithmic in $k$. This result extends previous work on the localization of electrical flows~[Schild, Rao, and Srivastava (SODA'18), Gurel-Gurevich, Nachmias, and Sachdeva'26] and yields an efficient oracle for constructing flow sparsifiers within the multiplicative weights update (MWU) framework.",
+      "published": "2026-12-16",
+      "categories": [
+        "cs.DS",
+        "cs.DM"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.25733",
+      "url": "https://arxiv.org/abs/2612.25733",
+      "title": "Strict convexity of hive surface tension",
+      "authors": [
+        "Hariharan Narayanan",
+        "Truong Vu"
+      ],
+      "abstract": "We prove strict convexity throughout the positive orthant of the surface tension defined by normalized volumes of periodic hive polytopes. Consequently, uniform mean-zero periodic hives have height $o(n^2)$ and first differences $o(n)$ in probability for every positive curvature parameter; the corresponding normalized norms also converge to zero in every finite moment. The proof combines finite modifications with quadratic optimal transport between the uniform laws on periodic hive polytopes. A quadratic approximation of stationary curvature fields permits a finite modification that saturates any prescribed rhombus inequality. Forward and inverse flux estimates then turn an assumed affine segment of the entropy into equality of the sets of admissible finite perturbations in coupled local limits. This equality identifies their slacks and hence their parameters, without ergodicity or differentiability of the surface tension. A relative-energy identity controls singular curvature and gives stability of continuum periodic near minimizers in total variation of curvature and in $W^{1,\\infty}$, uniformly on compact parameter sets. For the triangular continuum variational problem, strict convexity identifies the absolutely continuous curvature of all minimizers. The boundary energy identifies their common diagonal trace and gives unconditional concentration of that trace. A single minimizer with no singular curvature in one rhombus orientation suffices for uniqueness of the full surface and a conditional limit shape. An explicit construction shows why strict convexity of the integrand alone does not establish strict convexity of the full functional on hives with measure-valued Hessians.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.AP",
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.26058",
+      "url": "https://arxiv.org/abs/2612.26058",
+      "title": "Sharp stability for the Prékopa-Leindler inequality in terms of moment measures",
+      "authors": [
+        "Denghui Wu",
+        "Zhiyuan Du",
+        "Xiangjun Zhao"
+      ],
+      "abstract": "This paper studies the stability of the Prékopa-Leindler inequality via moment measures. Let $f=e^{-u}$ and $g=e^{-v}$ be log-concave probability densities on $\\mathbb R^n$. If $u,v\\in C^2(\\mathbb R^n)$ with $\\nabla^2u,\\nabla^2v\\preceq K{\\rm Id}_n$ for some $K>0$, and $0<λ<1$, then \\[δ_λ(f,g)\\ge\\frac{λ(1-λ)}{2K}W_2^2(μ_u,μ_v),\\] where $δ_λ(f,g)$ is the logarithmic deficit of the Prékopa-Leindler inequality, and $W_2^2(μ_u,μ_v)$ is the squared Wasserstein distance between the moment measures $μ_u$ and $μ_v$. We also characterize the equality condition and prove the sharpness of the stability constant $\\frac{λ(1-λ)}{2K}$, even under the two-sided Hessian bounds $k{\\rm Id}_n\\preceq\\nabla^2u,\\nabla^2v\\preceq K{\\rm Id}_n$ for given $0<k<K$.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.PR",
+        "math.AP",
+        "math.FA"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.26728",
+      "url": "https://arxiv.org/abs/2612.26728",
+      "title": "An explicit multiscale metric for probability measures",
+      "authors": [
+        "Hugo Aimar",
+        "Luis Nowak",
+        "Diego Tomassi"
+      ],
+      "abstract": "Transport distances can rank as nearly identical two probability measures that differ in fine-scale oscillation. We introduce a one-parameter family of metrics $d^α_{RG}$, $α\\in(0,1)$, between probability measures, that reads the discrepancy $η=μ-ν$ scale by scale and is given by an explicit integral formula, requiring no optimization over couplings or over test functions. On $\\mathbb{R}$ it is equivalent to the Besov $\\dot{B}^{1-α}_{1,1}$ seminorm of the cumulative potential $F_η$, the primitive of $η$ vanishing at $-\\infty$, and to the Zolotarev metric $ζ_α$; our contribution is the representation through the potential and what it makes computable. Small $α$ emphasizes oscillations, while as $α\\to1$ transport dominates. The Hölder upper bound $d^α_{RG}\\lesssim W_1^α$ holds for every pair of probability measures, with sharp exponent and with its constant attained on pairs of Dirac masses; the linear lower bound $W_1\\lesssim d^α_{RG}$ needs support in a set of diameter $D$, and its constant decays as $D$ grows. A dyadic discretization of the scale integral is equivalent to the continuous functional and yields a negative definite tree metric, hence positive definite kernels. In $\\mathbb{R}^d$ the metric is defined through the Riesz potential of $μ-ν$ and equals the average over all affine lines of the one-dimensional scale integral of that potential. Slicing therefore yields the metric itself, whereas for Wasserstein distances it yields only a surrogate. For compactly supported measures the metric is equivalent to the $\\dot{B}^{1-α}_{1,1}$ seminorm of the potential. Numerical experiments illustrate that $d^α_{RG}$ reorders families that $W_1$ ranks as nearly identical when they differ in oscillatory texture, and that the reordering persists when the transport cost is held exactly fixed.",
+      "published": "2026-12-16",
+      "categories": [
+        "math.CA",
+        "math.FA",
+        "math.PR",
+        "stat.ML"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.24071",
       "url": "https://arxiv.org/abs/2612.24071",
@@ -21,6 +439,22 @@
       "tags": [
         "random walk",
         "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.27202",
+      "url": "https://arxiv.org/abs/2612.27202",
+      "title": "Universality and Scaling Limits of Random Walks in Dynamically Resampled Heavy-Tailed Resistance Environments",
+      "authors": [
+        "Tsan Hsun Weng"
+      ],
+      "abstract": "We study a walk on the integer line whose edge resistances are replaced at independent renewal times. Both resistances and lifetimes have infinite mean, with tail indices $α,β\\in(0,1)$. The environment and the conditional path law have a joint scaling limit from age zero. Its spatial exponent $α/(1+α)$ determines the dimensions of the image and graph. The lifetime index is absent from this exponent but can be recovered from a correction to the annealed second moments of the increments. Uniqueness of a Brownian clock with time-dependent resistances connects the microscopic walk to the limiting law.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
       ]
     },
     {
@@ -118,6 +552,25 @@
       ]
     },
     {
+      "id": "2612.25400",
+      "url": "https://arxiv.org/abs/2612.25400",
+      "title": "Entropic Ricci Curvature of the Symmetric Group",
+      "authors": [
+        "Severin Nilsson",
+        "Martin Rapaport",
+        "Prasad Tetali"
+      ],
+      "abstract": "We determine the order of the entropic Ricci curvature of the random-transposition walk on $S_n$, with total jump rate normalized to one. Its optimal curvature lower bound is of order $(n\\log n)^{-1}$, exhibiting a logarithmic separation from the optimal modified logarithmic Sobolev constant. For the lower bound, we obtain a quantitative estimate on the six-state blocks generated by overlapping transpositions. This estimate retains the absolute log-density difference on each edge. Combining it with the exact contribution of repeated transpositions, before minimizing over densities, yields a uniform bound and explains the logarithmic scale. The lower-bound method also extends to finite 3-transposition systems. A separate variational test gives the matching upper bound.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.PR",
+        "math.MG"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
       "id": "2612.24217",
       "url": "https://arxiv.org/abs/2612.24217",
       "title": "An Improved Combinatorial FPT Algorithm for Stretched Periodic Temporal Graph Realisation",
@@ -189,6 +642,42 @@
       ],
       "tags": [
         "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.25266",
+      "url": "https://arxiv.org/abs/2612.25266",
+      "title": "Quantum Query Complexity of Weighted Triangle Problems",
+      "authors": [
+        "Naman Goyal"
+      ],
+      "abstract": "We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\\{1,\\dots,M\\}$ can be found with $O(n^{5/4}\\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Laurière and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the width $w$ of its slices: a triangle of weight exactly $s$ with weights in $\\{1,\\dots,M\\}$, $M\\le n^{1/3}$, can be found with $O(n^{5/4}M^{1/4})$ queries, while over large alphabets some exact sums need $n^{9/7-o(1)}$ queries, by a result of Belovs and Rosmanis. We also show that $1$-local reductions to unweighted detection need oracle graphs with about $nM^{2/3}$ vertices in total, and that under the Quantum APSP Conjecture negative triangle has a polynomial gap between quantum queries and quantum time.",
+      "published": "2026-12-15",
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "cs.DS"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.25279",
+      "url": "https://arxiv.org/abs/2612.25279",
+      "title": "Quantum Query Complexity of Minimum Weight Cycles",
+      "authors": [
+        "Naman Goyal"
+      ],
+      "abstract": "We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $Θ(n^2)$ queries, already for unit weights, and the best lower bound is $Ω(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.",
+      "published": "2026-12-15",
+      "categories": [
+        "quant-ph",
+        "cs.CC",
+        "cs.DS"
+      ],
+      "tags": [
+        "adjacency matrix"
       ]
     },
     {
