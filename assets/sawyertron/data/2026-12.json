@@ -1,8 +1,339 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-17T16:40:30+00:00",
+  "generated_at": "2026-12-18T14:23:21+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.29322",
+      "url": "https://arxiv.org/abs/2612.29322",
+      "title": "Universality of bounded degree transversal spanning trees and optimal spanners in Dirac-type temporal graphs",
+      "authors": [
+        "Candida Bowtell",
+        "Natasha Morrison",
+        "Shannon Ogden"
+      ],
+      "abstract": "In 1995, Komlós, Sárközy and Szemerédi proved that, for sufficiently large $n$, any host graph $G$ on $n$ vertices with minimum degree at least $(1/2+o(1))n$ admits a copy of every bounded degree tree $T$ on $n$ vertices. We extend this result to collections of graphs, showing that, for any collection of graphs $G_1, \\ldots, G_m$ on a common vertex set of size $n$ sufficiently large, each with minimum degree at least $(1/2+o(1))n$, given any bounded degree tree $T$ with a labelling of the edges $χ:E(T) \\rightarrow [m]$, there exists an embedding $T'$ of $T$ in $\\bigcup_{i \\in [m]} G_i$ such that $e \\in G_{χ(e)}$ for each $e \\in T'$. This can be understood as a temporal analogue to Komlós, Sárközy and Szemerédi's original theorem, which not only generalises their result, but also yields a new proof that relies on a novel strategy for decomposing trees, and also resolves a problem of Bowtell, Morris, Pehova, and Staden. Our methods also prove a directed analogue and, moreover, we prove that a large class of dense temporal graphs admit optimal spanners.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree",
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.29069",
+      "url": "https://arxiv.org/abs/2612.29069",
+      "title": "Equidistribution of point processes on compact manifolds for $p$-Wasserstein metrics",
+      "authors": [
+        "Pablo García-Arias"
+      ],
+      "abstract": "The object of study is the equidistribution of several point processes on compact manifolds measured by the expected $p$-Wasserstein distance. The key idea is to divide the manifold into regions that are ``close enough'' to a flat cube, which allows us to exploit the advances on the problem in the Euclidean setting. The main contributions are to the spherical and harmonic ensembles, the zero set of the spherical Gaussian Analytic Function, and more general DPPs on both the torus $ \\mathbb{T}^2 $ and manifolds of dimension $ d\\geq 3 $. In all cases the technique is able to obtain sharp rates.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance",
+        "Wasserstein metric"
+      ]
+    },
+    {
+      "id": "2612.28384",
+      "url": "https://arxiv.org/abs/2612.28384",
+      "title": "Sliced and classical Wasserstein distances: Explicit Hölder bounds under moment assumptions",
+      "authors": [
+        "Gerardo Barrera",
+        "Michael A. Högele"
+      ],
+      "abstract": "We establish explicit upper bounds for the Wasserstein distance $\\mathcal W_r$ in terms of the sliced Wasserstein distance $\\mathcal{S}\\mathcal{W}_r$, which averages the one-dimensional Wasserstein distances of the projections of two probability measures in $\\mathbb{R}^d$ over all directions. Assuming only a finite absolute moment of order $p>r\\geq 1$, the first two main results state the Hölder-type bound \\[ \\mathcal W_r(μ,ν)\\le C\\,K^{1-γ}\\,\\mathcal{S}\\mathcal{W}_r(μ,ν)^γ,\\qquadγ=\\frac{p-r}{d\\,r\\,(p-1)}, \\qquad d\\geq 2, \\] where $K$ is the larger $p$-th moment norm and the constant $C$ is explicit including a fixed mollifier. For $r=1$ the exponent is $γ=1/d$ for every $p>1$ and cannot be improved due to recent results of Carlier, Figalli, Mérigot, and Wang and of Zighem. The proof combines the disintegration of the $\\mathcal{W}_1$-duality formula in terms of the Radon transform of a Lipschitz test function with an $L^1$ filter kernel, and it localizes and mollifies the test function on dyadic shells individually before global summation. For compactly supported laws, the same method recovers the exponent and quantifies the constant of Carlier, Figalli, Mérigot, and Wang explicitly. The third main result combines the same technique with a Fourier estimate and shows that in the same setting it follows for all $p>1$ \\[ \\mathcal W_1(μ,ν)\\le C\\,K^{\\frac{d}{d+2}}\\mathcal{Q}(μ,ν)^{\\frac{2}{d+2}}, \\qquad d\\geq 1, \\] where $\\mathcal{Q}$ is the max-sliced distance, the quadratic sliced distance, or a Fourier-based distance. By a recent result of Niles-Weed and Shkrob the exponent $\\frac{2}{d+2}$ is optimal for every $d\\geq 2$.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.28994",
+      "url": "https://arxiv.org/abs/2612.28994",
+      "title": "Multiscale Metric Optimal Transport (MuMOT): scalable computation with certified cost accuracy for intrinsically low-dimensional distributions",
+      "authors": [
+        "Mauro Maggioni"
+      ],
+      "abstract": "We study unregularized optimal transport between discrete measures on metric spaces, with particular attention to point clouds concentrated near low-dimensional sets. We introduce Multiscale Metric Optimal Transport (MuMOT), which uses transport plans and dual potentials on successive partitions to select pairs of cells and certify the cost of a feasible plan on the original atoms. For cost $ρ^p$, where $ρ$ is a metric and $p\\ge1$, we bound the difference between the $p$th roots of the plan cost and the optimum by the primal--dual gap on the complete cell problem in the same units plus twice the sum of the marginal $L^p$ quantization errors. At fixed requested accuracy, we give conditions under which the cascade stops before the finest level with $O(N\\log^2(2N))$ work and $O(N)$ storage, where $N$ is the total number of atoms. For squared Euclidean cost and two-sided quadratic bounds on the population dual slack, the expected squared $W_2$ error relative to the population plan is of the order of the marginal sampling error once the expected certified cost gap is at most of that order; we also derive a score that selects the product refinement with least Kullback--Leibler divergence to the entropic optimizer among the plans saved at successive levels, therefore tying MuMOT multiscale approximations to regularized entropic optimizers. In comparisons with CPU and GPU solvers across problem sizes and requested accuracies, MuMOT accounts for much of the high-accuracy portion of the empirical time--accuracy Pareto frontiers at fixed problem size. On the S-surface to Swiss roll transport problem with $2^{30}$ points per cloud, MuMOT++ certifies a relative cost gap of $8.49\\times10^{-3}$ in $2.5$ hours on an Apple M3 Ultra, using $311$ GiB of peak resident memory.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.29310",
+      "url": "https://arxiv.org/abs/2612.29310",
+      "title": "Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen's Counterexample",
+      "authors": [
+        "Thanin Quartz",
+        "Ivan O. Shevchenko",
+        "Hans De Sterck",
+        "Jun Liu"
+      ],
+      "abstract": "In Witsenhausen's counterexample, one controller (the sender) moves the state and the other (the receiver) estimates it from a noisy observation. The receiver's estimation problem depends only on the distribution of the state after the sender acts. While optimal transport determines the minimum control cost for any prescribed distribution, choosing the distribution itself is more difficult because even a small change can alter the receiver's best estimate at every observation. To study such changes, we develop a variational framework based on a calculus for Gaussian mixtures. At its core is a bilinear form that quantifies how perturbations in different parts of the sender's policy interact when the receiver refits its estimator. Combining this form with an exact transport identity, we show that refitting cannot fully offset the second-order cost of moving any finite set of thresholds at which an optimal sender's action jumps. From the tradeoff between a single estimator's errors at different actions, we derive lower bounds on the cost without assuming symmetry or limiting the number of thresholds. At Witsenhausen's original parameters $k=1/5$ and $σ=5$, we use these bounds in a Bellman comparison to show that every optimal sender has a version with gently rising steps separated by large upward jumps near the origin. Comparing the costs on either side of each jump then certifies a global lower bound of $0.1669091$, placing the cost of an explicit policy within $0.01\\%$ of the minimum.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.OC",
+        "cs.IT",
+        "eess.SY"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.27872",
+      "url": "https://arxiv.org/abs/2612.27872",
+      "title": "Correspondence colourings of dense random graphs",
+      "authors": [
+        "Meng Chen",
+        "Ruifang Liu",
+        "Zhifei Yan"
+      ],
+      "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $χ_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$χ_{DP}(G(n,p))=Θ\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvo\\v rák and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. As a consequence, with high probability a dense random graph satisfies the correspondence colouring analogue of Hadwiger's conjecture.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.27898",
+      "url": "https://arxiv.org/abs/2612.27898",
+      "title": "The Complexity of Submodular Matching in Streams and Dynamic Graphs",
+      "authors": [
+        "MohammadTaghi Hajiaghayi",
+        "Danny Mittal",
+        "Morteza Monemizadeh",
+        "Xinchen Yang"
+      ],
+      "abstract": "We study maximum submodular matching when the edges of a graph arrive in a single pass in adversarial order, and when the graph changes by edge insertions and deletions. For monotone objectives on general simple graphs, we give a randomized one-pass semi-streaming $3.916$-approximation, improving the factor $3+2\\sqrt{2}\\approx 5.828$ of Levin and Wajc (SODA'2021), and we show that no randomized one-pass semi-streaming algorithm achieves a factor below $3.869$, even on simple bipartite graphs with unweighted coverage objectives and unlimited value queries. This separates submodular matching from cardinality matching, where greedy's factor of $2$ is optimal (Assadi, Jiang, and Xiang, 2026), and from weighted matching, where factors arbitrarily close to $2$ are possible (Paz and Schwartzman, SODA'2017). The same constants govern the fully dynamic setting. Against an oblivious adversary, we maintain a $3.978$-approximation with polylogarithmically many value queries per update in the worst case, improving the factor $8+\\varepsilon$ of Banihashem et al. (ICALP'2025), and we show that no factor below $3.869$ can be maintained with polylogarithmically many queries per update. For nonnegative objectives that need not be monotone, we give a one-pass $4.112$-approximation and a dynamic $5.317$-approximation, the first dynamic constant factor with polylogarithmic query complexity. With polynomially many queries, no one-pass algorithm achieves a factor below $3.956$, and no dynamic algorithm with polylogarithmically many queries per update does either. We also extend our results to $b$-matching, hypergraph matching, and multigraphs.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "dynamic graph"
+      ]
+    },
+    {
+      "id": "2612.28297",
+      "url": "https://arxiv.org/abs/2612.28297",
+      "title": "Alon's conjecture on biclique partitions of random graphs",
+      "authors": [
+        "Zijian Deng",
+        "Qinfei Tang",
+        "Caihong Yang"
+      ],
+      "abstract": "Let $τ(G)$ denote the minimum number of complete bipartite subgraphs (bicliques) needed to partition the edge set $E(G)$. We prove that for every fixed $p\\in(0,1)$, the difference $n-τ(G(n,p))$ has order $\\log n$ with high probability. These bounds hold uniformly on every compact subinterval of $(0,1)$. In particular, setting $p=1/2$ resolves Alon's conjecture that $n-τ(G)$ has the same order of magnitude as the independence number of $G$. We also prove that a partition of $G(m,p)$ into at most $m$ nonstar bicliques exists with probability at most $\\exp(-c_p m^2)$. Here each biclique has at least two vertices in each part.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.28501",
+      "url": "https://arxiv.org/abs/2612.28501",
+      "title": "BiLCS: Dual-View Cut Learning with Bipartite-aware Local Conductance for Attributed Bipartite Community Search (Full Paper)",
+      "authors": [
+        "Dongxuan Ge",
+        "Longlong Lin"
+      ],
+      "abstract": "Attributed bipartite community search aims to retrieve a cohesive subgraph containing a user-specified query node while preserving attribute similarity and cross-type structural cohesiveness. Existing rule-based methods rely on predefined relevance or cohesiveness criteria, limiting their flexibility across queries. Learning-based methods improve representation capacity, but most target unipartite graphs and require transforming the bipartite structure into a unipartite graph, weakening cross-type interaction semantics. They also overlook how each newly added node affects the structural cohesiveness of the current community, potentially admitting incompatible nodes and degrading community quality. To address these limitations, we propose BiLCS, an offline-online neural framework for attributed bipartite community search. In the offline stage, BiLCS integrates structure-attribute induced higher-order random walks to construct a sparse higher-order affinity graph, and jointly optimizes two complementary differentiable cut objectives: Structure-Attribute Higher-order Normalized Cut promotes affinity compactness on the higher-order graph, while OrigBip preserves structural cohesiveness over the original bipartite incidence matrix. The learned representations can thus be reused across arbitrary queries without repeated neural propagation. In the online stage, we devise Bipartite-aware Local Conductance (BLC) to evaluate how each newly added node affects the structural cohesiveness of the current community, and combine it with query-adaptive affinity relevance, local higher-order affinity, and a conductance-based gating mechanism for reliable expansion. Extensive experiments on six attributed bipartite graphs against eleven baselines show the superiority of BiLCS.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.SI"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.28928",
+      "url": "https://arxiv.org/abs/2612.28928",
+      "title": "Bulk universality for Erdős-Rényi graphs with diverging mean degree",
+      "authors": [
+        "Paul Bourgade",
+        "Giorgio Cipolloni",
+        "Joscha Henheik",
+        "Jiaoyang Huang",
+        "Antti Knowles"
+      ],
+      "abstract": "Let $A$ be the adjacency matrix of the Erdős-Rényi graph $\\mathbb{G}(N,p)$ on $N$ vertices with edge probability $0<p\\le 1/2$ and $Np$ diverging arbitrarily slowly. We show that the eigenvalues of $A$, rescaled around a randomly chosen bulk energy, converge in distribution to the $\\mathrm{Sine}_1$ point process, by verifying the loop equation hierarchy criterion from [16]. As a by-product of our proof, we establish averaged forms of a local law and eigenvector delocalization down to the optimal scale $\\gg N^{-1}$.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.28674",
+      "url": "https://arxiv.org/abs/2612.28674",
+      "title": "Algorithm Selection with Graph Neural Networks for the Resource-Constrained Project Scheduling Problem",
+      "authors": [
+        "Hendrik Weber",
+        "Rainer Kolisch"
+      ],
+      "abstract": "We address the Algorithm Selection Problem (ASP) for the Resource-Constrained Project Scheduling Problem (RCPSP). The objective is to learn a model capable of selecting, for each problem instance, the priority rule that minimizes the makespan. Our study investigates the effectiveness of graph neural networks (GNNs) that operate on the precedence graph representation in combination with precomputed instance features. We formulate the ASP as a classification task and additionally consider two cost-sensitive loss functions. We evaluate 36 GNN configurations across three message-passing mechanisms and four portfolio sizes on instances from twelve benchmark sets. Our results demonstrate that instance-specific algorithm selection consistently outperforms the strategy of applying the single best rule across all instances: every GNN configuration achieves a significantly lower mean normalized makespan, closing between 15 and 33% of the gap to the virtual best solver, depending on the portfolio size. However, the studied design choices have only a negligible effect on performance, and the GNNs improve only slightly upon tabular baseline models. Our analysis suggests that the models primarily learn to recognize which benchmark set an instance originates from, rather than exploiting instance-specific structure.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "graph neural network"
+      ]
+    },
+    {
+      "id": "2612.29304",
+      "url": "https://arxiv.org/abs/2612.29304",
+      "title": "Fast Local Graph Clustering via $\\ell_1$ Diffusion",
+      "authors": [
+        "Malika Satayeva",
+        "Meher Chaitanya Pindiprolu",
+        "Aristides Gionis"
+      ],
+      "abstract": "Local graph clustering aims to find the cluster around one or more seed nodes without processing the entire graph. When nodes carry side information, such as attributes, labels, or metadata, existing methods commonly incorporate it by reweighting the graph before running a flow-based diffusion. Such an approach of incorporating side information improves clustering quality, but the diffusion estimation still requires an iterative solver. We propose a faster alternative that uses a lightweight classifier to estimate node-level cluster-membership scores. Combined with the graph topology, these scores define a prior over which edges are likely to lie within the target cluster. Rather than fixing the edge diffusion strengths, we optimize them jointly with the flow under this prior. Eliminating these strengths yields a weighted $\\ell_1$ diffusion whose edge costs define a shortest-path metric. In the single-seed, uniform-capacity setting, the resulting cluster is a metric ball around the seed. This new characterization yields a simple algorithm: convert the scores into edge lengths and run a dynamically stopped single- or multi-source Dijkstra search until the optimal metric-ball boundary is found. A uniform prior gives a topology-only special case, and exact recovery holds whenever the induced metric separates the target cluster. Across $10$ real-world attributed graphs, our method achieves an average $F_1$ gain of $6.4$ points and an average speedup of $8.9\\times$ over cut-based and flow-diffusion baselines.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "tags": [
+        "graph clustering"
+      ]
+    },
+    {
+      "id": "2612.27822",
+      "url": "https://arxiv.org/abs/2612.27822",
+      "title": "The Weak Order on Symmetric Powers of Matroids",
+      "authors": [
+        "Zihao Huang",
+        "Miao Wang",
+        "Suijie Wang"
+      ],
+      "abstract": "We give a negative answer to Mason's maximality question for full-rank symmetric powers. For every $d\\ge2$, three is the least rank of a matroid with more than one maximal $d$th symmetric power. Two rational representations of a single $20$-point matroid witness this failure in every such degree. We show further that the weak order can be disconnected. For $q\\ge1$ and $n\\ge17q+11$, we construct a simple $3$-connected rank-three matroid on $n$ points whose $d$th symmetric powers have at least $2^q$ connected components for all $d\\ge2$. The proof uses a contraction to a plane in which a pair of ranks is constant along every path in the Hasse diagram.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.28979",
+      "url": "https://arxiv.org/abs/2612.28979",
+      "title": "An FPRAS for no-broken-circuit bases of matroids",
+      "authors": [
+        "Heng Guo",
+        "Giorgos Mousa"
+      ],
+      "abstract": "We show that the down-up walk on the no-broken-circuit bases of an ordered loopless matroid of rank $r$ has spectral gap $Ω(r^{-3})$. By self-reduction, this yields a fully polynomial randomised approximation scheme (FPRAS) for the number of no-broken-circuit bases of a matroid given by an independence oracle. This implies an FPRAS for the number of acyclic orientations of a graph.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.29205",
+      "url": "https://arxiv.org/abs/2612.29205",
+      "title": "Entropic $q$-polymatroids and representability by rank-metric codes",
+      "authors": [
+        "Johan Vester Dinesen"
+      ],
+      "abstract": "We study entropic $q$-polymatroids and their representability by rank-metric codes. We show that every representable $q$-polymatroid is entropic and that the closure of the entropic $q$-rank region is compact and convex. Transferring information and linear-rank inequalities to the subspace lattice yields obstructions to entropy representations and representability by rank-metric codes. In particular, we show that the Vámos $q$-matroid introduced by Gluesing-Luerssen and Jany is neither representable by a rank-metric code nor almost entropic. Finally, for every prime power $q$ and ambient dimension $n\\geq3$, representable $q$-polymatroids form a proper subclass of the entropic ones, while almost-entropic $q$-polymatroids form a proper subclass of all $q$-polymatroids.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.IT",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.28130",
+      "url": "https://arxiv.org/abs/2612.28130",
+      "title": "A proof of the Arratia-Bollobás-Sorkin conjecture on the interlace polynomial",
+      "authors": [
+        "Dongxu Li",
+        "Qi Yan"
+      ],
+      "abstract": "For a simple graph $G$ of order $n$, the value $q_G(1)$ of its interlace polynomial counts the nonsingular principal submatrices of its adjacency matrix over the field of two elements. We prove that the values of $q_G(1)$ greater than $2^n/3$ are precisely $(2^n+2^{n-r})/{3}$ for odd $r$ with $1\\le r\\le n$. This proves a conjecture posed by Arratia, Bollobás and Sorkin [J. Combin. Theory Ser. B 92 (2004) 199--233] and establishes the sharp stabilization threshold $n=2k-1$ for the $k$ largest normalized values. We characterize all graphs attaining these values and show that every value is attained by a circle graph. Our proof expresses the normalized count $2^{-n}q_G(1)$ as an average over graphs of even vertex degrees. For every $s\\ge3$, the cycle $C_s$ uniquely maximizes the number of nonsingular diagonal completions among graphs of order $s$ in this class. Pairing terms in the average yields the required gap below this maximum.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.29423",
+      "url": "https://arxiv.org/abs/2612.29423",
+      "title": "Spectral discriminants and webs",
+      "authors": [
+        "Thomas Lam",
+        "Jian-Rong Li",
+        "Francesca Zaffalon"
+      ],
+      "abstract": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is a variant of the graph Laplacian whose kernel encodes vector-relation configurations.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.AG",
+        "math.CO",
+        "math.RT"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.29010",
+      "url": "https://arxiv.org/abs/2612.29010",
+      "title": "Strongly Monotone Polygonal Euler Schemes: Asymptotic and MLMC Analysis",
+      "authors": [
+        "Dong-Young Lim",
+        "Danqi Zhuang",
+        "Sotirios Sabanis",
+        "Tim Johnston",
+        "Yue Wu"
+      ],
+      "abstract": "We investigate the asymptotic behavior of strongly monotone polygonal (tamed) Euler schemes (pEuler), a class of explicit numerical methods for stochastic differential equations (SDEs) whose drift coefficients satisfy strong monotonicity and local Lipschitz conditions with polynomial growth. Unlike standard taming techniques, the pEuler scheme preserves the monotonicity structure of the drift while controlling its superlinear growth. We establish temporal-uniform moment bounds and prove strong convergence of the pEuler scheme to the solution of the underlying ergodic SDE uniformly over an infinite time horizon. The estimates yield order 1/2 under a sufficient initial-moment condition. Under additional regularity and moment assumptions, an improved rate is obtained. As a consequence, the numerical laws approximate the invariant measure of the SDE in the 2-Wasserstein distance. We then develop a multilevel Monte Carlo (MLMC) estimator, based on the pEuler scheme, for computing expectations with respect to the invariant measure. The construction employs level-dependent terminal times and a shifted fine-coarse coupling tailored to the infinite-horizon setting. We explain an obstruction to direct coupling and establish variance and complexity bounds for locally Lipschitz test functions with polynomial growth. Numerical experiments compare pEuler-based and tamed-adaptive Euler-based estimators for globally Lipschitz and polynomial-growth test functions.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.PR",
+        "math.NA"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.25752",
       "url": "https://arxiv.org/abs/2612.25752",
@@ -587,6 +918,26 @@
       ],
       "tags": [
         "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.27413",
+      "url": "https://arxiv.org/abs/2612.27413",
+      "title": "Optimal weak detection in non-Gaussian spiked random matrix models via joint linear spectral and entrywise statistics",
+      "authors": [
+        "Hyunsuk Choo",
+        "Yoochan Han",
+        "Ji Oon Lee"
+      ],
+      "abstract": "We study the weak detection problem for both rank-one spiked Wigner matrices and additive rank-one spiked rectangular matrices with non-Gaussian noise in the subcritical regimes. We develop a unified framework in both models by introducing optimal joint statistics for a broad class of priors, based on the linear spectral statistics of the first-score transformed matrix with the entrywise sum of the second-score matrix. We prove that the hypothesis tests based on the proposed statistics achieve the information-theoretic fundamental limits of the Neyman--Pearson likelihood ratio (LR) tests, without requiring prior knowledge of the spike distributions.",
+      "published": "2026-12-15",
+      "categories": [
+        "math.ST",
+        "math.PR",
+        "stat.ML"
+      ],
+      "tags": [
+        "random matrix"
       ]
     },
     {
