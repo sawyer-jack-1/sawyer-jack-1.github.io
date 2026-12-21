@@ -1,8 +1,207 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-20T14:23:55+00:00",
+  "generated_at": "2026-12-21T14:23:25+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.30979",
+      "url": "https://arxiv.org/abs/2612.30979",
+      "title": "Survival probabilities for random walks in cones: the vanishing-drift regime",
+      "authors": [
+        "Viet Hung Hoang",
+        "Kilian Raschel"
+      ],
+      "abstract": "We investigate how the probability that a random walk remains forever inside a cone vanishes as its drift tends to zero. Motivated by the Brownian setting, we conjecture a polynomial decay whose exponent is determined by the geometry of the cone and the covariance of the walk. We establish this conjecture for small-step random walks in the quarter plane, using methods from complex analysis and the degeneration of elliptic curves. We also investigate several explicit examples, and illustrate the limitations of this polynomial behavior. Our results show a connection between persistence probabilities, harmonic functions, and the geometry of the underlying cone.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.PR",
+        "math.CO"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.31284",
+      "url": "https://arxiv.org/abs/2612.31284",
+      "title": "Local geometry of large deviations near the origin of random walks in random environment",
+      "authors": [
+        "Alejandro F. Ramírez",
+        "Leonardo Rolla",
+        "Christophe Sabot",
+        "Weile Weng"
+      ],
+      "abstract": "We consider random walks in uniformly elliptic i.i.d. random environments on $\\mathbb Z^d$, $d\\ge2$. We establish that conical singularities at the origin of the large deviation rate functions, in the sense that their subdifferential has nonempty interior, arise for broad classes of ballistic random walks. Specifically, both the quenched and annealed rate functions have a conical singularity at the origin for (i) all nestling or marginal nestling ballistic random walks; (ii) all flat non-nestling environments under a mild non-degeneracy hypothesis, where flat means that the one-site law is supported on a distinguished $(2d-2)$-dimensional hyperplane; and (iii) all non-flat non-nestling environments. In the last case, the singularity is conical affine: both rate functions are affine along every ray in a neighborhood of the origin. For flat non-nestling environments, we prove, under mild conditions, that the annealed rate function is affine along a $(d-1)$-parameter family of rays issuing from the origin; the quenched and annealed rate functions coincide and are affine along a nontrivial segment issuing from the origin in every dimension $d\\ge2$ and along a $(d-1)$-parameter family of rays when $d\\ge4$. In contrast, in dimension $d=2$, we prove that for every non-flat non-nestling environment $I_q(x)>I_a(x)$ throughout a punctured neighborhood of the origin. This distinction gives probabilistic significance to the flat--non-flat dichotomy. Finally, whenever a nondegenerate annealed central limit theorem with zero centering holds, both rate functions are differentiable at the origin. This includes isotropic uniformly elliptic i.i.d. environments at low disorder in dimension $d\\ge3$. The starting point for the non-nestling proofs is the identification of a trapping mechanism which dominates the large deviations at $0$.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.29938",
+      "url": "https://arxiv.org/abs/2612.29938",
+      "title": "Signless Laplacian spectral conditions for rainbow $k$-factors in a collection of bipartite graphs",
+      "authors": [
+        "Zhiwei Guo",
+        "Nanxi Pan",
+        "Li Li",
+        "Yangyang Chen"
+      ],
+      "abstract": "Let ${\\cal G}=\\{G_1,\\ldots,G_m\\}$ be a collection of (not necessarily distinct) bipartite graphs on the same vertex bipartition $(X,Y)$ with $|X|=|Y|=n$. We say that ${\\cal G}$ admits a rainbow $k$-factor if there exists a $k$-regular spanning subgraph $F$ on the vertex bipartition $(X,Y)$ such that any two edges of $F$ are from distinct members of ${\\cal G}$. Denote by $q(G)$ the signless Laplacian spectral radius of a graph $G$. For $2\\le k\\le n$, let $A_{n,k}$ be a graph obtained from $K_{n,n}$ by deleting $n-k+1$ edges incident with one vertex, and set $θ_{n,k}=\\bigl(2n+k-2+\\sqrt{(2n-k)^2+4(k-1)}\\bigr)/2$. In this paper, we first prove that if $q(G_i)\\geθ_{n,k}$ for each $i\\in\\{1,2,\\ldots, m\\}$, where $m\\ge kn$, then ${\\cal G}$ admits a rainbow $k$-factor unless all members are the same labeled copy of $A_{n,k}$, and show that this condition is the best possible. We then show that if ${\\cal G}$ admits no rainbow $t$-factor, where $2\\le t\\le n$ and $m\\ge tn$, then the $tn$-th largest of $q(G_1),\\ldots,q(G_m)$ is at most $θ_{n,t}$, and characterize the equality case, and further show that the rainbow factor number of ${\\cal G}$ is $t-1$. The rainbow factor number of ${\\cal G}$ is the largest integer $k$ for which ${\\cal G}$ admits a rainbow $k$-factor. We further establish a sharp lower bound for the rainbow factor number of ${\\cal G}$, and characterize the equality case. For a single balanced bipartite graph, we derive a analogous factor-number bound and a spectral condition for $k$-factors along with the corresponding equality characterizations.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2612.30619",
+      "url": "https://arxiv.org/abs/2612.30619",
+      "title": "A sharp sufficient condition for completely independent spanning trees",
+      "authors": [
+        "Guoyan Ao",
+        "Xia Hong"
+      ],
+      "abstract": "Péterfalvi [Discrete Math. 312 (2012) 808-810] showed that, for every integer $k\\ge2$, there exists a $k$-connected graph that does not contain two completely independent spanning trees. This result motivates further research to find structural conditions that guarantee the existence of completely independent spanning trees. Araki [J. Graph Theory 77 (2014) 171-179] proved that a connected graph contains $k$ completely independent spanning trees if and only if it has a $k$ CIST-partition. In this paper, using Araki's theorem, we prove that a connected graph $G$ of order $n\\ge10k+1$ with minimum degree $δ(G)\\ge k$ contains $k$ completely independent spanning trees if $e(G)\\ge\\binom{n-2}{2}+2k$, where $k\\ge2$ is an integer. The bound on $e(G)$ is sharp.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.30216",
+      "url": "https://arxiv.org/abs/2612.30216",
+      "title": "Multi-Dimensional Dependent Random Variables and Poissonian pair correlation",
+      "authors": [
+        "Michael Gnewuch",
+        "Mario Ullrich",
+        "Christian Weiß",
+        "Marcin Wnuk"
+      ],
+      "abstract": "We construct two classes of random sequences generically having multi-dimensional Poissonian pair correlation (PPC). The first class are mixed sequences consisting of arbitrary low-discrepancy sequences and at least one coordinate containing a random sequence drawn independently from uniform distribution. As a second class we consider a wide class of random walks on the multi-dimensional torus. In particular, this covers random walks whose increments have an arbitrary Lebesgue density, which was previously known only for $d=1$ and densities in $L^p$ for $p>1$.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.NT",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.30829",
+      "url": "https://arxiv.org/abs/2612.30829",
+      "title": "Score Learning for Riemannian Diffusion Models via Malliavin Calculus",
+      "authors": [
+        "Yusuke Morimoto"
+      ],
+      "abstract": "Riemannian diffusion models extend Euclidean diffusion models to manifolds. This allows us to generate samples that respect the geometry and symmetries of the data. These models learn the score, defined as the logarithmic gradient of the marginal density of the forward process. Denoising score matching uses the logarithmic gradient of the transition density as a training target. However, transition densities on manifolds are generally unavailable in closed form, so these targets are difficult to compute. We formulate a Bismut-type score representation on Riemannian manifolds using Malliavin calculus and use it to construct training targets. We give a general algorithm for computing targets for a geodesic random walk (GRW) using automatic differentiation (AutoDiff). Under suitable assumptions, we show that their conditional expectation equals the score of the GRW distribution. Finally, we evaluate the method numerically on the sphere $S^2$, the rotation group $SO(3)$, and the manifold of symmetric positive definite matrices $\\mathrm{SPD}(r)$.",
+      "published": "2026-12-18",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.29846",
+      "url": "https://arxiv.org/abs/2612.29846",
+      "title": "Three-colour Ramsey numbers for even cycles versus a clique",
+      "authors": [
+        "Yuang Yang"
+      ],
+      "abstract": "For $\\ell\\in\\{2,3,5\\}$, we prove that the three-colour Ramsey number $r(C_{2\\ell},C_{2\\ell},K_m)$ has order $(m/\\log m)^{\\ell/(\\ell-1)}$. The lower bound follows from a spectral estimate for the number of independent sets. Fix $0<\\varepsilon,β<1/2$ and $c\\ge1$. There is a constant $K=K(\\varepsilon,c,β)>0$ such that the following holds for all sufficiently large $n$. Let $n^\\varepsilon\\le q\\le\\sqrt n$ and let $G$ be an $n$-vertex graph with adjacency matrix $A$ satisfying $\\|A-(q/n)J\\|\\le c\\sqrt q$. Then $G$ has at most $(\\log q)^{-βm}\\binom{n}{m}^{1/2}$ independent sets of size $m=\\lceil K(n/q)\\log q\\rceil$.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.30727",
+      "url": "https://arxiv.org/abs/2612.30727",
+      "title": "Multiscale Localised Hodge Energy Signatures: Quantifying Topology and Geometry in Networks",
+      "authors": [
+        "Vincent P. Grande",
+        "Michael T. Schaub"
+      ],
+      "abstract": "We introduce multiscale localised Hodge energy signatures, interpretable local descriptors for simplicial complexes and point clouds. The method assigns a filtered spectral energy to simplices, decomposed into harmonic, gradient, and curl components, and aggregates these quantities to nodes or points across scales. We give an interpretation of gradient and curl eigenvectors as relaxed notions of almost-holes, akin to the Fiedler vector of the graph Laplacian, and show how this motivates our multiscale construction. In contrast to single-filter, single-scale constructions, our method builds component-wise signatures from a bank of filters over a family of complexes at multiple scales. This extends spectral techniques for graphs to higher-order domains, while providing a topological interpretation via the Hodge decomposition. Experiments on a controlled synthetic segmentation benchmark and ShapeNetPart show that our signatures carry meaningful geometric and topological information.",
+      "published": "2026-12-18",
+      "categories": [
+        "eess.SP",
+        "cs.LG",
+        "cs.SI",
+        "math.AT"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.30456",
+      "url": "https://arxiv.org/abs/2612.30456",
+      "title": "Decomposition of vaguely converging sequences of signed measures",
+      "authors": [
+        "Michael Staněk"
+      ],
+      "abstract": "We finda novel characterization for vague convergence of signed measures using a decomposition of the sequence into a part which vanishes asymptotically on all compact sets and a part which converges uniformly in some sense, and find novel connections between weak and vague convergence of signed measures and convergence in certain Wasserstein metrics.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.CA",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein metric"
+      ]
+    },
+    {
+      "id": "2612.30812",
+      "url": "https://arxiv.org/abs/2612.30812",
+      "title": "Ridge regularization for spherical functional autoregressions",
+      "authors": [
+        "Claudio Durastanti",
+        "Anna Vidotto"
+      ],
+      "abstract": "We study ridge-regularized estimation for spherical functional autoregressive (SPHAR) models with Gaussian isotropic innovations within each harmonic degree; independence across degrees is required only for the joint results (functional central limit theorems and lower bound). Exploiting the harmonic diagonalization induced by isotropy, we introduce an estimator with degree-dependent penalty and establish, via Stein--Malliavin calculus, quantitative Gaussian approximations in Wasserstein distance for the normalized ridge score and, under explicit remainder and bias conditions, asymptotic normality of the estimator. We also prove a central limit theorem for finitely many weighted linear functionals of the truncated operator estimator, including pointwise evaluation of the reconstructed kernel, on a scale depending on the ratio between sample size and truncation level. With spectral truncation and a suitable ridge scaling, the estimator attains the minimax-optimal Hilbert--Schmidt rate over Sobolev-type operator classes, and, under independence across degrees, an Assouad-type lower bound shows that the rate cannot be improved. The ridge estimator is the posterior mean under a conjugate Gaussian prior for the conditional likelihood, which gives a marginal-likelihood criterion for data-driven selection of the penalty; its adaptivity is explored numerically only. Numerical experiments illustrate the rates and the Gaussian approximations, the bias--variance trade-off in the penalty, the empirical-Bayes selector, and the role of Gaussianity within each degree.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.31067",
+      "url": "https://arxiv.org/abs/2612.31067",
+      "title": "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells",
+      "authors": [
+        "Sui Wang",
+        "Peijie Zhou",
+        "Tiejun Li"
+      ],
+      "abstract": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression. It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass. We refine the theoretical formulation of WFR-FM in two aspects. First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes. We construct a complete optimal semi-coupling by adding the missing one-sided components, thereby representing the full endpoint marginals. Second, building on this completion, we give a general construction of the conditional endpoint measures used in WFR flow matching. These revisions preserve the overall WFR flow-matching framework, and put the WFR-FM workflow on a solid mathematical footing.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.29322",
       "url": "https://arxiv.org/abs/2612.29322",
@@ -166,6 +365,24 @@
       ]
     },
     {
+      "id": "2612.29550",
+      "url": "https://arxiv.org/abs/2612.29550",
+      "title": "A Randomized Subexponential Algorithm for TSP with Arbitrary Real Weights",
+      "authors": [
+        "Tony Y. Wu",
+        "Daniel Reichman",
+        "Nathaniel Itty"
+      ],
+      "abstract": "Assuming the counting algorithm behind the recent refutation of the Exponential Time Hypothesis (ETH), we give a randomized $2^{o(n)}$-time algorithm for the asymmetric traveling salesman problem with arbitrary real edge costs. The algorithm reads one bit of every edge cost at a time and stores sums of tours, called pools. A single pool can cover exponentially many tours, and a short list of pools covers every tour that may still become optimal. After each bit, short random walks rebuild the pools. The algorithm decides feasibility exactly and finds an optimal tour with probability at least 2/3. Its running time is $2^{O(n\\log\\log n/(\\log n)^{1/8})}$. Concurrently and independently, Jabal Ameli, Mohrin, Nederlof and Wang obtained a subexponential algorithm for TSP with a similar core idea, in time $2^{O(n\\log\\log n/(\\log n)^{1/36})}$; our list is rebuilt differently, by random walks.",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
       "id": "2612.28928",
       "url": "https://arxiv.org/abs/2612.28928",
       "title": "Bulk universality for Erdős-Rényi graphs with diverging mean degree",
@@ -311,6 +528,22 @@
       ],
       "tags": [
         "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.29742",
+      "url": "https://arxiv.org/abs/2612.29742",
+      "title": "On matching polynomials and matching matrices of graphs",
+      "authors": [
+        "Jhon Jader Mira-Albanés"
+      ],
+      "abstract": "We study the bivariate matching polynomial $M(G;\\mathbf{w})$ of a graph within Farrell's framework of $\\mathcal{F}$-polynomials, through the matching matrix $A(G,λ,\\mathbf{w})=w_1I+sB$ of a labelled graph, where $s^2=w_2$ and $B$ is the skew-adjacency matrix of the acyclic orientation induced by the labelling $λ$. Reading the signs of even cycles from the order inversions (anti-excedances) of permutations, we express $\\det A(G,λ,\\mathbf{w})$ as $M(G;\\mathbf{w})$ plus a signed sum, over families $C$ of disjoint even cycles, of terms $w_2^{|V(C)|/2}M(G-C;\\mathbf{w})$, a weighted form of a theorem of Hou and Lei, together with its inversion. Our main results concern good labellings, those for which $\\det A(G,λ,\\mathbf{w})=M(G;\\mathbf{w})$. We show that a graph has no even cycles if and only if all its labellings are good, strengthening a result of Cavers et al.; the proof averages over labellings and uses Eulerian polynomials and tangent numbers. We prove that the gem $K_1\\vee P_4$ is the smallest graph with an even cycle and a good labelling. Finally, we show that the average of the determinant over all labellings is Farrell's cycle-matching polynomial with cycle weights given by the coefficients of $\\tanh x$, whereas the average over all orientations is $M(G;\\mathbf{w})$; we conjecture that the former is real-rooted, and relate it to polynomial reconstruction of unicyclic graphs. Along the way we give direct proofs of basic identities for $\\mathcal{F}$-polynomials and revisit Godsil's divisibility theorem for path trees.",
+      "published": "2026-12-17",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
       ]
     },
     {
