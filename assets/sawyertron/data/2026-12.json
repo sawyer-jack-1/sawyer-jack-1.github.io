@@ -1,8 +1,583 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-21T14:23:25+00:00",
+  "generated_at": "2026-12-22T14:23:32+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.35067",
+      "url": "https://arxiv.org/abs/2612.35067",
+      "title": "The Sylvester-Radon problem for random walks and linear images of Gaussian samples",
+      "authors": [
+        "Kseniia Barysheva"
+      ],
+      "abstract": "We solve the Sylvester-Radon problem in two settings. For configurations $S=XA$, where the columns of $X$ are $d+2$ independent standard Gaussian points and $A$ is a fixed invertible matrix, we construct a Gaussian Gale dual vector with an explicit covariance matrix and reduce the problem to a Gaussian orthant probability. This contains the theorem of Frick, Newman, and Pegden on Youden's demon problem as the special case $A=I$. For random walks with exchangeable increments in general position, we derive the universal distribution of the size of the smaller Radon part in terms of Eulerian numbers. This distribution was independently obtained by Kabluchko and Panzo through expected face numbers; our proof is a direct combinatorial argument based on Gale duality and cyclic ascents. As consequences, we obtain the distribution of the complete face vector of the convex hull, the expected number of facets, and a limit theorem.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.33919",
+      "url": "https://arxiv.org/abs/2612.33919",
+      "title": "Neural Multiple Shooting for Lagrangian Optimal Transport under Nonlinear Control-Affine Dynamics",
+      "authors": [
+        "Sebastian Gutierrez Hernandez",
+        "Haomin Zhou"
+      ],
+      "abstract": "We consider optimal transport between prescribed distributions under nonlinear control-affine dynamics, with a Lagrangian action that combines a quadratic control cost with external, internal, or interaction potentials. The first-order optimality conditions give a particle Hamiltonian system whose initial positions follow the source law but whose momenta are unknown. Classical multiple shooting does not carry over directly: its interface unknowns would be the intermediate distributions and particle pairings. Our neural multiple-shooting method instead learns only position-to-momentum maps at the shooting times, and carries the particles between them with the prescribed Hamiltonian equations. Position continuity holds by construction and the optimality conditions hold within each segment, without a spatial grid; momentum continuity and the terminal law are imposed through penalties. We validate it on problems of increasing complexity. On two benchmarks with analytic solutions, the control energy is within 1.25% and 3.16% of the optimum; for underactuated unicycles, it is below that of a grid-based primal-dual solver; and with congestion, entropy, and obstacle potentials, the method matches the terminal accuracy of a neural path-optimization baseline with equal or lower action. It also transports a six-body Coulomb system in 12 dimensions. Our main example combines these ingredients: two populations of unicycles, which cannot move sideways, pass a narrow gap between obstacles while repelling each other and spreading out. Without population forces they pass the gap side by side; with repulsion, they take turns. Finally, removing shooting interfaces after training measures how close the solutions are to a single solution of the Hamiltonian equations.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.OC",
+        "math.NA"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.34713",
+      "url": "https://arxiv.org/abs/2612.34713",
+      "title": "Can one hear the shape of a random matrix?",
+      "authors": [
+        "Elia Bisi",
+        "Fabio Deelan Cunden",
+        "Ivailo Hartarsky",
+        "Stephan Wagner"
+      ],
+      "abstract": "Consider a random matrix $X$ whose entries are i.i.d. in the cells of a Young diagram (its 'shape') and zero elsewhere. When the shape is the dilation by a factor $N$ of a fixed Young diagram $λ$, the Gram matrix $XX^*$ (suitably rescaled) has, as $N\\to\\infty$, a limiting spectral distribution $F^λ$ characterised by its moments. These moments enumerate $λ$-plane trees, a class of directed plane trees with vertex labelling compatible with $λ$; we derive a scalar equation for their generating function and provide explicit enumerative formulae. We show that one cannot 'hear the shape of a random matrix', in the sense that there exist distinct Young diagrams yielding the same limiting spectral distribution. We establish that the classes of 'isospectral' Young diagrams are those with the same diagonal profile.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.PR",
+        "math-ph",
+        "math.CO"
+      ],
+      "tags": [
+        "random matrix"
+      ]
+    },
+    {
+      "id": "2612.35228",
+      "url": "https://arxiv.org/abs/2612.35228",
+      "title": "Soficity of Minor-Excluded Unimodular Random Graphs",
+      "authors": [
+        "Kainan Xiang",
+        "Lang Zou"
+      ],
+      "abstract": "We prove a clique-sum transfer principle for sofic measured equivalence relations: If a minor-closed class of finite graphs with bounded clique number has the soficity property for its countable graphings, then so does its clique-sum closure. Then by this, we verify that for any locally countable Borel graph $\\mathcal{G}$ on a standard Borel space $X$ with a connectedness relation $\\mathcal{R}_{\\mathcal{G}}$, and any $σ$-finite invariant measure $μ$ for $\\mathcal{R}_{\\mathcal{G}}$, $(X,μ,\\mathcal{R}_{\\mathcal{G}})$ is sofic when each component of $\\mathcal{G}$ excludes a fixed finite graph $H$ as a minor. Finally, as an application, we obtain that any unimodular random rooted graph $(G,o)$ excluding almost surely a fixed finite minor $H$ is strongly sofic: For any Polish space of vertex and edge labels, every unimodular rooted network on $(G,o)$ is a Benjamini-Schramm (local weak) limit of finite networks. This, by taking constant labels, confirms Conjecture~1.6 in O. Solé-Pi [(2025), Minor-excluded graphs and soficity, arXiv:2508.06731v2] that $(G,o)$ is sofic.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.CO",
+        "math.DS",
+        "math.LO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.34408",
+      "url": "https://arxiv.org/abs/2612.34408",
+      "title": "Unified correct-order upper bounds for range-$R$ bond percolation",
+      "authors": [
+        "Junxi Qiu"
+      ],
+      "abstract": "Let $p_c(R)$ be the critical probability for range-$R$ bond percolation on $\\mathbb{Z}^d$, and let $V(R)=(2R+1)^d-1$ be the degree. We prove upper bounds on $V(R)p_c(R)-1$ of order $R^{-4}\\log R$ in dimension four and $R^{-d}$ in dimensions five and six. These bounds agree in order with the lower bounds of Hong (2025). In dimensions two and three we give a proof by first and second moments of Hong's (2023) upper bounds of orders $R^{-1}$ and $R^{-2}$, respectively. Frei and Perkins (2016) proved the corresponding lower bounds. For $d>6$ our argument recovers the order of the first correction in the expansion of van der Hofstad and Sakai (2005). Writing $B_R^{-1}$ for the corresponding order in each dimension, we show that the probability that the origin belongs to an infinite cluster is of order $B_R^{-1}$ when $V(R)p=1+θ/B_R$ for each sufficiently large fixed $θ$. We explore the cluster as an epidemic. A two-particle calculation for a branching random walk bounds the expected number of infections lost through repeated contacts in a box. The same calculation controls the effect of the sites reached there on a group chosen from the last generation. Spatial separation allows us to sum the contributions from distant boxes.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.34472",
+      "url": "https://arxiv.org/abs/2612.34472",
+      "title": "The Bures-Sinkhorn geometry as the entropic regularization of the Bures-Wasserstein geometry",
+      "authors": [
+        "Luca Brugnerotto",
+        "Hugo Lavenant",
+        "Stephen Zhang"
+      ],
+      "abstract": "The Bures-Wasserstein geometry is a Riemannian geometry on the set of positive definite matrices induced by the quadratic optimal transport distance. We show how the Sinkhorn divergence, a de-biased version of entropic optimal transport, induces a smooth approximation of the Bures-Wasserstein metric tensor, we call it the Bures-Sinkhorn geometry. We study this geometry for its own sake: we show that the metric tensor extends to the whole space of symmetric matrices making it a complete smooth manifold without boundary, we compute the Levi-Civita connection, show that it has sectional curvature of mixed sign, and that the set of positive definite matrices is geodesically convex. We show an application of our results to variational inference, where the gradient flow of the Kullback-Leibler divergence is sought in the space of Gaussian measures endowed with the Bures-Sinkhorn geometry. We illustrate the resulting gradient flow in synthetic experiments.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.DG",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport",
+        "Wasserstein metric"
+      ]
+    },
+    {
+      "id": "2612.35212",
+      "url": "https://arxiv.org/abs/2612.35212",
+      "title": "Radon Partitions, Conic Partitions, and the Multidimensional Arcsine Law",
+      "authors": [
+        "Kseniia Barysheva"
+      ],
+      "abstract": "We study Radon partitions of points of random walks and their linear analog: partitions of a vector configuration into two parts whose positive hulls intersect. For random walks with exchangeable increments in the general affine position, we derive an explicit generating function for the expected numbers of Radon partitions with prescribed part sizes. For symmetrically exchangeable random walks, exchangeable random bridges, and their joint systems in general linear position, we similarly obtain the full generating polynomial for the expected numbers of conic Radon partitions and prove that it depends only on the dimension and the component lengths, but not on the distribution of the increments. The extreme coefficients of the generating function for conic Radon partitions yield the Kabluchko-Vysotsky-Zaporozhets formula for the probability that the convex hull of an arbitrary system of random walks and bridges absorbs the origin. In dimension $d=1$, our formulas recover the discrete Sparre Andersen arcsine law, while in arbitrary dimension they yield its multidimensional generalization. In critical cases, the resulting formulas reduce to the known Eulerian distributions of the sizes of affine and linear Radon partitions.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.34952",
+      "url": "https://arxiv.org/abs/2612.34952",
+      "title": "Nearly Tight Bounds for Temporal Exploration",
+      "authors": [
+        "Johannes Meintrup"
+      ],
+      "abstract": "A temporal graph is a sequence of graphs, called snapshots, on a common set of $n$ vertices. Temporal exploration asks for a shortest walk visiting every vertex, where at each time step the walk traverses an edge of the current snapshot or waits. For temporal graphs in which every snapshot is connected, Bastide et al. [SODA'27] proved an upper bound of $O(n^{3/2}\\sqrt{D\\log n})$, where $D$ is the average temporal maximum degree. For every integer $D$ between an absolute constant and $n-1$, Carnevale [arXiv'26] proved the best known lower bound of $Ω(nD\\log(2n/D))$ for graphs of average temporal maximum degree at most $D$. We give a simple deterministic polynomial-time algorithm that explores every such temporal graph of sufficiently large lifetime in $O(nD\\log^3(1+n/D))$ time steps. This matches the lower bound up to a factor of $O(\\log^2(1+n/D))$. In particular, we settle several basic open cases up to logarithmic factors. We obtain an $O(n\\log^3 n)$ bound when the union of all snapshots is planar or has $O(n)$ edges. The same bound holds for bounded maximum snapshot degree and whenever every snapshot contains a Hamilton path or, more generally, a spanning tree of bounded maximum degree",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree",
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.34447",
+      "url": "https://arxiv.org/abs/2612.34447",
+      "title": "Coefficient-wise upper bounds for matroid Kazhdan--Lusztig and $Z$-polynomials",
+      "authors": [
+        "Shiqi Cao",
+        "Jiaqiang Hu",
+        "Ruiqi Mao"
+      ],
+      "abstract": "Gedeon conjectured that for any matroid with fixed ground set and rank, the uniform matroid maximizes every coefficient of the Kazhdan--Lusztig polynomial and $Z$-polynomial. This conjecture has been proved by Ferroni, Nasr, and Vecchi for paving matroids, and later by Ferroni and Schröter for coloopless matroids of corank two. In this paper, we prove this conjecture for all matroids using combinatorial methods.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.35047",
+      "url": "https://arxiv.org/abs/2612.35047",
+      "title": "Improved Algorithms for Linear Matroid Intersection",
+      "authors": [
+        "Kou Hamada"
+      ],
+      "abstract": "Given two $r \\times n$ matrices, the linear matroid intersection problem asks for a maximum set of columns that are linearly independent in both matrices. The fastest known deterministic algorithm for this problem, proposed by Gabow and Xu (1996), runs in $\\mathrm{O}(n r^{(5 - ω)/(4 - ω)} \\log r)$ time, where $ω$ denotes the matrix multiplication exponent. However, despite addressing the unweighted setting, their algorithm relies on a primal-dual framework, which substantially complicates both its presentation and complexity analysis. This paper presents two independent improvements to this algorithm. First, we eliminate Hungarian searches and intricate dual-variable manipulations by adopting the general matroid intersection algorithm of Cunningham (1986), thereby replacing dual variables with distances in the complexity analysis. Second, we reduce the time complexity by modifying the matrix-update mechanism and utilizing rectangular matrix multiplication. Our simplified algorithm runs in $\\mathrm{O}(n r^{1 + μ} \\log r)$ time, where $μ$ is a parameter such that $m \\times m^μ$ and $m^μ \\times m$ matrices can be multiplied in $\\mathrm{O}(m^{1 + 2μ})$ time. By using the current best matrix multiplication techniques, we improve the complexity from $\\mathrm{O}(nr^{11/7+\\varepsilon} \\log r)$ to $\\mathrm{O}(nr^{3/2+\\varepsilon} \\log r)$, where $\\varepsilon > 0$ is an arbitrarily small constant. The unweighted and weighted algorithms of Gabow and Xu can be similarly improved: an unweighted instance can be deterministically solved in the same improved complexity, and an instance with non-negative integer weights of at most $W$ can be deterministically solved in $\\mathrm{O}(nr^{5/3 + \\varepsilon} \\log r \\log n W)$ time.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.35205",
+      "url": "https://arxiv.org/abs/2612.35205",
+      "title": "The chromatic number of the intersection of matroids",
+      "authors": [
+        "Ron Aharoni",
+        "Eli Berger",
+        "Attila Joó",
+        "Dani Kotlar",
+        "Ran Ziv"
+      ],
+      "abstract": "We prove an upper bound on the edge-covering number of the intersection of matroids, in terms of the edge-covering numbers of the individual matroids.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.33943",
+      "url": "https://arxiv.org/abs/2612.33943",
+      "title": "Spectral shift reduction and sharp stability for cuts and bisections",
+      "authors": [
+        "Shufei Wu"
+      ],
+      "abstract": "We prove that every graph $G$ of even order $n$ at edit distance $Ω(n^2)$ from the class of disjoint unions of cliques has a bisection of size at least $e(G)/2+Ω(n^{5/4})$. The exponent is best possible, as for unrestricted cuts. The balance constraint does, however, lower the threshold for a quadratic penalty. For a cut with sign vector $x$, consider its size minus $x^TRx/4$, where $R$ is positive semidefinite with diagonal entries at most a fixed $M$. For such graphs, the bound persists for cuts when $M<1/7$ and for bisections when $M<1/8$. Both thresholds are sharp and arise from the three-vertex path $P_3$. Underlying these results is a general spectral shift reduction theorem. Suppose that $A+R+LI$ is positive semidefinite on the whole space or the zero-sum subspace, where $A$ is the adjacency matrix, $R\\succeq0$ has diagonal entries at most $M$, and $1\\le L=o(n^{1/4})$. After $o(n^2)$ edge edits, the graph becomes a clique blow-up of an induced subgraph. On this subgraph, the shift can be reduced to one by adding only $o(1)I$ to the restriction of the original $R$. We also prove a quantitative separation between penalized cuts and bisections for $1/8\\le M<1/7$ and establish rigidity of both the graph and the penalty matrix at $M=1/8$.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.34017",
+      "url": "https://arxiv.org/abs/2612.34017",
+      "title": "An Efficient Implementation of Linearized ADMM for the Dynamic Schrödinger Bridge Problem",
+      "authors": [
+        "Emmanuel Gil Torres",
+        "Yuan Gao",
+        "Rongjie Lai",
+        "Xiangxiong Zhang"
+      ],
+      "abstract": "We implement an efficient numerical algorithm on GPUs for the dynamic formulation of the Schrödinger bridge problem that can be used to solve real three-dimensional problems with applications in structural biology and medical imaging. We extend the proximal method used for optimal transport by Papadakis, Peyré and Oudet (2014) to the dynamic Schrödinger bridge problem and its unbalanced variant. Additionally, we mention how to maintain an efficient implementation when the projection to the Fokker-Planck equation becomes more difficult than the projection to the mass conservation equation. The numerical algorithm is stable for small diffusion parameters $\\varepsilon$ and can recover the solutions of optimal transport as $\\varepsilon \\to 0$. Additionally, we mitigate problems when moderate amounts of diffusion are present by using non-uniform grids in time.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.NA",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.34155",
+      "url": "https://arxiv.org/abs/2612.34155",
+      "title": "Learning near-identity transport from unlabelled particle snapshots",
+      "authors": [
+        "E. Li",
+        "W. Cheng",
+        "J. Wong"
+      ],
+      "abstract": "Two point clouds can be close in Wasserstein distance while the particles generating them move substantially farther. We ask how many particles resolve the velocity of the distribution when the particle identities have been erased. In a periodic Sobolev model we obtain matching minimax bounds for the normalized transport displacement with an unknown source density. The risk depends on the lag, signal amplitude and physical movement through a frequency sum. For order-one velocities, the necessary and sufficient consistency conditions are $Nh^2\\to\\infty$ for independent snapshots, $Nh\\to\\infty$ under a diffusive movement bound, and $N\\to\\infty$ under an order-$h$ movement bound. A monotone inverse equation attains these rates using the difference of empirical measures. A restriction to convex residual maps with $J$ supporting planes adds a sharp $J^{-2/d}$ term to squared field risk. We also give conditions for accelerated fitting across bursts, a two-lag temporal lower bound and a positive Euler correction for an integrated fast process. Equal first-order density expansions and equal covariances can coexist with different tail classes. Experiments compare fixed and resampled clouds, nonlinear inversion, two-dimensional diffusion, chemotaxis and a trading model with feedback. They exhibit both substantial savings from initialization and a reversal when the sequence of fits changes abruptly.",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.LG",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.33084",
+      "url": "https://arxiv.org/abs/2612.33084",
+      "title": "State-dependent random walks on crystal lattices and Ornstein--Uhlenbeck processes",
+      "authors": [
+        "Ryuya Namba"
+      ],
+      "abstract": "We construct state-dependent random walks on crystal lattices by means of the modified standard realization of a crystal lattice and a state-dependent perturbation of the transition probability. We prove that the suitably scaled iterates of the associated transition-shift operator converge to the Ornstein--Uhlenbeck semigroup, and that the corresponding linearly interpolated processes converge in law to the Ornstein--Uhlenbeck process in a Hölder space. The covariance of the limiting diffusion is normalized by the Albanese metric, while its linear drift is induced by the state-dependent perturbation. We also discuss the cases where the perturbation matrix varies over the finite quotient graph, and obtain analogous limit theorems. When the perturbation matrix is constant, symmetric and positive definite with respect to the Albanese metric, and the one-step covariance operator is uniformly non-degenerate, we prove the existence of invariant probability measures for the rescaled state-dependent random walks. Every sequence of such measures converges weakly to the product of the invariant measure of the underlying quotient random walk and the Gaussian invariant measure of the limiting diffusion. When the underlying random walk is also symmetric, we obtain explicit formulas for reversible probability measures on the crystal lattice.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.33655",
+      "url": "https://arxiv.org/abs/2612.33655",
+      "title": "On the automaticity of zeros of deterministic random walks",
+      "authors": [
+        "Robbert Fokkink"
+      ],
+      "abstract": "In joint work with Henk Bruin, we studied the records and zeros of deterministic random walks. Such a walk is given by $S_n=\\sum_{j=1}^n(-1)^{\\lfloor 2jξ\\rfloor}$, where $ξ$ is irrational. Using Ostrowski numeration, we ask when its zeros form an automatic set. Perhaps surprisingly, for quadratic $ξ$ this happens precisely when the walk is bounded on one side. Parity of the convergent denominators gives a simple test, by a result of Ying and Zheng. One of the two subsequences, indexed by odd and even integers respectively, must eventually consist of even numbers. Replacing $2jξ$ by $2jξ+γ$ in the definition of $S_n$ allows us to vary the starting point of the walk. The same characterization holds for visits to any fixed integer level when $ξ$ is quadratic and $γ\\in\\Q(ξ)$. Given such $ξ$ and $γ$, we can decide whether the level sets are automatic and, if so, construct the corresponding automata. Applying a result of Ralston, we find infinitely many distinct offsets modulo $2$ in $\\Q(ξ)$ for which the walk is nonnegative and returns to zero infinitely often. Zeros and records appear to behave differently: for walks without an offset, the records are reported to be automatic for all quadratic irrationals in a recent Lean formalization on Left to Solve. Arias de Reyna and van de Lune conjectured that the record times satisfy a system of linear recurrence relations, and we show that a single linear recurrence follows from their automaticity.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.CO",
+        "cs.FL",
+        "math.DS"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.32737",
+      "url": "https://arxiv.org/abs/2612.32737",
+      "title": "On the Alon-Krivelevich-Sudakov Conjecture for Spanning Trees",
+      "authors": [
+        "Zhengbo Chen",
+        "Xiao-Dong Zhang"
+      ],
+      "abstract": "Let $G$ be a simple $d$-regular graph on $n$ vertices with $d>0$ and adjacency eigenvalues $d=λ_1\\ge\\cdots\\geλ_n$. Write $λ(G)=\\max_{2\\le i\\le n}|λ_i|$. We prove the conjecture of Alon, Krivelevich and Sudakov on spanning trees in pseudorandom graphs. There is an absolute constant $C>0$ such that, for every integer $Δ\\ge2$, if $d/λ(G)\\ge CΔ^4$, then $G$ contains every $n$-vertex tree of maximum degree at most $Δ$.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph",
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.33400",
+      "url": "https://arxiv.org/abs/2612.33400",
+      "title": "Signless Laplacian Spectral Radius and Topology of Flag Complexes",
+      "authors": [
+        "Yi Xu",
+        "Yi-Zheng Fan"
+      ],
+      "abstract": "Let $X$ be an $n$-vertex flag complex of dimension $r\\ge1$, and let $\\mathfrak{q}_{r-1}(X)$ be the spectral radius of the $(r-1)$-up signless Laplace operator of $X$. We show that $\\mathfrak{q}_{r-1}(X)\\le n$, with equality if and only if the $1$-skeleton of $X$ is a complete $(r+1)$-partite graph. More generally, deleting at most $\\lfloor n-\\mathfrak{q}_{r-1}(X)\\rfloor$ vertices from $X$ leaves a pure, balanced, vertex-decomposable induced subcomplex of dimension $r$ that is homotopy equivalent to a wedge of $r$-spheres and whose $h$-vector is given by the face numbers of an explicit flag complex. In particular, $\\mathfrak{q}_{r-1}(X)>n-1$ forces $X$ to be Cohen-Macaulay over every field and homotopy equivalent to a wedge of $r$-spheres; when $X$ is pure, both conclusions extend to $\\mathfrak{q}_{r-1}(X)=n-1$. Consequently, if $X$ has nonzero reduced homology below dimension $r$, then $\\mathfrak{q}_{r-1}(X)\\le n-1$, with strict inequality when $X$ is pure. On the other hand, for every fixed $r\\ge2$ and $n\\ge2r+4$, we construct a pure $r$-dimensional, $r$-down path connected flag complex with nonzero $(r-1)$-st homology and spectral radius $n-1-O_r(n^{-1})$, showing that the threshold $n-1$ cannot be lowered by any fixed positive constant. Finally, we bound the lower-dimensional Betti numbers of $X$ in terms of attaching links and obtain local-to-global Cohen-Macaulay criteria.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2612.32874",
+      "url": "https://arxiv.org/abs/2612.32874",
+      "title": "GPU-Accelerated Benders Decomposition with Optimal Transport Subproblems",
+      "authors": [
+        "Kaiwen Fang",
+        "Hanbin Yang",
+        "Geunyeong Byeon",
+        "Jingfeng Wang"
+      ],
+      "abstract": "Repeatedly solving large optimal transport (OT) subproblems can dominate the cost of Benders decomposition (BD) in mixed-integer optimization. We can stop evaluating a candidate solution of the master problem once we find a violated Benders cut or prove that none exists. We develop optimal transport-based Benders decomposition (OTBD), which applies Sinkhorn scaling or Bregman-Dykstra iterations to entropy-regularized OT subproblems. Both methods use array operations suited to GPU execution. OTBD constructs a valid Benders cut from any intermediate iterate and provides upper bounds on the subproblem value. It solves the original subproblem to optimality only when the available bounds are inconclusive. However, a valid cut need not be violated at the candidate solution. For balanced OT, we decompose the gap between the original subproblem value and the cut value into a regularization bias and a term that decays as Sinkhorn scaling converges. Further iterations at a fixed regularization parameter cannot reduce the bias. Thus, even at convergence, the cut may not be violated. We use the reduced costs of the original subproblem to strengthen cuts without further Sinkhorn iterations and derive a lower bound on the gain in terms of the marginal entropies. We extend the analysis and cut strengthening to OT subproblems with structured inequality constraints. We conduct 2,860 runs on 190 instances of capacitated $p$-median, hub transport, and facility location problems. On 50 hub transport instances with one to eight million transport variables, OTBD on the GPU reduces mean subproblem evaluation time by 85.7% relative to classical BD with subproblems solved to optimality on the CPU. Within one hour, it solves 94% of these instances, compared with 64% for classical BD, 74% for BD using the primal-dual hybrid gradient algorithm on the GPU, and 82% for OTBD on the CPU.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.33243",
+      "url": "https://arxiv.org/abs/2612.33243",
+      "title": "Dimension-independent spectral gap of Gibbsian polar slice sampling",
+      "authors": [
+        "Daniel Rudolf",
+        "Philip Schär"
+      ],
+      "abstract": "Gibbsian polar slice sampling (GPSS) is a Markov chain Monte Carlo method for approximate sampling from target distributions, whose transition mechanism alternately updates direction and radius component of the current state. For rotationally invariant target densities, we prove lower bounds on the spectral gap of GPSS that do not depend on the dimension. The bounds are $1/16$ if the density is log-concave along rays, and $(m-1)/(16m)$ if it has polynomial tails equivalent to those of a multivariate $t$-distribution with $m > 2$ degrees of freedom. In particular, for $m = 3$ the spectral gap of GPSS is at least $1/24$, regardless of the dimension. We obtain the bounds from a spectral gap comparison of GPSS with ideal polar slice sampling, in combination with a dimension-independent contraction result for a geodesic random walk on the sphere. Numerical experiments confirm that the performance of GPSS is stable with respect to the dimension. Beyond rotational invariance, we apply GPSS combined with parallel affine transformation tuning to Bayesian logistic regression. In this setting, for challenging heavy-tailed posteriors its efficiency is lower than for a light-tailed one, but among the samplers considered it still requires the fewest target density evaluations per effective sample.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.32849",
+      "url": "https://arxiv.org/abs/2612.32849",
+      "title": "Entropy Functions on Two-Dimensional Faces of Polymatroidal Region of Degree Four - Part III: A Three-Dimensional Face Characterization Completes the Proof",
+      "authors": [
+        "Shaocheng Liu",
+        "Qi Chen"
+      ],
+      "abstract": "Parts I and II characterized the entropy functions on 57 of the 59 symmetry types of two-dimensional faces of the polymatroidal region of degree four. Part II gave inner and outer bounds for the remaining two types. We settle both cases by studying two facets of $\\langle \\hat{U}_{3,5}^{4}, U_{2,4}, U_{1,1}^{4} \\rangle$ that meet along the extreme ray generated by the uniform matroid $U_{2,4}$. In ray coordinates $(a,b,c)$, the bounds differ only on the section $a+b=\\log_2 6$. On $\\langle U_{2,4}, U_{1,1}^{4} \\rangle$ ($a=0$), fractional transversal covers of Latin squares show that the inner bound $c\\geq 1$ is tight. On $\\langle \\hat{U}_{3,5}^{4}, U_{2,4} \\rangle$ ($c=0$), we extend the inner bound from $a\\geq 1$ to $a\\geq 1/3$ and prove necessity by majorization. A characterization by weighted orthogonal arrays determines all sections $a+b=\\log_2 v$ for positive integers $v\\neq 6$. For $v=6$, let $g_6(a)$ denote the least attainable $c$. We prove $g_6(1/9)=2/9$, bound $g_6$ throughout the section, and determine it exactly near $0$, $1/9$, and $1/3$.",
+      "published": "2026-12-20",
+      "categories": [
+        "cs.IT",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.33039",
+      "url": "https://arxiv.org/abs/2612.33039",
+      "title": "Extending Mason's Conjecture to Polymatroids",
+      "authors": [
+        "Qilin Hou",
+        "Warut Thawinrak"
+      ],
+      "abstract": "The second author extended the strong Mason conjecture for matroids to integral polymatroids in his recent work. Specifically, he introduced the support enumerator of an integral polymatroid as the polynomial $c_0 + c_1 t + \\cdots$, where $c_k$ counts the lattice points in the polymatroid with exactly $k$ positive coordinates, and conjectured that these coefficients form an ultra log-concave sequence. In this paper, we resolve this conjecture in full. More strongly, we associate a homogeneous polynomial to every integral polymatroid and prove that it is Lorentzian. Specializing this homogeneous polynomial recovers the support enumerator and establishes the ultra log-concavity of its coefficients.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.33579",
+      "url": "https://arxiv.org/abs/2612.33579",
+      "title": "Explicit Reconstruction of Graphs from Walk Matrices of Corank Two",
+      "authors": [
+        "Alexander Farrugia"
+      ],
+      "abstract": "The walk matrix of an adjacency matrix $\\textbf{A}$ of a simple graph on $n$ vertices is the $n\\times n$ matrix $\\textbf{W}$ with columns $\\textbf{j}$, $\\textbf{A}\\textbf{j}$, $\\textbf{A}^2\\textbf{j}$, $\\ldots$, $\\textbf{A}^{n-1}\\textbf{j}$, where $\\textbf{j}$ is the vector of all ones. We give explicit formulae for all adjacency matrices having a given walk matrix $\\textbf{W}$ of corank two. Each such adjacency matrix is expressed in terms of the sum of a matrix determined by $\\textbf{W}$ and a linear combination of three symmetric matrices constructed from some basis of $\\ker(\\textbf{W}^\\mathsf{T})$. Since any adjacency matrix has zero diagonal, a linear system in three unknowns is yielded whose rank is independent of the chosen basis for $\\ker(\\textbf{W}^\\mathsf{T})$. We show that when this system has full rank, it determines a unique adjacency matrix having walk matrix $\\textbf{W}$. Moreover, we prove that the system has rank two if and only if $\\ker(\\textbf{W}^\\mathsf{T})$ has a basis with disjoint supports. In such a case, the reconstruction reduces to a test of two explicit candidates. Using the pattern of repeated rows of $\\textbf{W}$, we classify the reconstructions into nine cases and describe their graph structure. From this classification, we deduce that two distinct adjacency matrices with the same walk matrix of corank two represent isomorphic graphs if and only if the walk matrix has a repeated row. As a consequence, any two nonisomorphic graphs having the same walk matrix of corank two are asymmetric.",
+      "published": "2026-12-20",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.32608",
+      "url": "https://arxiv.org/abs/2612.32608",
+      "title": "On the Wasserstein Distance Between the Exit Measures of Simple Random Walk and Brownian Motion from a Ball in $\\mathbb{R}^{d}$",
+      "authors": [
+        "David Pechersky",
+        "Yuval Peres"
+      ],
+      "abstract": "We show that if $μ_{R}^{(d)}$ is the exit measure of a simple random walk on $\\mathbb{Z}^d$ from the ball of radius $R$ centered at the origin in $\\mathbb{R}^{d}$, and $ν_{R}^{(d)}$ is the exit measure of a standard $d$-dimensional Brownian motion from the same ball, with both processes started at the origin, then for any $R,p\\geq{1}$, the $p$-Wasserstein distance between the two measures satisfies: $$ c_d\\min\\{p,1+\\log R\\}\\leq W_p(μ_{R}^{(d)},ν_{R}^{(d)}) \\leq C_d\\min\\{p,1+\\log R\\}, $$ for some constants $0<c_{d}<C_{d}$ depending only on dimension.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk",
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.32408",
+      "url": "https://arxiv.org/abs/2612.32408",
+      "title": "Transience and diffusion for once-reinforced random walk on periodic lattices",
+      "authors": [
+        "Andrea Collevecchio",
+        "Pierre Tarrès"
+      ],
+      "abstract": "We prove that once-reinforced random walk on $\\mathbb{Z}^d$, with $d\\ge4$, is transient and satisfies a functional invariance principle, for small reinforcement. This extends the result of Elboim and Kozma (2026) to dimensions four and five. Both results hold on {\\it periodic }lattices of rank at least four, under a symmetry assumption. We also obtain an inverse-square bound on the Green function, for every finite set of edges which are reinforced at time zero, and, on the nearest-neighbour lattice, a quantitative estimate for the variance. The main new ingredient is a control of the weighted past range. In partcular we obtain bounds how often a new walk, started at the current position, meets the sites already visited. These estimates replace the capacity estimates that Elboim and Kozma use for $d\\ge6$. We prove it by an induction over scales, in the spirit of Elboim--Sly and Elboim--Kozma combined with two tools: a change of measure from our earlier work, and a representation of the walk on a growing percolation cluster.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.32583",
+      "url": "https://arxiv.org/abs/2612.32583",
+      "title": "Algorithmic Optimal Transport for Time Series and Dynamical Systems: Sharp Interaction Thresholds, Predictive Kernels, and Sampling Limits",
+      "authors": [
+        "Boumediene Hamzi",
+        "Kamal Dingle",
+        "Marcus Hutter"
+      ],
+      "abstract": "Discounted prefix transport compares process laws by how long their sample paths agree. For full q-ary depth-H conditional families with probabilities at least epsilon, 0 < epsilon < 1/q, and common deterministic padding, the minimum universal and characteristic kernel powers are q^H - 1 for ordinary overlap and (q-1)q^(H-1) for bicausal overlap. Affine path rank covers tied mechanisms and fixed sparse supports, and an exact rational example separates the squared binary kernels. The distances on individual laws satisfy a sharp comparison. For raw empirical laws of independent trajectories, a square-root-prefix-mass criterion yields an order-1/2 Rényi threshold and a critical logarithm for IID symbols. For a single dependent record, observed transition counts give law, kernel and prediction bounds. Positive finite hidden Markov models admit filtering and perturbation bounds, and known full-rank emissions permit constructive transition estimation. Exact hidden-process examples identify two distinct limits, one on observable information and one on its predictive representation. In matched studies, extending the fitted horizon improved hidden-process forecasts and sharing operators improved estimation from short records. Ordinary and bicausal forecast kernels performed similarly in those settings.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.ST",
+        "cs.LG",
+        "math.DS"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.32666",
+      "url": "https://arxiv.org/abs/2612.32666",
+      "title": "Satisfying Reachability Requests via Undirected Temporal Graphs",
+      "authors": [
+        "Thomas Bellitto",
+        "Justine Cauvi",
+        "Bruno Escoffier",
+        "Nils Morawietz",
+        "Mikhail Raskin"
+      ],
+      "abstract": "From the famous gossip problem, it is well known that $2n-4$ is the minimum number of temporal edges a temporally connected graph on $n$ vertices can have. The Connectivity Request Satisfaction (CRS) problem, recently introduced in the literature, generalizes this question to partial connectivity: given a directed graph $R=(V,A)$ called the request graph and an integer $k$, the goal is to determine whether there exists a temporal graph $\\mathcal{G}$ on vertex set $V$ with at most $k$ temporal edges such that, for every $(u,v)\\in A$, there exists a temporal path from $u$ to $v$ in $\\mathcal{G}$. In this work, we make the following contributions to the study of CRS. First, we establish the complexity of the problem, which had remained open, by proving that it is NP-complete, even in the very restrictive case where we are asked whether there exists a tree solution. Second, in relation to the gossip problem, we provide a polynomial-time-checkable characterization of request graphs for which $2n-4$ temporal edges are necessary. Finally, we show that for every request graph, there exists an optimal temporal graph that is simple, meaning that no pair of vertices is linked by two or more temporal edges. This was known for the gossip problem, as simple solutions with $2n-4$ edges exist, but remained open for CRS in general.",
+      "published": "2026-12-19",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.31926",
+      "url": "https://arxiv.org/abs/2612.31926",
+      "title": "A Structural Three-Way Classification of Partial-Twuality Polynomials of Binary Delta-Matroids",
+      "authors": [
+        "Qingying Deng",
+        "Zixia Lin"
+      ],
+      "abstract": "Gross, Mansour, and Tucker introduced partial-twuality polynomials of ribbon graphs and investigated their interpolation properties. Yan and Jin extended these polynomials to set systems, yielding partial-$\\bullet$ polynomials with $\\bullet\\in\\{\\ast,\\times,\\ast\\times,\\times\\ast,\\ast\\times\\ast\\}$, where $\\ast$ and $\\times$ denote twist and loop complementation, respectively. Li, Yan, and Jin proved that for every binary delta-matroid, each of these five polynomials is either even, odd, or both even-interpolating and odd-interpolating. Deng and Lin gave a necessary and sufficient condition for determining which of the three cases occurs for $\\bullet=\\ast$. The characterizations for $\\bullet\\in\\{\\times,\\ast\\times\\ast\\}$ follow from the results of Yan and Jin. In this paper, we give a structural classification for the remaining two cases $\\bullet\\in\\{\\ast\\times,\\times\\ast\\}$. Consequently, we answer a problem posed by Deng, Jin, and Yan for symmetric binary matrices. Finally, we apply our results to ribbon graphs.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.32282",
+      "url": "https://arxiv.org/abs/2612.32282",
+      "title": "A Short Certified Proof of Kalai's $3^d$ Conjecture in Dimension Five",
+      "authors": [
+        "Jesús A. De Loera",
+        "Ethan Fang",
+        "Shengtao Guo",
+        "Junwei Lu",
+        "Santiago Morales",
+        "Yuan Yao",
+        "Hailun Zheng"
+      ],
+      "abstract": "We present a short proof that every centrally symmetric polytope in five dimensions has at least $243$ faces, with minimum achieved precisely for Hanner polytopes. We also describe the process of formalizing our proof using Lean with the help of AI agents.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.CO",
+        "math.MG"
+      ],
+      "tags": []
+    },
+    {
+      "id": "2612.32350",
+      "url": "https://arxiv.org/abs/2612.32350",
+      "title": "Local convergence for McKean-Vlasov SDEs in negative Sobolev spaces and $L^{p}$-Wasserstein spaces",
+      "authors": [
+        "Xiliang Fan",
+        "Shao-Qin Zhang"
+      ],
+      "abstract": "We study local convergence near a stationary distribution of McKean--Vlasov SDEs that may admit multiple stationary distributions. By linearizing the nonlinear Markov semigroup about the stationary distribution, we show that local exponential convergence of nearby solutions in a negative Sobolev norm and in the $L^{p}$-Wasserstein metric $(p>1)$ is governed by exponential decay of the linearized semigroup on some $L^{\\frac p {p-1}}$ space. The proof combines an $L^{\\frac p {p-1}\\wedge 2}$-Poincaré inequality for the stationary distribution with the ultracontractivity of the Markov semigroup associated with the frozen SDE. We illustrate the results for the granular media equation with a double-well potential and quadratic interaction.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein metric"
+      ]
+    },
+    {
+      "id": "2612.32434",
+      "url": "https://arxiv.org/abs/2612.32434",
+      "title": "Linear Optimization Degrees of Varieties",
+      "authors": [
+        "Madeleine Goertz"
+      ],
+      "abstract": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety. These degrees are bounded above by the polar degrees of the projective closure. The gap can be large, as shown by our analysis for Segre-Veronese varieties. We derive an exact formula for the sectional LO degrees of arbitrary Segre-Veronese varieties. This yields new bounds for the algebraic complexity of computing the Wasserstein distance to independence models in statistics.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.AG",
+        "math.OC"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.32456",
+      "url": "https://arxiv.org/abs/2612.32456",
+      "title": "Sharp stability for restricted Cramér--Wold projections",
+      "authors": [
+        "Alejandro Cholaquidis"
+      ],
+      "abstract": "Projections along the directions of any open cap determine a probability law on the unit ball in $\\R^d$, $d\\ge2$. We study how errors in these projections affect recovery of the law, measuring both errors in the $1$-Wasserstein distance. A uniform Hölder bound holds exactly when the observed directions and their opposites are dense in the sphere. If they miss an open cap but satisfy a Remez inequality for homogeneous polynomials, the worst reconstruction error for projection error at most $\\eps$ is of order $1/\\log(1/\\eps)$ as $\\eps\\downarrow0$. The lower bound comes from conditioning a random sum on parity. The two resulting laws are one lattice step apart in $W_1$, yet their observed projections are exponentially close in total variation. On nontrivial Sobolev balls of order $s\\ge0$, the logarithmic exponent becomes $s+1$. We also study samples in which each observation gives a direction and one projection of an independent draw. Suppose the support of the design leaves an angular gap and the design satisfies a lower mass condition on a subset with finite Remez constant. The minimax rates are $(\\log n)^{-1}$ and $(\\log n)^{-(s+1)}$. A planar Cantor set provides an example with a singular design.",
+      "published": "2026-12-19",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.30979",
       "url": "https://arxiv.org/abs/2612.30979",
@@ -77,6 +652,40 @@
       ]
     },
     {
+      "id": "2612.31472",
+      "url": "https://arxiv.org/abs/2612.31472",
+      "title": "Constant Distortion for Ordinal Minimum Spanning Trees",
+      "authors": [
+        "Mohammad Hajiaghayi",
+        "Mohammad Mahdavi"
+      ],
+      "abstract": "Each point of a finite metric space ranks the other points by distance. How well can an algorithm approximate a minimum spanning tree using only these rankings? We study ordinal Kruskal, a variant of Kruskal's algorithm that processes edges in any order respecting strict comparisons between incident edges. We prove that every such order gives distortion at most $5.633$, improving the $O(\\log\\log n)$ bound of Ghassemi, Seddighin and Seddighin. We obtain factor three in the Euclidean plane and in planar networks with all vertices ranked. We prove that ordinal Kruskal has worst-case distortion at least $118/55>2$ whenever it selects the highest-priority available edge according to an order fixed before seeing the rankings. We also prove a $4/3$ lower bound for all randomized ordinal MST algorithms and match it on metrics of aspect ratio at most two. We give upper and lower bounds for ordinal metric Steiner tree.",
+      "published": "2026-12-18",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.31667",
+      "url": "https://arxiv.org/abs/2612.31667",
+      "title": "Counting Invariant Spanning Trees of Symmetric Graphs",
+      "authors": [
+        "Adriana Ortiz-Aquino",
+        "Malcolm Gabbard"
+      ],
+      "abstract": "A $Γ$-invariant spanning tree of $G$ is a spanning tree of $G$ which is set-wise fixed by $Γ$, a subgroup of $Aut(G)$. In 1990 Kano and Sakamoto proved necessary and sufficient conditions for a graph to admit such spanning trees. In this paper, we provide an explicit algorithm to count the total number of $Γ$-invariant spanning trees by using Tutte's Matrix-Tree Theorem on a variation of the quotient graph. Using this algorithm we compute the number of invariant spanning trees for a variety of families of graphs, as well as all graphs up to 10 nodes.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
       "id": "2612.30216",
       "url": "https://arxiv.org/abs/2612.30216",
       "title": "Multi-Dimensional Dependent Random Variables and Poissonian pair correlation",
@@ -112,6 +721,23 @@
       ],
       "tags": [
         "random walk"
+      ]
+    },
+    {
+      "id": "2612.31394",
+      "url": "https://arxiv.org/abs/2612.31394",
+      "title": "K-Stability of Matroid Base Polytopes and a Tensor Yau--Tian--Donaldson Correspondence",
+      "authors": [
+        "Chenxiao Tian"
+      ],
+      "abstract": "We study uniform positivity of Donaldson's toric functional on matroid base polytopes, without a representability assumption. On arbitrary polytopes we characterize uniform positivity by a positive definite tensor solving a double-divergence equation. The tensor can be chosen smooth in the interior, with a Lipschitz extension by zero and all eigenvalues comparable to the distance to the boundary. For balanced rational polytopes with lattice measures we give a linear program with a certified error linear in the mesh size. A connected matroid with a base polytope of dimension $d>0$ is balanced and attains the sharp upper bound $1/(d+1)$ for the boundary quotient precisely when its normal-fan variety is $\\mathbb{Q}$-Gorenstein and K-polystable. For connected split matroids with $\\mathbb{Q}$-Gorenstein normal-fan varieties, we characterize K-polystability by the element inclusion probabilities of a uniformly random basis. The Tutte polynomial and the number of interior lattice points of $3P(M)$ determine such a matroid $M$ up to at most two isomorphism classes among all matroids. We classify the ambiguous pairs and show that their members have opposite K-stability behavior. Finally, we compute the optimal reduced constant on $Δ(r,n)$ for $2\\le r\\le n-2$ with independent positive weights on the two facet families. Unless the weights are proportional to the facet heights, the unique extremizing ray modulo affine functions is generated by $\\max_i x_i$ or $-\\min_i x_i$.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
       ]
     },
     {
@@ -178,7 +804,8 @@
       "abstract": "We study ridge-regularized estimation for spherical functional autoregressive (SPHAR) models with Gaussian isotropic innovations within each harmonic degree; independence across degrees is required only for the joint results (functional central limit theorems and lower bound). Exploiting the harmonic diagonalization induced by isotropy, we introduce an estimator with degree-dependent penalty and establish, via Stein--Malliavin calculus, quantitative Gaussian approximations in Wasserstein distance for the normalized ridge score and, under explicit remainder and bias conditions, asymptotic normality of the estimator. We also prove a central limit theorem for finitely many weighted linear functionals of the truncated operator estimator, including pointwise evaluation of the reconstructed kernel, on a scale depending on the ratio between sample size and truncation level. With spectral truncation and a suitable ridge scaling, the estimator attains the minimax-optimal Hilbert--Schmidt rate over Sobolev-type operator classes, and, under independence across degrees, an Assouad-type lower bound shows that the rate cannot be improved. The ridge estimator is the posterior mean under a conjugate Gaussian prior for the conditional likelihood, which gives a marginal-likelihood criterion for data-driven selection of the penalty; its adaptivity is explored numerically only. Numerical experiments illustrate the rates and the Gaussian approximations, the bias--variance trade-off in the penalty, the empirical-Bayes selector, and the role of Gaussianity within each degree.",
       "published": "2026-12-18",
       "categories": [
-        "math.ST"
+        "math.ST",
+        "math.PR"
       ],
       "tags": [
         "Wasserstein distance"
@@ -197,6 +824,24 @@
       "published": "2026-12-18",
       "categories": [
         "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.31552",
+      "url": "https://arxiv.org/abs/2612.31552",
+      "title": "Information, Estimation and the Sub-Gaussian Comparison Theorem",
+      "authors": [
+        "El Mahdi Khribch",
+        "Badr-Eddine Chérief-Abdellatif"
+      ],
+      "abstract": "The recently established sub-Gaussian comparison theorem states that every sub-Gaussian random vector is dominated in convex order by a universal multiple of a standard Gaussian vector. In this paper, we uncover a connection between this phenomenon and the problem of estimation in Gaussian noise. We show that, for a random vector with a prescribed law, its maximal correlations with standard Gaussian and sub-Gaussian vectors both lie between $1/2$ and $\\sqrt{2}$ times the integrated Bayes risk of estimating it in Gaussian noise. A single estimation problem thus captures both sides of the comparison, yielding a Bayesian proof of the theorem with an explicit constant of $2\\sqrt{2}$ in every dimension. Maximizing the integrated Bayes risk over probability laws supported on a set further yields a functional that plays, on both sides and with explicit constants, the role of the majorizing measure functional. While previous Bayesian approaches have derived lower bounds on suprema of processes directly from estimation problems, upper bounds have relied on chaining or comparison with Gaussian processes. Here, both bounds follow directly from the estimation problem. The upper bound exploits the orthogonality of posterior mean increments across signal levels, while the lower bound follows from a new optimal transport identity expressing the maximal Gaussian correlation as half the integrated risk of an estimator with the prescribed law. Further consequences include a comparison theorem for processes with sub-Gaussian increments with constant $2e$, and a characterization of both correlation functionals in terms of mutual information alone through the fundamental relationship between information and estimation in Gaussian noise.",
+      "published": "2026-12-18",
+      "categories": [
+        "math.ST",
+        "math.PR"
       ],
       "tags": [
         "optimal transport"
@@ -301,7 +946,7 @@
         "Ruifang Liu",
         "Zhifei Yan"
       ],
-      "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $χ_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$χ_{DP}(G(n,p))=Θ\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvo\\v rák and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. As a consequence, with high probability a dense random graph satisfies the correspondence colouring analogue of Hadwiger's conjecture.",
+      "abstract": "Correspondence colouring generalises list colouring by allowing the pairs of conflicting colours to be specified by a matching on each edge. The correspondence chromatic number $χ_{DP}(G)$ is the least list size that guarantees a colouring for every such assignment. We prove that, for every fixed $0<p<1$, with high probability, $$χ_{DP}(G(n,p))=Θ\\left(\\frac{n}{\\log n}\\right).$$ This confirms a conjecture of Dvorák and Yepremyan, who proved an upper bound of $O(n/\\sqrt{\\log n})$. In particular, the correspondence chromatic number of $G(n,p)$ is typically at most its Hadwiger number.",
       "published": "2026-12-17",
       "categories": [
         "math.CO"
@@ -442,13 +1087,13 @@
     {
       "id": "2612.27822",
       "url": "https://arxiv.org/abs/2612.27822",
-      "title": "The Weak Order on Symmetric Powers of Matroids",
+      "title": "A Negative Answer to Mason's Question on Matroid Products and Powers",
       "authors": [
         "Zihao Huang",
         "Miao Wang",
         "Suijie Wang"
       ],
-      "abstract": "We give a negative answer to Mason's maximality question for full-rank symmetric powers. For every $d\\ge2$, three is the least rank of a matroid with more than one maximal $d$th symmetric power. Two rational representations of a single $20$-point matroid witness this failure in every such degree. We show further that the weak order can be disconnected. For $q\\ge1$ and $n\\ge17q+11$, we construct a simple $3$-connected rank-three matroid on $n$ points whose $d$th symmetric powers have at least $2^q$ connected components for all $d\\ge2$. The proof uses a contraction to a plane in which a pair of ranks is constant along every path in the Hasse diagram.",
+      "abstract": "For every pair of integers $r\\ge14$ and $q\\ge1$, we construct a simple $3$-connected matroid $M$ of rank $r$ on $56q+r-2$ points, representable over every infinite field. The poset of full-rank tensor products of $U_{2,3}$ and $M$ under the weak order has at least $2^q$ connected components. The same lower bound holds for the full-rank symmetric powers of $M$ in each degree $d\\ge2$ and for its exterior powers satisfying Mason's axioms E1 and E2 in each degree $2\\le k\\le r-2$. For fixed $r$, these simultaneous lower bounds are exponential in the number of points of $M$. Since each family is nonempty and has no greatest element, this answers three forms of Mason's freest-member question in the negative.",
       "published": "2026-12-17",
       "categories": [
         "math.CO"
