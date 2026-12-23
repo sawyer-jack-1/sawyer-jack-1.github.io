@@ -1,8 +1,228 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-22T14:23:32+00:00",
+  "generated_at": "2026-12-23T14:24:15+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.37239",
+      "url": "https://arxiv.org/abs/2612.37239",
+      "title": "Sublinear Time Clustering: Taming Random Walks in Arbitrary Noise",
+      "authors": [
+        "Michael Kapralov",
+        "Ekaterina Kochetkova"
+      ],
+      "abstract": "Given two vertices $u, v$ in a graph $G$, can one quickly tell if both belong to a community $S$ or exactly one does? A community $S$ is a vertex-induced expander separated by an $ε$-sparse cut from $V\\setminus S$. A classical birthday-paradox argument, following Goldreich and Ron'1997, shows that at least $Ω(\\sqrt{|S|})$ queries to the graph $G$ are needed, but is there an algorithm that matches this bound? One might hope that collision statistics of $\\approx \\sqrt{|S|}$ random walks of logarithmic length from $u$ and $v$ would suffice. But these statistics are heavily polluted by noise from $V\\setminus S$, due to the unstable $\\ell_2$ nature of collision counting. For small $ε\\in (0, 1)$, we give an algorithm that distinguishes the two cases using $\\approx |S|^{1/2+\\widetilde O(1/\\log(1/ε))}$ time and queries to $G$ (which is tight up to the exact dependence on $ε$ by Yoshida'2011, Chiplunkar-Kapralov-Khanna-Mousavifar-Peres'2018). Our result rests on a new view of the polynomial filtering idea recently introduced by~Kapralov, Kochetkova and Wrzos-Kaminska'2026, which, together with the observation that the classical birthday paradox style random walk sampling is best done in a somewhat dependent tree fashion, yields a novel {\\em walk-tree sampling procedure} that, for any given noise tolerance, effectively removes noisy vertices from the graph while preserving clusters above the noise level. Our procedure handles any number of communities. If $G$ contains communities $C_1, \\ldots, C_k$, we can decide whether $u$ and $v$ belong to the same community in time about the square root of their cluster size, even with arbitrary noise and no dependence on $k$. This yields a nearly optimal (up to the dependence on $1/ε$) robust version of the long line of work on spectral clustering oracles~(Czumaj, Peng and Sohler'2015 and follow-up works).",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "random walk",
+        "spectral clustering"
+      ]
+    },
+    {
+      "id": "2612.37150",
+      "url": "https://arxiv.org/abs/2612.37150",
+      "title": "Asymptotic Rényi entropies of branching random walks on groups",
+      "authors": [
+        "Nadia Fellin",
+        "Martin Klötzer",
+        "Ecaterina Sava-Huss"
+      ],
+      "abstract": "We study the asymptotic Rényi entropies of the empirical distributions of supercritical branching random walks (BRW) on infinite countable groups $G$. We provide a complete description for every $α\\in[0,\\infty]$, including the Shannon entropy at $α=1$. For $α>1$, we establish a phase transition analogous to that of the Shannon entropy, with critical value $h_α$, the asymptotic Rényi entropy of order $α$ of the underlying random walk on $G$. For $α<1$, we show that the phase transition changes qualitatively through the emergence of an intermediate regime.",
+      "published": "2026-12-22",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.37297",
+      "url": "https://arxiv.org/abs/2612.37297",
+      "title": "Stam-type limit theorems for branching random walks on Galton-Watson trees",
+      "authors": [
+        "Nadia Fellin",
+        "Robin Kaiser"
+      ],
+      "abstract": "We establish limit theorems for the empirical distributions of supercritical branching random walks on possibly non-transitive graphs. Our main result is a Stam-type central limit theorem for the empirical distribution of supercritical branching random walks on Galton-Watson trees, whose step distribution is a $λ$-biased random walk. The proof is based on a transfer-principle, which allows us to transfer limit theorems for random walks from arbitrary starting positions to Stam-type central limit theorems for supercritical branching random walks.",
+      "published": "2026-12-22",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.37535",
+      "url": "https://arxiv.org/abs/2612.37535",
+      "title": "Exploring One Chain at a Time: A Structural Approach to Optimal Temporal Graph Exploration",
+      "authors": [
+        "Thomas Erlebach",
+        "Edina Marica",
+        "Clemens Thielen"
+      ],
+      "abstract": "Temporal graphs are graphs whose edge availability changes over time. We consider simple, undirected temporal graphs with finite lifetime and unit edge traversal times. An exploration is a journey that starts at a given source vertex and visits every vertex within the lifetime. The Temporal Exploration Problem (TEXP) asks for an exploration that reaches the last unvisited vertex as early as possible, or a report that no exploration exists. Even deciding whether an exploration exists is NP-complete. The underlying graph is the static graph formed by the union of all available edges. Aaron et al. (2014) conjectured that the largest class of underlying graphs for which the TEXP is polynomial-time solvable consists of graphs with polynomially many spanning trees, each having at most logarithmically many leaves. By exploiting the structure of optimal explorations along chains of the underlying graph, we obtain an algorithm with runtime $p\\cdot 2^{O(b+β)}\\cdot T\\cdot n^{O(1)}$, where $n$ is the number of vertices and $T$ is the lifetime. To define the three structural parameters, let $B$ consist of the source vertex and all vertices of degree other than two. Then $b=|B|$, $β$ counts the chains of length at least two delimited by vertices in $B$, and $p$ counts the sets of edges of such chains whose removal preserves connectivity. We show that $β\\leq b-1+\\log(p)$ and hence obtain polynomial-time solvability of the TEXP for families of underlying graphs with $p=n^{O(1)}$ and $b=O(\\log(n))$ uniformly over all graphs in the family and all choices of the source vertex. The conditions conjectured by Aaron et al. imply these bounds and are thus sufficient. Moreover, we present a family of underlying graphs with superpolynomially many spanning trees for which our algorithm nevertheless solves the TEXP in polynomial time, thereby disproving the maximality claim of their conjecture.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS",
+        "cs.DM"
+      ],
+      "tags": [
+        "spanning tree",
+        "temporal graph"
+      ]
+    },
+    {
+      "id": "2612.36049",
+      "url": "https://arxiv.org/abs/2612.36049",
+      "title": "Minimax estimation in entropic optimal transport",
+      "authors": [
+        "Pui Kuen Leung",
+        "Riku Okada",
+        "Samuel Lok-Hei Wong"
+      ],
+      "abstract": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$. For the cost $\\|x-y\\|^p$ on $[0,1]^d$ with $p>0$, $s=p\\wedge2$, and $d>2s$, we establish the minimax rates $n^{-s/d}\\wedge n^{-1/2}\\varepsilon^{1-d/(2s)}$ and $1\\wedge n^{-1/2}\\varepsilon^{-d/(2s)}$ for estimating the cost under absolute loss and the coupling density under squared Hellinger loss, respectively, up to logarithmic factors in the lower bounds. The former holds for $0<\\varepsilon\\leq1$ and the latter for $0<\\varepsilon\\leq c_{d,p}/\\log n$ where $c_{d,p} >0$ is a sufficiently small constant. Thus, both problems exhibit a phase transition at $\\varepsilon\\asymp n^{-s/d}$. In particular, uniformly consistent estimation of the coupling density is possible if and only if $n\\varepsilon^{d/s}\\to\\infty$. By relating the growth of the Bregman divergence of the entropic optimal transport cost functional to the geometry of its approximate subdifferential, we reduce the construction of a minimax lower bound to solving a tractable constrained optimization problem.",
+      "published": "2026-12-22",
+      "categories": [
+        "math.ST",
+        "stat.ML"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.36889",
+      "url": "https://arxiv.org/abs/2612.36889",
+      "title": "Separating Online and Private Learnability Using Random Graphs",
+      "authors": [
+        "Shay Moran",
+        "Alexander Shlimovich",
+        "Chao Yan"
+      ],
+      "abstract": "We resolve three open problems in differentially private PAC learning. First, we construct a total multiclass concept class with an unbounded label space and Littlestone dimension two that is not approximately privately PAC learnable. In contrast, every total multiclass class of Littlestone dimension at most one is approximately privately PAC learnable, even with no bound on the label space. Second, we construct a partial binary concept class of Littlestone dimension one that is not approximately privately PAC learnable, whereas every such class of dimension zero is. These two results show that the equivalence between online and private learnability for total binary classes does not extend to either setting, resolving two questions left open by Fioravanti et al. (2024). Finally, we answer a question of Hanneke et al. (2025) by showing that finite $k$-Littlestone and $k$-monotone dimensions do not together suffice for private $k$-list learning. All three separations follow from a direct construction based on cliques in random graphs. We developed this construction to give a simpler proof of a theorem of Alon, Hanneke, Holzman, and Moran (2021): a partial binary class of VC dimension one can have no total disambiguation of finite VC dimension. Our construction achieves this with Littlestone dimension one as well.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.LG",
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.36170",
+      "url": "https://arxiv.org/abs/2612.36170",
+      "title": "Discrete-time weakly self-avoiding walk on $\\mathbb{Z}$ has strictly monotone escape speed",
+      "authors": [
+        "Yucheng Liu"
+      ],
+      "abstract": "Weakly self-avoiding walk (WSAW) is a model of random walk trajectories that penalises self-intersections. For the model on $\\mathbb{Z}$, Greven and den Hollander proved in 1993 that the discrete-time WSAW escapes to infinity with an asymptotically deterministic speed, and they conjectured the escape speed to be strictly monotone in the parameter that controls the penalty. In 2024, Liu proved this monotonicity conjecture for the continuous-time WSAW, but that proof does not settle the conjecture for the discrete-time model. We prove the monotonicity conjecture for discrete-time WSAW, by applying Liu's stochastic dominance idea to a summed vertex local time observable in the conditional distribution of the edge local time.",
+      "published": "2026-12-22",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.36970",
+      "url": "https://arxiv.org/abs/2612.36970",
+      "title": "Stable path convergence under identical diffusion noise",
+      "authors": [
+        "Werner Krauth",
+        "Yitzchak Shmalo"
+      ],
+      "abstract": "We analyze mathematically the convergence of paths in DDPM diffusion models that interpolate in time tau between a target distribution specified by p independent patterns (at time tau=0) and a fixed sample of a reference distribution (at time tau=beta). The convergence takes place under identical diffusion noise, in the limit of a large number of patterns. We show that the rescaled difference of the path for p patterns and the p -> infinity population path has a stable limit in C^1 on time intervals bounded away from tau=0 for sub-Gaussian targets. In one dimension, a positive C^2 target density on an open set of full mass, together with an exponential moment, gives convergence in C on the full interval [0,beta]. For a one-dimensional Gaussian target distribution, a deterministic change of time and scale affinely transforms the p -> infinity path to a parameter-free unbiased random walk. Conditional on this random walk (that is, for a given p -> infinity path) the rescaled differences are zero-centered Gaussians given through an explicit space-time Hermite expansion. Without the conditioning, the distributions of sqrt{p}-rescaled differences are heavy-tailed with an algebraic power that depends on tau, and that we compute analytically. The rescaled difference converges almost surely at tau=0, yet its unconditional variance grows there without bound. At tau=0, the tail of its distribution is asymptotic to (x^2 log x)^{-1}, and an endpoint law of the iterated logarithm shows that the almost-sure Hölder threshold is 1/4.",
+      "published": "2026-12-22",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.36209",
+      "url": "https://arxiv.org/abs/2612.36209",
+      "title": "An $e^{2d}$-Approximation Algorithm for Determinant Maximization under Matroid Constraints",
+      "authors": [
+        "Aditi Laddha"
+      ],
+      "abstract": "Given vectors $v_1, \\ldots, v_n \\in \\mathbb{R}^d$ and a matroid $M = (E, I)$ with rank $r \\geq d$, the determinant maximization problem asks for a basis $S$ of $M$ that maximizes \\begin{equation*}\\det\\left(\\sum_{i\\in S} v_i v_i^\\top\\right). \\end{equation*} We show that the convex relaxation introduced by \\cite{madan2020maximizing} gives an $e^{2d}$-approximation of the optimal value. Our proof constructs a completely log-concave distribution on the bases of $M$ whose expected determinant is at least $e^{-2d}$ times the value of the relaxation. Moreover, we make this bound algorithmic: for rational vectors, we give a randomized polynomial-time algorithm that, for any $\\varepsilon > 0$, returns a basis $B$ with determinant at least $e^{-2d-\\varepsilon} \\cdot \\mathrm{OPT}$ with high probability.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.37264",
+      "url": "https://arxiv.org/abs/2612.37264",
+      "title": "Improved Guarantees for Matroid-Intersection Coloring using Tensor Products",
+      "authors": [
+        "Stephen Arndt",
+        "Jim Geelen",
+        "Chaitanya Swamy"
+      ],
+      "abstract": "We present a polytime algorithm to color the intersection of $k$ matroids $M_1,\\dots,M_k$ using $1+\\sum_{i=1}^k \\left(χ(M_i)-1\\right)$ colors, when the input matroids admit efficiently-computable tensor products with uniform matroids. Notably, this captures the broad class of representable matroids. Leveraging some prior work on efficiently coloring the intersection of one general matroid and other partition matroids, we extend our result to the setting where we have one general matroid and all other matroids satisfy the stated tensor-product property. Our result is tight, both in terms of absolute bounds on the chromatic number, as also the approximation factor of $k$ that it implies for $k$-matroid-intersection coloring. It improves upon the previous-best algorithmic result, which uses $2(2k-1)\\max_{i=1}^k\\{χ(M_i)\\}$ colors, and even improves upon previous-best nonconstructive bounds, which use $(2k-1)\\max_{i=1}^k\\{χ(M_i)\\}$ colors and $χ(M_1)+χ(M_2)$ colors with two matroids; these prior bounds however hold for general matroids.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.37601",
+      "url": "https://arxiv.org/abs/2612.37601",
+      "title": "Approximate Covering and Packing in Polymatroids",
+      "authors": [
+        "Kristóf Bérczi",
+        "Karthekeyan Chandrasekaran",
+        "Chandra Chekuri",
+        "Siyue Liu",
+        "R. Ravi"
+      ],
+      "abstract": "Let $\\mathcal{M}_1=(E,\\mathcal{I}_1), \\ldots, \\mathcal{M}_d=(E,\\mathcal{I}_d)$ be $d$ matroids over $E$. Aharoni, Berger, Guo, and Kotlar showed that $E$ can be covered with $(2d-1)\\cdot \\max_{i=1}^d χ(\\mathcal{M}_i)$ common independent sets via a non-constructive topological argument; here $χ(\\mathcal{M}_i)$ is the covering number for $\\mathcal{M}_i$ and can be computed efficiently. Very recently, Arndt, Moseley, Pruhs, Swamy, and Zlatin obtained a polynomial-time algorithm that covers $E$ with at most $d(d-1)\\cdot \\max_i χ(\\mathcal{M}_i)$ common independent sets. In this paper, we consider a strict generalization of this problem to covering the ground set $E$ of a $d$-polymatroid $f$ by independent sets of $f$. We give a constructive proof to find a cover with $(2d-1)\\cdotχ^\\circ(f)$ independent sets via an exponential-time local search algorithm, where $χ^\\circ(f)$ is a lower bound on the covering number that we introduce. Further, we give a polynomial-time push-relabel algorithm that yields a covering with $(4d-2)\\cdotχ^\\circ(f)$ independent sets. For packing in a $d$-polymatroid, we give a polynomial-time algorithm that outputs $\\lfloor κ^\\circ(f)/d\\rfloor$ generators, where $κ^\\circ(f)$ is an upper bound on the number of disjoint generators. This is the first approximation guarantee for this problem whose factor depends only on the largest singleton value, rather than on the rank of the polymatroid.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.36995",
+      "url": "https://arxiv.org/abs/2612.36995",
+      "title": "Polynomial Lower Bounds on Eigenvector Sweeps for Sparsest Cut",
+      "authors": [
+        "Kyra Gunluk",
+        "Thiago Oliveira"
+      ],
+      "abstract": "The sparsest cut problem is a central question in combinatorial optimization. It has important applications, such as circuit design, and has connections to deep developments in theory, like the unique games conjecture. We measure the sparsity of a cut by its conductance. Cheeger's inequality gives lower and upper bounds on the minimum conductance in terms of the second-smallest eigenvalue of the normalized Laplacian. Its proof also yields an algorithm attaining the upper bound. It has been shown that the problem admits a $O(\\log n)$ approximation via Linear Programming and a $O(\\sqrt{\\log n})$ approximation via SDP. In this work, we study whether spectral algorithms can achieve logarithmic bounds. Guattery and Miller established polynomial lower bounds for a class of spectral partitioning algorithms based on the combinatorial Laplacian, even when using the first $n^α$ eigenvectors for fixed $0 < α< 1/4$. They also raised the question of how well spectral methods can perform when all eigenvectors are available. We address this question for the algorithm that returns the best threshold cut obtained by sweeping every nontrivial vector in an orthonormal eigenbasis of the normalized Laplacian. We construct weighted $n$-vertex graphs on which even the best such cut has conductance $Ω(n)$ times the optimum, and unweighted simple $n$-vertex graphs for which the corresponding factor is $Ω(n^{1/6})$. Both lower bounds hold for every choice of eigenbasis, ruling out a polylogarithmic approximation guarantee for this algorithm.",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "math.CO"
+      ],
+      "tags": [
+        "normalized Laplacian"
+      ]
+    },
     {
       "id": "2612.35067",
       "url": "https://arxiv.org/abs/2612.35067",
@@ -17,6 +237,39 @@
       ],
       "tags": [
         "random walk"
+      ]
+    },
+    {
+      "id": "2612.36005",
+      "url": "https://arxiv.org/abs/2612.36005",
+      "title": "Random walk with relocation around its running maximum",
+      "authors": [
+        "Zheng Fang"
+      ],
+      "abstract": "We study a random walk $(S_n)_{n\\geq0}$ on $\\mathbb{Z}$ with general step sizes and relocation sizes around its running maximum. At each time, the walker either takes an independent step $X$ or relocates to $M_n-R$, where $M_n:=\\max_{0\\leq k\\leq n}S_k$. We identify sharp moment conditions for the weak and strong laws of large numbers of $S_n$, with limiting speed $v$. When $X^+$ and $R^-$ have finite second moments, the fluctuations of $S_n$ around $vn$ are of order $\\sqrt{n}$ and converge to a Gaussian distribution. When these variables have a combined regularly varying tail of index $-α$, the rescaled fluctuations of $S_n$ around $vn$ converge to a spectrally positive $α$-stable law for $α\\in(1,2)$. For $α\\in(0,1)$, the rescaled position converges without centering to an $α$-stable subordinator at time one.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.35547",
+      "url": "https://arxiv.org/abs/2612.35547",
+      "title": "The signless Laplacian spectral radius of graphs and digraphs with given essential connectivity",
+      "authors": [
+        "Lixiang Cai",
+        "Weige Xi"
+      ],
+      "abstract": "A graph (resp. digraph) is trivial if it consists of exactly one vertex. For a connected graph $G$ (resp. a strongly connected digraph $\\overrightarrow{G}$), the essential vertex connectivity, denoted by $κ'(G)$ (resp. $κ'(\\overrightarrow{G})$), is the minimum cardinality of a vertex set whose deletion disconnects $G$ (res. destroys the strong connectivity of $\\overrightarrow{G}$) and leaves at least two nontrivial connected (resp. strongly connected) components. In this paper, we determine the graph attaining the maximum signless Laplacian spectral radius among all connected graphs of order $n$ with given minimum degree $δ$ and essential vertex connectivity $κ'$. Furthermore, we characterize the strongly connected digraph attaining the maximum $A_α$ spectral radius among all strongly connected digraphs of order $n$ with given essential vertex connectivity $κ'$. As a corollary, we obtain the strongly connected digraph with maximum signless Laplacian spectral radius under the same constraints.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
       ]
     },
     {
@@ -256,6 +509,42 @@
       ]
     },
     {
+      "id": "2612.36014",
+      "url": "https://arxiv.org/abs/2612.36014",
+      "title": "Minimax Estimation of Velocity Fields from Snapshots and Trajectories",
+      "authors": [
+        "Soheun Yi",
+        "Sivaraman Balakrishnan",
+        "Gonzalo Mena"
+      ],
+      "abstract": "Many data sources, including measurements of single-cell transcriptomes and repeated cross-sectional surveys, provide snapshots of an evolving population: these reveal how the population is distributed at each observation time but not how individual particles move between observation times. The full curve of marginal distributions determines a canonical velocity field, the tangent velocity field, which minimizes kinetic energy among all compatible fields. We study how accurately this field can be estimated from finitely many empirical snapshots. We establish the minimax estimation rate in the snapshot experiment, where $N$ independent samples are observed at each of $M$ regularly spaced times, and construct a quadratic estimator that attains it. This estimator also connects velocity estimation with optimal transport map estimation: a semi-dual optimal transport estimator evaluated along a temporally smoothed empirical curve converges to it as the time separation vanishes. To quantify the effect of not tracing particles, we derive the minimax rate for the trajectory experiment, in which we observe $N$ particles at all $M$ times along trajectories generated by the tangent velocity field. Neither experiment uniformly dominates the other across all allocations $(M,N)$, but under a common recorded-position budget $M N\\asymp B$, the optimal allocation yields a strictly faster rate for trajectory data. Finally, we implement the quadratic estimator using a cosine basis for the potential, select tuning parameters by two-stage cross-validation, and illustrate its feasibility in numerical experiments.",
+      "published": "2026-12-21",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.37191",
+      "url": "https://arxiv.org/abs/2612.37191",
+      "title": "Quantitative limits of tensor programs for backward passes and gradient descent",
+      "authors": [
+        "Eloy Mosig García"
+      ],
+      "abstract": "We extend the quantitative theory of Gaussian-process limits of wide random neural network with arbitrary architectures to backward passes, which compute gradients of the hidden states of the network. Using the tensor programs formalism, we bound the Wasserstein distance between the joint law of the forward and backward variables of a finite-width network and its Gaussian limit. Under a non-degeneracy condition, the bound is of order inverse square-root of the widths, which is optimal in general. As consequences, we obtain the same rate for the neural tangent kernel at initialization and, up to a logarithmic factor, for finitely many steps of gradient descent in the NTK parametrization. In probability, the latter bound holds uniformly over a fixed training time. In $L^p$ it does not, and the error can become of order one after logarithmically many steps.",
+      "published": "2026-12-21",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
       "id": "2612.33084",
       "url": "https://arxiv.org/abs/2612.33084",
       "title": "State-dependent random walks on crystal lattices and Ornstein--Uhlenbeck processes",
@@ -278,7 +567,7 @@
       "authors": [
         "Robbert Fokkink"
       ],
-      "abstract": "In joint work with Henk Bruin, we studied the records and zeros of deterministic random walks. Such a walk is given by $S_n=\\sum_{j=1}^n(-1)^{\\lfloor 2jξ\\rfloor}$, where $ξ$ is irrational. Using Ostrowski numeration, we ask when its zeros form an automatic set. Perhaps surprisingly, for quadratic $ξ$ this happens precisely when the walk is bounded on one side. Parity of the convergent denominators gives a simple test, by a result of Ying and Zheng. One of the two subsequences, indexed by odd and even integers respectively, must eventually consist of even numbers. Replacing $2jξ$ by $2jξ+γ$ in the definition of $S_n$ allows us to vary the starting point of the walk. The same characterization holds for visits to any fixed integer level when $ξ$ is quadratic and $γ\\in\\Q(ξ)$. Given such $ξ$ and $γ$, we can decide whether the level sets are automatic and, if so, construct the corresponding automata. Applying a result of Ralston, we find infinitely many distinct offsets modulo $2$ in $\\Q(ξ)$ for which the walk is nonnegative and returns to zero infinitely often. Zeros and records appear to behave differently: for walks without an offset, the records are reported to be automatic for all quadratic irrationals in a recent Lean formalization on Left to Solve. Arias de Reyna and van de Lune conjectured that the record times satisfy a system of linear recurrence relations, and we show that a single linear recurrence follows from their automaticity.",
+      "abstract": "For a quadratic irrational $ξ$ and an offset $γ\\in\\mathbb{Q}(ξ)$, consider the deterministic random walk \\[ S_n=\\sum_{j=1}^n(-1)^{\\lfloor 2jξ+γ\\rfloor}. \\] Recent work with Henk Bruin showed that for certain rotation numbers the zeros of the homogeneous walk ($γ=0$) can be recognized by a finite automaton reading integers in Ostrowski numeration. Extending this work, we show that the set of visits to any fixed integer level is automatic if and only if the walk is bounded on one side. Even for the golden ratio, arbitrarily small changes in the offset can turn automatic level sets into nonautomatic ones and vice versa. Given $ξ$ and $γ$, we can decide automaticity and construct the automata; in the homogeneous case, the decision reduces to a parity test on the convergent denominators. Applying Ralston's construction of heavy points, we show that every quadratic rotation number admits offsets in its quadratic field for which the walk is nonnegative and returns to zero infinitely often. Zeros form an infinite automatic set for nonnegative walks with offsets in infinitely many distinct cosets modulo $\\Z+2ξ\\Z$ whenever the eventual renormalization cycle contains a rotation number with an even first partial quotient. All other quadratic rotation numbers admit one-sided boundedness precisely for offsets in the coset $ξ+\\Z+2ξ\\Z$.",
       "published": "2026-12-20",
       "categories": [
         "math.CO",
@@ -1071,8 +1360,8 @@
       "title": "Fast Local Graph Clustering via $\\ell_1$ Diffusion",
       "authors": [
         "Malika Satayeva",
-        "Meher Chaitanya Pindiprolu",
-        "Aristides Gionis"
+        "Aristides Gionis",
+        "Meher Chaitanya Pindiprolu"
       ],
       "abstract": "Local graph clustering aims to find the cluster around one or more seed nodes without processing the entire graph. When nodes carry side information, such as attributes, labels, or metadata, existing methods commonly incorporate it by reweighting the graph before running a flow-based diffusion. Such an approach of incorporating side information improves clustering quality, but the diffusion estimation still requires an iterative solver. We propose a faster alternative that uses a lightweight classifier to estimate node-level cluster-membership scores. Combined with the graph topology, these scores define a prior over which edges are likely to lie within the target cluster. Rather than fixing the edge diffusion strengths, we optimize them jointly with the flow under this prior. Eliminating these strengths yields a weighted $\\ell_1$ diffusion whose edge costs define a shortest-path metric. In the single-seed, uniform-capacity setting, the resulting cluster is a metric ball around the seed. This new characterization yields a simple algorithm: convert the scores into edge lengths and run a dynamically stopped single- or multi-source Dijkstra search until the optimal metric-ball boundary is found. A uniform prior gives a topology-only special case, and exact recovery holds whenever the induced metric separates the target cluster. Across $10$ real-world attributed graphs, our method achieves an average $F_1$ gain of $6.4$ points and an average speedup of $8.9\\times$ over cut-based and flow-diffusion baselines.",
       "published": "2026-12-17",
