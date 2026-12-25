@@ -1,8 +1,200 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-24T14:22:29+00:00",
+  "generated_at": "2026-12-25T14:23:07+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.41078",
+      "url": "https://arxiv.org/abs/2612.41078",
+      "title": "Sampling densities and functional limits for elephant random walks",
+      "authors": [
+        "Shaochen Wang",
+        "Guangyu Yang"
+      ],
+      "abstract": "In a unified framework, we study how the choice of a past step affects the fluctuations of an elephant random walk. For a class of time-dependent sampling laws with either positive or negative reinforcement, the distributions of the rescaled positions $S_n/\\sqrt n$ form a tight family if and only if the Mellin transform of the effective kernel is nowhere equal to one in the closed half-plane $\\Re z\\ge 1/2$. In this setting, tightness alone implies convergence of the rescaled paths to a Gaussian Volterra process.For positive reinforcement, we further show that a single moment of the sampling density determines the phase boundary. At criticality, with the sampling density held fixed, $S_n/b_n$ can have a nondegenerate limit if and only if $b_n/\\sqrt n$ is slowly varying and tends to infinity. If $\\sum_n b_n^{-2}$ converges, the limit is non-Gaussian and atomless with full support. Otherwise, the limits on two time scales are jointly Gaussian. On the clock determined by the mean displacement, the limit is a scaled Brownian motion, and its value at time one determines the entire limiting path on linear time.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.41195",
+      "url": "https://arxiv.org/abs/2612.41195",
+      "title": "The first two extremal values of complementary normalized Laplacian gaps",
+      "authors": [
+        "Xianhao Meng",
+        "Zhiyuan Zhang"
+      ],
+      "abstract": "For the normalized Laplacian gap \\(γ(G)\\), we determine the first two distinct values of \\(S(G)=γ(G)+γ(\\overline G)\\) and \\(M(G)=\\max\\{γ(G),γ(\\overline G)\\}\\) at every order, together with all attaining pairs. For \\(n\\ge6\\) the two quantities share their first and second extremal pairs: joining a vertex to two cliques whose orders differ by at most one gives the minimum, and deleting an edge from the larger clique, or from either clique if they have equal order, gives the second minimum. This proves the conjecture of Faught, Kempton and Knudson at every order \\(n\\ge5\\) and gives the exact minimum at every even order \\(n\\ge6\\), where the conjectured bound is strict. For even \\(n\\ge4\\) the balanced cone uniquely minimizes the sum among connected graphs, settling the conjecture of Liu, Sun and Das. For \\(n\\ge6\\), every connected complementary pair has \\(M(G)>η_n\\), where \\(η_n\\) is the second smallest distinct value of \\(M\\).",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "normalized Laplacian"
+      ]
+    },
+    {
+      "id": "2612.40189",
+      "url": "https://arxiv.org/abs/2612.40189",
+      "title": "Maximum edge overlap of independent sparse random graphs via common spanning forests",
+      "authors": [
+        "Vincent Zhu"
+      ],
+      "abstract": "How many edges can two independent sparse random graphs share after relabelling? For two copies of $G(n,c/n)$ with $c\\ge0$ fixed, the maximum overlap divided by $n$ converges in $L^1$ to $1-q+cq^2/2$, where $q$ is the least solution of $q=e^{c(q-1)}$ in $[0,1]$. A deterministic quadratic-time algorithm attains this limit. For independent samples from the same bounded kernel, both the optimum and the achieved overlap differ from the graphic rank of the first input by $O(n\\log\\log n/(\\log n\\log\\log\\log n))$ in mean absolute error. The algorithm reserves a small set of input pairs to break long paths, then matches rooted trees by shape. A second deterministic quadratic-time algorithm finds common spanning forests within $o(n)$ edges of both ranks whenever the graphs have the same locally finite local weak limit.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.40602",
+      "url": "https://arxiv.org/abs/2612.40602",
+      "title": "The probability limits of a random graph or digraph being asymmetric, unretractive, or rigid",
+      "authors": [
+        "Da Zhao",
+        "Tianxiao Zhao"
+      ],
+      "abstract": "We find the limiting probability that a random graph in $G(n, p)$ or a random (loopless) digraph $D(n, p)$ being asymmetric, unretractive, or rigid for $p = p_n$ in whole range $0 < p < 1$. It turns out the phenomenon of asymmetry and rigidity varying on edge/arc probability $p$ coincides for random graphs and random digraphs. However, the phenomenon of unretractiveness is different for random dense graphs and random dense digraphs.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.40658",
+      "url": "https://arxiv.org/abs/2612.40658",
+      "title": "On Erdős's conjecture on longest cycles in random graphs",
+      "authors": [
+        "Hanzhi Bai",
+        "Xiaohan Wu",
+        "Jin Yan"
+      ],
+      "abstract": "In 1975, Erdős conjectured that, for every fixed~$C>1/2$, the length of a longest cycle in the uniform random graph~$G(n,\\lfloor Cn\\rfloor)$ is asymptotic to~$f(C)n$ with probability tending to one, where~$f(C)\\to1$ as~$C\\to\\infty$. He also suggested that~$f$ is continuous and strictly increasing on~$[1/2,\\infty)$. We found the following result with assistance of ChatGPT, which settles the conjecture and confirms both suggestions. For every fixed~$c\\ge0$, the circumference (zero for an acyclic graph) and the order of a longest path, divided by~$n$, converge almost surely to the same deterministic limit~$φ(c)$ in both~$G(n,c/n)$ and~$G(n,\\lfloor cn/2\\rfloor)$. The function~$φ$ is continuous, vanishes on~$[0,1]$, is strictly increasing and locally bi-Lipschitz on~$(1,\\infty)$, and tends to one at infinity. Thus~$f(C)=φ(2C)$.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.41223",
+      "url": "https://arxiv.org/abs/2612.41223",
+      "title": "Subcubic spanning trees with a prescribed set of odd-degree vertices",
+      "authors": [
+        "Tao Wang",
+        "Baoyindureng Wu"
+      ],
+      "abstract": "Let $G$ be a graph of order $n$ with minimum degree at least $(n+1)/2$. We prove that for every nonempty set $S\\subseteq V(G)$ of even cardinality, $G$ has a spanning tree $T$ in which each vertex of $S$ has degree one or three and every other vertex has degree two. This proves the nonempty cases of Conjectures 2.3 and 2.4 of Liu and Wu, with the additional bound $Δ(T)\\le3$ on the maximum degree. The minimum degree threshold is sharp for every even $|S|$ with $0<|S|<n$. We also give an $O(n^4)$-time construction under a weaker degree-sum hypothesis. The proof uses two choices of a root to control the neighborhoods of omitted vertices and then counts the vertices of degree three that can be replaced by any omitted vertex.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.40963",
+      "url": "https://arxiv.org/abs/2612.40963",
+      "title": "Graph bootstrap percolation on the hypercube",
+      "authors": [
+        "Pavel Zakharov",
+        "Fengxing Zhu",
+        "Maksim Zhukovskii"
+      ],
+      "abstract": "Let $F$ be a fixed subgraph of a hypercube with minimum degree $δ(F)$ at least $2$. We prove that the critical probability for a $p$-random subgraph of $Q_n$ to percolate in $Q_n$ under $F$-bootstrap percolation is $1/2+o(1)$. Moreover, we establish a hitting-time version of this result. In the random graph process on $Q_n$, with high probability, the first time at which the graph percolates coincides with the first time at which its minimum degree reaches $δ(F)-1$.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random graph",
+        "graph process"
+      ]
+    },
+    {
+      "id": "2612.40297",
+      "url": "https://arxiv.org/abs/2612.40297",
+      "title": "Critical Groups of Signed $2$-Subdivided Wheels",
+      "authors": [
+        "Ryota Inagaki",
+        "Haochen Sun"
+      ],
+      "abstract": "We determine the critical group of every signing of a $2$-subdivided wheel with the hub chosen as sink. The group depends only on the product of the rim-edge signs. We give a complete integral reduction of the reduced signed Laplacian to a two-generator presentation and compute its Smith normal form using two sequences satisfying a Pell-type identity. For a positive rim-sign product, this recovers Raza's classification and rewrites its invariant factors in a common sequence notation. For a negative rim-sign product, the invariant factors are equal when the number of spokes is even, and their ratio is six when it is odd.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signed Laplacian"
+      ]
+    },
+    {
+      "id": "2612.40313",
+      "url": "https://arxiv.org/abs/2612.40313",
+      "title": "The tail probability of the norm of polynomials in random permutations",
+      "authors": [
+        "Félix Parraud"
+      ],
+      "abstract": "We study the spectrum of polynomials in a family $U^N$ of independent random permutations distributed according to the Haar measure. More precisely, we prove that the spectrum of $P(U^N)$ is contained in a growing list of sets $K_m(P)$ with probability smaller than $\\mathcal{O}\\left(N^{-m}\\right)$. Those sets are defined as the union of the spectrum of permutation operators defined on infinite graphs. This yields a new proof of the strong convergence of $U^N$ when restricted to the orthogonal of the trivial eigenvector. Besides, when $P$ is a polynomial with real non-negative coefficients, we also give upper and lower bound on the tail probability of its second largest eigenvalue and we show that it exhibits a ``staircase pattern''. In particular, this gives estimates on the probability that the spectral gap of the adjacency matrix of a random $N$-lift of a base graph is smaller than the limit given by the Alon-Boppana lower bounds.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.PR",
+        "math.OA"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.40317",
+      "url": "https://arxiv.org/abs/2612.40317",
+      "title": "On the convergence of the Sinkhorn Riemannian metric for measures with density",
+      "authors": [
+        "Liane Xu"
+      ],
+      "abstract": "The Sinkhorn divergence is a debiased version of entropy-regularized optimal transport (EOT), originally introduced to make EOT more amenable as a loss function in machine learning. This debiasing also allows one to use the Sinkhorn divergence to define a formal Riemannian metric $g^\\varepsilon$ for each $\\varepsilon > 0$. Despite its parallels with the Wasserstein-2 Riemannian structure, its convergence as $\\varepsilon \\to 0^+$ is not well-understood, in particular at probability measures $μ$ with a density with respect to the Lebesgue measure. In this paper, we study the convergence as $\\varepsilon \\to 0^+$ of $g^\\varepsilon$ at a measure $μ$ with compact support, bounded density and finite Fisher information. We additionally record a few results on a closely related Dirichlet form, which is defined based on the entropic optimal transport plan from $μ$ to itself.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.40325",
+      "url": "https://arxiv.org/abs/2612.40325",
+      "title": "Projection Filtering on Gaussian-Mixture Manifolds: Closed-Form Direct-$L^2$ Geometry in the Log-Cholesky Chart",
+      "authors": [
+        "Muhammad F. Emzir"
+      ],
+      "abstract": "In this paper, we propose a projection filter on the manifold of Gaussian mixtures where, in addition to the weights, the means and covariances of the components are also treated as free parameters. To obtain the projection filter ODE, we use the direct $L^2$ metric of Armstrong and Brigo (2016). This allows the projected Fokker-Planck equation to be reduced to evaluations of Gaussian expectations of certain functions, which are exact for the class of SDEs with polynomial drift and diffusion. Unlike many Gaussian-sum filter methods which either lack component weight updates or address the weight update via an optimization procedure, the direct $L^2$ projection gives a locally optimal joint propagation of weights, means, and covariances. We show how to implement the projected Fokker-Planck ODE by parametrizing each component as one Cholesky matrix, following Hosseini and Sra (2015), and then writing the projected Fokker-Planck equations using the log-Cholesky chart of Lin (2019). We then evaluate the effectiveness of the proposed approach on the stochastic Lorenz system and on atmospheric re-entry dynamics, where we compare the Fokker-Planck projection against existing Gaussian-mixture methods, including the adaptive splitting and combining ones. We then complete the numerical evaluation by applying the projection method to the continuous-discrete filtering problem of the re-entry dynamics, where, with a fixed number of eight components, it attains the smallest median sliced Wasserstein distance and cross-entropy at every update among the compared Gaussian-mixture filters, at a higher computational cost.",
+      "published": "2026-12-24",
+      "categories": [
+        "math.OC",
+        "eess.SY",
+        "stat.CO"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
     {
       "id": "2612.38748",
       "url": "https://arxiv.org/abs/2612.38748",
@@ -788,14 +980,14 @@
         "W. Cheng",
         "J. Wong"
       ],
-      "abstract": "Two point clouds can be close in Wasserstein distance while the particles generating them move substantially farther. We ask how many particles resolve the velocity of the distribution when the particle identities have been erased. In a periodic Sobolev model we obtain matching minimax bounds for the normalized transport displacement with an unknown source density. The risk depends on the lag, signal amplitude and physical movement through a frequency sum. For order-one velocities, the necessary and sufficient consistency conditions are $Nh^2\\to\\infty$ for independent snapshots, $Nh\\to\\infty$ under a diffusive movement bound, and $N\\to\\infty$ under an order-$h$ movement bound. A monotone inverse equation attains these rates using the difference of empirical measures. A restriction to convex residual maps with $J$ supporting planes adds a sharp $J^{-2/d}$ term to squared field risk. We also give conditions for accelerated fitting across bursts, a two-lag temporal lower bound and a positive Euler correction for an integrated fast process. Equal first-order density expansions and equal covariances can coexist with different tail classes. Experiments compare fixed and resampled clouds, nonlinear inversion, two-dimensional diffusion, chemotaxis and a trading model with feedback. They exhibit both substantial savings from initialization and a reversal when the sequence of fits changes abruptly.",
+      "abstract": "A population can move very little even when its particles travel far. We study how accurately two unlabelled snapshots, taken a time $h$ apart, determine the optimal transport displacement per unit time. For smooth inverse maps on the torus we derive matching minimax bounds with an unknown source density. Let $N$ be the size of each sample and set the nominal speed to one. For independent samples, the minimax velocity risk vanishes exactly when $Nh^2\\to\\infty$. With repeated observations and a mean squared movement bound of order $h$ or $h^2$, the corresponding conditions are $Nh\\to\\infty$ and $N\\to\\infty$, respectively. When the same particles move short distances, subtracting the clouds cancels much of the low-frequency noise even after the labels are lost. Under a second-order expansion, two lags reduce the worst-case squared temporal bias from order $h^2$ to order $h^4$. For potentials formed from a fitted isotropic quadratic and a maximum of $J$ affine functions, the minimax squared field risk has an additional term of order $J^{-2/d}$. For a slow diffusion with fast forcing, the forecast may require a contraction even when the microscopic dynamics add noise. We compare forecasts in simulated chemotaxis and trading systems.",
       "published": "2026-12-21",
       "categories": [
         "cs.LG",
         "math.PR"
       ],
       "tags": [
-        "Wasserstein distance"
+        "optimal transport"
       ]
     },
     {
