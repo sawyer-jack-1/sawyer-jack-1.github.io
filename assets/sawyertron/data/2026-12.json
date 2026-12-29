@@ -1,8 +1,771 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-28T14:23:42+00:00",
+  "generated_at": "2026-12-29T14:22:59+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.44321",
+      "url": "https://arxiv.org/abs/2612.44321",
+      "title": "Eventual monotonicity of the speed of random walks with nonaxial bias on dynamical percolation",
+      "authors": [
+        "Jingze Yang",
+        "Xingzhou Wang"
+      ],
+      "abstract": "For a random walk on dynamical percolation, changing the bias direction alone can reverse the eventual monotonicity of the projected speed. We answer Question 1.5 of Andres, Gantert, Schmid and Sousi (Ann. Probab., 2024) on nonaxial bias. For every bias direction on $\\mathbb{Z}^d$, $d\\ge 2$, our explicit finite criterion determines whether the projected speed is eventually strictly increasing or strictly decreasing in the bias strength $λ$. We obtain a corresponding criterion for the Euclidean norm of the velocity. On $\\mathbb{Z}^2$ with refresh rate $1$ and open-edge probability $1/2$, consider bias along $(1,r)$ with $0<r<1$. For every $λ>0$, $e_1$ is the most likely direction of an attempted step. Yet the projected speed is eventually strictly increasing in $λ$ for $r\\le 1/3$ and eventually strictly decreasing for $r>1/3$. Using regeneration, we expand the velocity in the relative weights of the attempt directions. For each $n\\ge 1$, we compute all Taylor coefficients through total degree $n$ exactly using a finite-state Markov chain. The chain retains the state of a queried edge only while both endpoints remain in the $\\ell^1$-ball of radius $n+1$ centered at the walker. For the projected speed, the required order of expansion is bounded in terms of $d$ alone. A second-order expansion suffices unless all coordinates of the bias direction have the same absolute value.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.44583",
+      "url": "https://arxiv.org/abs/2612.44583",
+      "title": "Avoiding a point in a four-dimensional size-conditioned critical branching random walk",
+      "authors": [
+        "Quan Shi"
+      ],
+      "abstract": "Let $\\mathcal T_n$ be a critical Galton--Watson tree conditioned to have $n$ vertices. We prove that a branching random walk on $\\Z^4$ indexed by $\\mathcal T_n$ avoids a fixed point with probability of order $(\\log n)^{-2}$ as $n\\to\\infty$. This answers a question posed by Le Gall in arXiv:2611.09503v1. Our approach follows that of Le Gall. We first estimate the avoidance probability for a pruned Kesten tree and then transfer this estimate to $\\mathcal T_n$.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.44698",
+      "url": "https://arxiv.org/abs/2612.44698",
+      "title": "Recurrence of vertex-reinforced random walk on $\\mathbb{Z}$",
+      "authors": [
+        "Shuo Qin"
+      ],
+      "abstract": "We prove that vertex-reinforced random walk on $\\mathbb{Z}$ with weights $w(k)=k^α$ is recurrent for $0\\leα<1$. This settles Volkov's question for power weights and, together with known localization results, identifies $α=1$ as the transition from recurrence to localization. More generally, for nondecreasing weights $w$ we prove recurrence whenever $w(k)\\le Ck^α$ for some $C>0$ and $α<1$ at infinitely many $k$, or under a weaker condition permitting weights that grow faster than every sublinear power. For each nondecreasing $w$, either the walk is recurrent for every starting point and every bounded sequence of initial local times giving every site positive weight, or its range is almost surely finite for all such initial states.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.45068",
+      "url": "https://arxiv.org/abs/2612.45068",
+      "title": "Fast Joint Graph Laplacian Learning with Nonconvex Sparsity Control",
+      "authors": [
+        "Meixia Lin",
+        "Qian Zhang",
+        "Yangjing Zhang"
+      ],
+      "abstract": "Graph Laplacian learning for high-dimensional matrix-variate data is fundamental for discovering complex dependency structures. To capture both row-wise and column-wise dependency structures, the Kronecker-sum (KS) model provides a natural and interpretable framework. While standard $\\ell_1$ regularization is widely assumed to induce sparsity, we establish a counterintuitive theoretical result by proving that the $\\ell_1$ penalty fails to promote sparsity in the KS-structured Laplacian model and, in fact, drives the solution toward dense factor graphs as the regularization parameter increases. Motivated by this limitation, we propose a KS-structured Laplacian model using nonconvex regularization to promote sparsity, and establish exact edge recovery guarantees under the MCP penalty. The primary computational bottleneck of this model lies in the highly nonlinear log-determinant of the KS term. To overcome this, we design an efficient inexact proximal DC algorithm, supported by an alternating direction method of multipliers with computable inexactness certificates and subsequential convergence guarantees to critical points. Extensive numerical experiments on synthetic and real-world datasets show that the proposed model generally outperforms existing $\\ell_1$-based and Gaussian-based approaches in terms of sparsity recovery, estimation accuracy, and interpretability.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.OC",
+        "cs.LG"
+      ],
+      "tags": [
+        "graph Laplacian"
+      ]
+    },
+    {
+      "id": "2612.45313",
+      "url": "https://arxiv.org/abs/2612.45313",
+      "title": "Large deviation principles for neighborhood empirical measures of stochastic block models with Polish marks",
+      "authors": [
+        "I-Hsun Chen",
+        "Kavita Ramanan",
+        "Sarath Yasodharan"
+      ],
+      "abstract": "Given a sequence of stochastic block model graphs on $n$ vertices with independent connection probabilities $κ_{ij}/n$ between vertices of type $i$ and $j$, $i, j = 1, \\ldots, q,$ endowed with independent and identically distributed (i.i.d.) vertex and edge marks taking values in Polish spaces, we prove large deviation principles for the corresponding sequence of neighborhood empirical measures, viewed as random probability measures on marked unlabeled star graphs. Significantly, we show that the corresponding (non-convex) rate function takes a succinct, interpretable form as the sum of three relative entropies that quantify the deviation of the root degree from the original distribution, as well as deviations of the joint law of the marked star from certain auxiliary independent and conditionally independent versions. We underscore the subtleties in obtaining such a characterization by showing that another candidate form for the rate function, which is valid for finite mark spaces, is incorrect for Polish marks. We also prove corresponding large deviation principles for sequences of marked multi-type uniform graphs with given degree distributions that converge to a limit, including marked bipartite random regular graphs, and show that the rate function admits an analogous expression, except that deviations from the limit degree distribution are now prohibited. Such empirical measures arise as fundamental quantities in a variety of fields, including statistical physics, random matrices and interacting particle systems, where a tractable form of the large deviation rate function is crucial. As an illustrative example, we apply our results to establish a variational formula for the annealed pressure of a broad class of probabilistic graphical models with spins in Polish spaces and general Hamiltonians that go beyond pairwise interactions.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.PR",
+        "cs.IT",
+        "math-ph"
+      ],
+      "tags": [
+        "stochastic block model"
+      ]
+    },
+    {
+      "id": "2612.45243",
+      "url": "https://arxiv.org/abs/2612.45243",
+      "title": "RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation",
+      "authors": [
+        "John O. \"Femi\" Abe"
+      ],
+      "abstract": "Achieving Norway's 20 Mt CO2/year offshore storage target by 2035 demands tools for navigating the high-dimensional, non-convex parameter spaces of saline aquifer storage under geological uncertainty. Gradient-based methods become intractable at scale; in the benchmark reported here they need about 1,840 compute hours. This paper presents RACO-DAM, a three-tier hybrid framework coupling: (i) a biased Random Walk (RW) with a Gaussian Process Regression (GPR) proxy for geological scenario sampling; (ii) Ant Colony Optimisation (ACO) for combinatorial well placement; and (iii) Discouraged Arrival Markov (DAM) scheduling for injection rate control. Building on surrogate-based CO2 storage optimisation in Norwegian saline aquifers by Amiri et al. (2024), RACO-DAM replaces their DNN surrogate with a GPR proxy, adds structured stochastic uncertainty sampling and pheromone-guided well placement with regulatory audit provenance, and introduces, to the author's knowledge, the first application of DAM injection scheduling in a CO2 storage context. On a synthetic Johansen Formation analogue, RACO-DAM achieves 37.6 Mt CO2 storage at 41.8 EUR/t levelised cost of storage (LCOS) in 48 compute hours, outperforming manual engineering, gradient-based and genetic algorithm baselines on all four benchmarked metrics. Results are benchmarking indicators, not field-development forecasts.",
+      "published": "2026-12-28",
+      "categories": [
+        "cs.DC",
+        "cs.NE",
+        "math.OC",
+        "physics.geo-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.44957",
+      "url": "https://arxiv.org/abs/2612.44957",
+      "title": "Contrastive Motif Co-membership Regularized Symmetric Nonnegative Matrix Factorization for Community Detection",
+      "authors": [
+        "Zhiyang Zhang",
+        "Wanghui Xiao",
+        "Zhigang Liu"
+      ],
+      "abstract": "Most community detectors that exploit network motifs begin by projecting higher-order structures onto pairwise matrices. The projection makes the computation manageable, but it hides the event that matters: whether all nodes of a motif select one community together. We address this event with contrastive motif co-membership regularized symmetric nonnegative matrix factorization (C-MCRSNMF). A motif of arbitrary order is summarized by a continuous co-membership score, which coincides with the all-in-one indicator for hard assignments and remains bounded for soft ones. Rather than projecting a motif onto pairs, the model rewards joint community agreement on observed instances and penalizes identical agreement on structurally matched non-instances. The contrast is combined with adjacency reconstruction, graph smoothness and a data-adaptive community-size penalty inside a rowsimplex feasible region. We derive the full gradient and solve the model by projected gradient with coefficient calibration and backtracking. Experiments on six benchmark networks show that C-MCRSNMF delivers the best mean NMI and AC on five of them, with average improvements of 4.47 and 4.91 percentage points over the strongest baselines.",
+      "published": "2026-12-28",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "tags": [
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.44925",
+      "url": "https://arxiv.org/abs/2612.44925",
+      "title": "Evolutopes and critical spheres of convex polytopes",
+      "authors": [
+        "Oleg R. Musin"
+      ],
+      "abstract": "The centers of neighboring circumcircles form the discrete evolute of a polygon. We extend this construction to convex simplicial polytopes by using an abstract spherical complex with a sphere-valued map. In dimension three, an index formula relates locally extremal neighboring spheres, ridge saddles, and oscillations around the vertices of the polytope. Convexity forces at least two oscillations at every vertex of degree at least four. Consequently there are at least $N+2$ distinct local extrema, where $N$ is the number of these vertices. The formula and its terms are independent of the interior reference point. We also give an eight-vertex convex polytope with only two edges defining globally empty neighboring spheres, disproving the empty-sphere part of Schatteman's claim. In arbitrary dimension, the index formula includes contributions from lower-dimensional faces. An adapted interpolation produces distinct saddle spheres at codimension-three faces and gives a lower bound for the number of original spheres with nonzero local Morse groups. These last bounds refer to the interpolated power function. Examples distinguish its critical spheres from locally and globally extremal neighboring spheres.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.MG",
+        "math.CO"
+      ],
+      "tags": [
+        "convex polytope"
+      ]
+    },
+    {
+      "id": "2612.44414",
+      "url": "https://arxiv.org/abs/2612.44414",
+      "title": "Characteristic Classes, Twisted Laplacians, and Equivariant Torsion of Graph Lifts",
+      "authors": [
+        "Johnny Lim"
+      ],
+      "abstract": "Let $G$ be a connected graph and let $τ$ be a signing of its edges. We express the equivariant analytic torsion of a twisted Açıkmeşe lift as a ratio of weighted covolumes of its integral cycle lattices. We give a family of cospectral signed Laplacians for which a single self-loop separates the torsions at every positive weight. For a known graph, $b_1(G)$ exact torsion values at the common weight $1/2$ determine the first Stiefel-Whitney class of the associated real line bundle. For a finite group $Γ$, we prove that the torsion at a nonidentity element detects whether its conjugacy class meets the holonomy subgroup. For $Γ=Q_8$ this determines the subgroup, whereas the higher Borel characteristic classes of an equivariant bundle are determined by the representation at the fixed vertex.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.CO",
+        "math.AT",
+        "math.SP"
+      ],
+      "tags": [
+        "signed Laplacian"
+      ]
+    },
+    {
+      "id": "2612.44605",
+      "url": "https://arxiv.org/abs/2612.44605",
+      "title": "Unimodality and log-concavity of the coefficients of hook immanantal polynomials for linear combination matrices of graphs",
+      "authors": [
+        "Xiangshuai Dong",
+        "Tingzeng Wu"
+      ],
+      "abstract": "For each partition $λ$ of $n$, let $χ_λ$ be the irreducible character of the symmetric group $\\mathcal{S}_n$ corresponding to $λ$. For any $n\\times n$ matrix $M=[m_{ij}]$, the immanant of $M$ corresponding to the character $χ_λ$ is defined by \\[ \\operatorname{Imm}_λ(M)=\\sum_{σ\\in \\mathcal{S}_n}χ_λ(σ) \\prod_{i=1}^n m_{i,σ(i)}. \\] Let $I_n$ be the $n\\times n$ identity matrix. For each hook partition $λ=(k,1^{n-k})$, $\\operatorname{Imm}_{(k,1^{n-k})}(xI_n-M)$ is called the hook immanantal polynomial of the matrix $M$. For any graph $G$, let $D(G)$ and $A(G)$ be the degree matrix and adjacency matrix of $G$, respectively. For real numbers $β$ and $γ$, $H(G)=βD(G)+γA(G)$ is called the linear combination matrix of the graph $G$. In this paper, we prove that when $β>0$ and $|γ|\\leqβ$, the sequence of absolute values of the coefficients of each hook immanantal polynomial of $H(G)$ is unimodal and log-concave, and its positive terms form a strictly log-concave sequence.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.45270",
+      "url": "https://arxiv.org/abs/2612.45270",
+      "title": "Perfect matchings in quadrilateral-free graphs and graphs with cyclic structure",
+      "authors": [
+        "M. Fazeel Anwar"
+      ],
+      "abstract": "We prove a conjecture of Araujo, Balogh and Wang. If $A$ is an $n\\times n$ binary matrix with at most $3n$ ones and no $2\\times2$ submatrix of ones, then per$A \\le 24^{n/7}$. Equality holds precisely for direct sums of incidence matrices of the Fano plane, up to permutations of rows and columns. We give a stability estimate, determine the maximum when the number of ones allowed lies between $n$ and $3n-14$, and classify the maximizing matrices with three ones in each row and column. For quadrilateral-free graphs on $2n$ vertices we determine the maximum number of perfect matchings and all extremal graphs when at most $n+k$ edges are allowed and $0\\le k\\le n$. Among connected toroidal cubic graphs of girth at least six the unique maximizer has biadjacency matrix $I+P_n+P_n^3$, where $P_n$ is the cyclic shift. We count its $2$-factors according to the number of cycles. We also determine the two largest counts for connected cubic translation graphs and the unique minimum of the permanent on the cyclic tridiagonal face of the doubly stochastic polytope.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.CO",
+        "math.RT"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.45314",
+      "url": "https://arxiv.org/abs/2612.45314",
+      "title": "An irreducible Markov chain on most parsimonious reversal sorting scenarios with large Metropolis--Hastings ratio",
+      "authors": [
+        "Bowen Li",
+        "Istvan Miklos"
+      ],
+      "abstract": "Sampling the most parsimonious reversal sorting scenarios of a signed permutation is a basic step in statistical studies of genome rearrangement. The Markov chain based on partial importance sampling can mix torpidly, because its Metropolis--Hastings ratio can decay exponentially with the size of the genome. For signed permutations arising in the infinite site model, the most parsimonious reversal sorting scenarios are in bijection with the successful pressing sequences of a black-and-white graph whose adjacency matrix has full rank over $\\mathbf{F}_2$. We prove the 4-reversal conjecture for pressable black-and-white graphs, in the following stronger form. Any successful pressing sequence can be transformed into any other one by a series of perturbations, each moving at most two vertices and at most one block of at most two consecutive vertices to new positions, so that all intermediate sequences are successful. We deduce the pressing game conjecture for graphs of arbitrary rank, where the sets of pressed vertices may differ. For $n\\ge2$ reversals we obtain an irreducible Markov chain with $14\\binom n2$ proposal descriptions. For the uniform distribution the Metropolis--Hastings ratio is one on every proposed transition between distinct scenarios. The proof is an induction on the number of vertices. Sequences that share a proper prefix set are connected by induction. In a smallest counterexample we choose the first vertex $x$ of one sequence and the last vertex $t$ of a sequence in another component so as to minimize the number of vertices in the all-white components left after pressing $x$ and deleting $t$. We also prove that the relation of sharing a nonempty proper prefix set generates at most two equivalence classes. We show that the 4-reversal conjecture fails if 4 is replaced by 3, even for simplified overlap graphs of permutations from the infinite site model.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.CO",
+        "cs.CC",
+        "cs.DM"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.44733",
+      "url": "https://arxiv.org/abs/2612.44733",
+      "title": "Direction, volatility and leverage in Chatterjee's rank correlation",
+      "authors": [
+        "Karl Friedrich Siburg"
+      ],
+      "abstract": "Chatterjee's rank correlation $ξ$ quantifies how well a random variable $Y$ can be predicted from $X$, but not whether this concerns the direction or the size of $Y$. Using the reflections of the unit square, we decompose $ξ$ orthogonally into four parts, which we call direction, volatility, leverage and feedback. The decomposition holds for every copula, and each part can be expressed by $ξ$-coefficients of the variables and their magnitudes. Spearman's $ρ$ and Blomqvist's $β$ depend only on the direction, and we determine the exact regions of the directional part together with either of them. We then study the set of all possible values of the four parts. It is compact and convex, but not a polytope, and the pair of volatility and leverage ranges exactly over a quadrilateral. If the later magnitude is a function of the present value, we determine all possible values of the four parts by solving an optimal transport problem. Finally, we consider volatility models $Y=σ\\varepsilon$. For Gaussian $\\varepsilon$ they attain the whole quadrilateral except for two of its edges, whereas for a given law of the volatility $σ$ the sum of the volatility and the leverage part is bounded by a constant for which we give an explicit formula.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.45336",
+      "url": "https://arxiv.org/abs/2612.45336",
+      "title": "Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees",
+      "authors": [
+        "Dante Kalise",
+        "Lucas M. Moschen",
+        "Grigorios A. Pavliotis"
+      ],
+      "abstract": "Mean-field control defines a control law for large populations by considering the continuum model. In practice, however, only the agents are observed, whereas the law designed on this model uses their density. We study how to implement the control law for noisy interacting agents on a periodic domain whose mean-field limit is a Wasserstein gradient flow, using a finite-rank feedback control that locally stabilizes a chosen stationary state of the McKean-Vlasov equation at any prescribed rate $δ> 0$. The feedback is evaluated through finitely many empirical moments of the agents' positions, so no density is estimated. We prove that, for initial configurations near the target, the expected squared Wasserstein distance between the empirical measure and the target decays at any rate below the designed closed-loop spectral gap until it reaches the sampling error, and stays at this level on time horizons exponentially long in the number of agents. The guarantee persists, with an additional term quadratic in the perturbation size, under bounded errors in the empirical moments, bounded disturbances and bounded model mismatch. Simulations of an unstable ring formation and of bounded-confidence opinion dynamics illustrate the result, including comparisons with a feedback based on kernel density estimation and with an open-loop optimal control.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.OC",
+        "math.NA",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.43697",
+      "url": "https://arxiv.org/abs/2612.43697",
+      "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+      "authors": [
+        "Chunjing Xiao",
+        "Yunshu Zhang",
+        "Haoyuan Wang",
+        "Fei Xie",
+        "Jin Zhang",
+        "Chong Tang",
+        "Ying Ma"
+      ],
+      "abstract": "Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limiting their ability to preserve temporally relevant long-range evidence while explicitly capturing fine-grained structural evolution across snapshots. Moreover, directly extending the historical observation window may introduce irrelevant information and excessive computational cost. To address these challenges, we propose CHGNN, a Context-Aware Hierarchical Graph Neural Network that jointly captures long- and short-term dependencies for edge-level anomaly detection in dynamic graphs. For long-term modeling, CHGNN employs a temporal-decay graph diffusion strategy that assigns larger sampling budgets to recent snapshots and smaller budgets to distant ones, and then connects the sampled subgraphs through shared target nodes to construct a compact global graph. This design enables efficient cross-temporal information propagation while suppressing less relevant historical information. For short-term modeling, a context-aware hierarchical aggregation mechanism treats adjacent snapshots as contextual environments to encode fine-grained structural transitions, while attention-based propagation on the global graph captures long-term structural evolution. A learnable feature-wise gating module subsequently integrates the complementary short- and long-term representations for anomaly scoring. Experiments on five benchmark datasets against twelve representative baselines under three anomaly ratios show that CHGNN achieves the highest mean AUC across all evaluated settings. Ablation and sensitivity analyses further confirm its effectiveness and robustness.",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.LG",
+        "cs.SI"
+      ],
+      "tags": [
+        "dynamic graph",
+        "graph neural network"
+      ]
+    },
+    {
+      "id": "2612.43960",
+      "url": "https://arxiv.org/abs/2612.43960",
+      "title": "CommunityMix: Pretraining Data Mixture through Metadata Community Detection",
+      "authors": [
+        "Chloe Eggleston",
+        "Obed Junias",
+        "Maria Leonor Pacheco"
+      ],
+      "abstract": "Pretraining data mixture methods rely on domains, subsets of the pretraining data whose proportion weights are to be optimized. Methods to induce these domains range from using each constituent corpus as a domain to imposing them from an external taxonomy using a classifier, yet neither of these adapts to the structure of the corpora themselves. We propose CommunityMix, a mixture method that partitions pretraining corpora based on their metadata. We find that common pretraining corpora are organized along text-assortative metadata networks, which can produce meaningful domains through the nested stochastic block model. Optimizing on domains from Reddit's affiliation network and C4's webgraph outperforms both their unmixed distributions and classifier-based methods on DataComp-LM CORE, while also enabling fine-grained analysis of which regions of each corpus drive downstream behaviors.",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SI"
+      ],
+      "tags": [
+        "stochastic block model",
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.43450",
+      "url": "https://arxiv.org/abs/2612.43450",
+      "title": "Efficient edge centrality measures based on matrix functions of the line graph",
+      "authors": [
+        "Francesca Arrigo",
+        "Nikita Deniskin",
+        "Alessandro Filippo",
+        "Francesco Zigliotto"
+      ],
+      "abstract": "Centrality measures in networks are predominantly defined for nodes but can readily be adapted to handle subgraphs and, more specifically, edges. In this work we show that walk-based edge centralities, defined in terms of the adjacency matrix $W$ of the line graph associated with a network $G$, can be obtained via straightforward algebraic manipulations from centralities and communicability indices defined using the adjacency matrix or the signless graph Laplacian of $G$, two matrices of much smaller size than $W$. The algebraic identities we prove are then leveraged to develop algorithms for the computation of edge walk-based centrality indices that are significantly cheaper, both in time and memory, than strategies working on $W$. Numerical experiments on synthetic and real-world networks validate our findings.",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.SI",
+        "math.NA"
+      ],
+      "tags": [
+        "graph Laplacian",
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.43505",
+      "url": "https://arxiv.org/abs/2612.43505",
+      "title": "Spanning Trees with Few Leaves in 2-Connected Cubic Graphs",
+      "authors": [
+        "Mingyuan Ma",
+        "Haoqian Pan"
+      ],
+      "abstract": "Every simple 2-connected cubic graph on $n$ vertices has a spanning tree with at most $\\max\\{2,\\lceil n/10\\rceil\\}$ leaves. We give a computer-assisted proof of this bound, which settles the conjecture of Goedgebeur, Ozeki, Van Cleemput and Wiener for $n>10$. Equality holds at every order $10k$ with $k\\ge2$. We first bound the cost of joining a spanning tree or a separating forest to the rest of a graph at two specified vertices. In a minimal counterexample, a partial matching meets the short cycles and controls the number of uncovered vertices. We use the Gallai--Edmonds decomposition to group the remaining cycles and join the groups into a tree. Finite enumerations verify local replacements and the existence of certain spanning paths.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.43521",
+      "url": "https://arxiv.org/abs/2612.43521",
+      "title": "On the minimum number of spanning trees in regular simple graphs",
+      "authors": [
+        "Shaohan Xu",
+        "Fengming Dong",
+        "Kexiang Xu"
+      ],
+      "abstract": "Let $τ(G)$ denote the number of spanning trees of a graph $G$. For each integer $d\\ge3$, let $\\mathcal C(n,d)$ be the class of connected $d$-regular simple graphs of order $n$ and set $c(d)=\\liminf_{n\\to\\infty}\\bigl\\{τ(G)^{1/n}:G\\in\\mathcal C(n,d)\\bigr\\}$. Answering a question of Alon [Random Struct. Algorithms 1 (1990), 175-181], we show that for every integer $d\\ge3$, $c(d)=\\big[(d+1)^{d-2}(d-1)\\big]^{1/(d+1)}$. In fact, the minimum of $τ(G)^{1/n}$ over $G\\in\\mathcal C(n,d)$ converges to $c(d)$ as $n\\to\\infty$. For every $G\\in\\mathcal C(n,d)$ we also obtain $τ(G)\\ge \\frac{dn}{(d-2)n+2}c(d)^n$, with equality if and only if $G\\cong K_{d+1}$. Moreover, we confirm Robson's conjecture that every connected simple graph of maximum degree at most $d$ and cycle rank $μ$ has at least $(d+1)^{2μ/d}$ spanning trees. Equality holds precisely for trees and for $K_{d+1}$.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.43633",
+      "url": "https://arxiv.org/abs/2612.43633",
+      "title": "COBRA: Certificate-Oriented Borůvka Algorithm for Exact Euclidean Minimum Spanning Trees from Nearest-Neighbor Lists",
+      "authors": [
+        "Allan V. C. Quadros",
+        "André L. F. Cançado"
+      ],
+      "abstract": "The Euclidean minimum spanning tree of a set of points is the spanning tree of smallest total edge length. Exact codes that build it with Borůvka's algorithm search a spatial index in every round, to find for each point its nearest point in another component. Components only merge, so a lower bound on this distance that one round establishes remains valid in the later ones. We propose COBRA, an exact algorithm that uses this fact to replace most searches by conditions that we call certificates. A list of the nearest neighbors of each point, computed once and read in place of a search, gives the nearest point of another component while it contains one. Afterwards its last entry gives a distance within which the point has none, and a later search increases this distance also when it finds nothing. The point is skipped while its component has already found an edge to another component that is not longer. The same reasoning serves a whole node of the index, of any size, with one comparison or one search. We prove it exact, also when distances are tied. We implement it in parallel on a hierarchical grid and on a kd-tree, and on the grid we prove a near-linear bound on its cost, with high probability, under a density model. On sixteen data sets of 100,000 to one million points, with 1 to 20 threads on one computer, COBRA was faster than every other exact code tested, on every set and with every number of threads. The fastest other code took 1.22 to 3.22 times as long in two and three dimensions and 1.95 to 9.37 times as long in ten. With the certificates, at least 72 percent of the points of every set never started a search.",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.43103",
+      "url": "https://arxiv.org/abs/2612.43103",
+      "title": "HyperBall on the GPU, with Most of Its Error Removed",
+      "authors": [
+        "Alex Hodge"
+      ],
+      "abstract": "HyperBall estimates the closeness and harmonic centrality of every node of a large graph by passing HyperLogLog counters along its edges. We make it faster and more accurate. First, we show that the errors of the counts at successive steps are not independent noise: for one node, they form a random walk whose clock is the square of the ball's size. In an undirected graph that walk is known at two points, because a node's degree and the size of its component are both known exactly. Interpolating between them gives a correction with a closed form, which costs two more sums per node and no further passes over the graph. On five large web, citation and social graphs it cuts the average error by a factor of 5 to 11, so that counters of 64 bytes are more accurate than ordinary ones of 1,024. Second, we describe a GPU implementation for general graphs, which shares out hubs between threads and skips nodes whose neighbours have not changed. With 256 or 1,024 registers a laptop GPU is 12 to 21 times faster on those graphs than WebGraph, the reference implementation, on the same laptop's 20 threads.",
+      "published": "2026-12-27",
+      "categories": [
+        "cs.DC",
+        "cs.DS",
+        "cs.SI"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.43643",
+      "url": "https://arxiv.org/abs/2612.43643",
+      "title": "The exact threshold for the multiplicative permutation Tutte inequality",
+      "authors": [
+        "Zhuolong Li",
+        "Jun Ge",
+        "Tianlong Ma"
+      ],
+      "abstract": "In order to seek Conde-Merino-Welsh type inequalities for matroids, Beke, Csáji, Csikvári and Pituk defined the permutation Tutte polynomial $\\widetilde{T}_H(x,y)$ for any bipartite graph $H$. In his lecture note on the Tutte polynomial, Csikvári posed the problem of finding the smallest real number $x\\ge 0$ for which $\\widetilde{T}_H(x,0)\\widetilde{T}_H(0,x)\\ge 1$ for every bipartite graph $H$ without isolated vertices. In this paper, we completely solve this problem. This threshold is the unique real root of $2x^3-7x^2+7x-3=0$ and is approximately $2.2337519285$. The threshold is unchanged if parallel edges are allowed in $H$. The same threshold is valid for the local basis exchange graphs of spanning trees of connected planar multigraphs without loops or bridges. The proof uses a maximal matching among certain vertices of degree two and an estimate for complete bipartite graphs with leaves attached to a prescribed proportion of the vertices in each part. We also give a sufficient degree condition at $x=2$.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree",
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.43490",
+      "url": "https://arxiv.org/abs/2612.43490",
+      "title": "Matroid Valuations and the Geometry of Cyclic Flats",
+      "authors": [
+        "Miao Wang",
+        "Suijie Wang"
+      ],
+      "abstract": "We prove the conjecture of Hamre, Schröter, Vecchi and Verkama that the normalized volume of a connected matroid $M$ of rank $r$ on $n\\ge2$ elements satisfies ${V(M)\\ge\\binom{n-2}{r-1}β(M)}$, where $β$ is Crapo's beta invariant. Equality holds exactly for the minimal matroid and $U_{2,4}$. The difference is maximal precisely for sparse paving matroids. This proves Hamre's conjecture that a connected matroid is sparse paving if and only if its non-hook Schubert coefficients agree with those of the uniform matroid. On matroids without loops or coloops, normalized volume functions and their iterated commutators span the real invariant valuations that vanish on lower-dimensional base polytopes. For $r\\ge3$ and corank $q\\ge2$, we recover every point of the unlabeled coloopless paving face from $q-1$ Schubert coefficients. This number is optimal for affine recovery. On the face without loops or coloops in rank three, $n=8$ is the first size at which the dimension-$(n-1)$ Schubert vector fails to determine all invariant additive valuations. In the polytope of all labeled matroids of fixed rank on a given ground set, the smallest face containing any two vertices is affinely isomorphic to a cube. In the unlabeled polytope we characterize nested vertices and prove that every clique of them spans a simplex face. We determine the maximum number of cyclic flats in ranks three and four. Without a rank constraint the best sparse paving construction is asymptotically optimal for almost all ground-set sizes.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.43634",
+      "url": "https://arxiv.org/abs/2612.43634",
+      "title": "Two-Stage Matroid Selection under Distributional Ambiguity and Tail Risk",
+      "authors": [
+        "Yang Zhou",
+        "Yining Gu",
+        "Donglei Du",
+        "Hailin Sun"
+      ],
+      "abstract": "We study two-stage selection under a shared matroid constraint, with known rewards for early choices and uncertain rewards revealed before later choices. We show that matroids are exactly the independence systems for which the comonotonic coupling of any finitely supported nonnegative candidate marginals minimizes expected recourse for all feasible first-stage decisions over the corresponding stochastic-dominance envelope. On finite product spaces, a prescribed comonotonic law minimizes the expectation of every nondecreasing submodular objective over a closed ambiguity set if and only if it is admissible and its marginals are stochastically least. For matroid recourse, this condition gives a common worst distribution for expectation and lower-tail conditional value-at-risk (CVaR). With finitely supported least marginals, both robust models reduce exactly to stochastic selection problems with a scenario count linear in the total support size of these marginals. For general matroids, we derive structure-dependent approximation guarantees. Two scenarios admit an exact polynomial-time algorithm, whereas three rule out a deterministic PTAS even for graphic matroids unless $P=NP$. Under cardinality constraints, we give a deterministic EPTAS and show that a deterministic FPTAS would imply $P=NP$. Fixed-marginal experiments illustrate computational performance and the tradeoff between mean rewards and lower-tail protection.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.43726",
+      "url": "https://arxiv.org/abs/2612.43726",
+      "title": "A bivariate refinement of Speyer's $g$-polynomial of a matroid",
+      "authors": [
+        "Matthew H. Y. Xie",
+        "Ying Zhang",
+        "Michael X. X. Zhong"
+      ],
+      "abstract": "We introduce a bivariate polynomial $P_M(q,u)\\in\\mathbb Z_{\\ge0}[q,u]$ for every finite matroid $M$. When $M$ is loopless, $P_M(q,0)$ equals the $h$-polynomial $h_M(q)$ of the broken circuit complex of $M$. If $M$ is nonempty and has neither loops nor coloops, then Speyer's $g$-polynomial is given by $g_M(t)=(-1)^{c(M)}(-t)^r P_M(-t^{-1},t)$, where $r$ and $c(M)$ denote the rank and the number of connected components of $M$, respectively. For such a matroid $M$, let $M_k$ denote its rank-$k$ truncation. We show that, for fixed $r$, the polynomial $P_M(q,u)$ and the sequence of $g$-polynomials $g_{M_1}(t),\\ldots,g_{M_r}(t)$ determine each other. More generally, we associate a polynomial $Q_{M,N}(q,u)\\in\\mathbb Z_{\\ge0}[q,u]$ to each ordered pair of matroids $(M,N)$ on a common ground set, with $Q_{M,M}(q,u)=P_M(q,u)$. This extension leads to a deletion--contraction formula for $P_M(q,u)$. When $N$ is nonempty and loopless, we interpret the coefficients of $Q_{M,N}(q,u)$ as intersection numbers in the Chow ring of $N$. We further show that the homogenization of $Q_{M,N}(q,u)$ in $q$ and $qu$ to degree $\\operatorname{rk}(N)-1$ is Lorentzian after normalization. As a consequence, for every nonempty loopless matroid $M$ of rank $r$, the $g$-polynomials of its free extension and its truncations $M_k$ with $1\\le k<r$ have nonnegative, log-concave coefficients with no internal zeros. Finally, we prove Panzer's conjecture on the recurrence for the $g$-polynomials of the cycle matroids of complete graphs and express their coefficients in terms of Ward numbers.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.43386",
+      "url": "https://arxiv.org/abs/2612.43386",
+      "title": "The maximum $k$-th singular value of a graph",
+      "authors": [
+        "Yong Lu"
+      ],
+      "abstract": "For a graph $G$ of order $n\\ge k$, let $σ_k(G)$ be the $k$th largest singular value of its adjacency matrix. Write $c_k^*$ for the supremum of $σ_k(G)/n$ over all such graphs. In 2015, Nikiforov asked whether there is a constant $C>0$ such that $c_k^*>1/(2\\sqrt{k+C})$ for every $k\\ge3$. We answer this question in the affirmative. We prove that $c_k^*>1/\\sqrt{4k-2}$ for every $k\\ge3$ and $$ c_k^*=\\frac{1}{2\\sqrt{k-1}}\\qquad\\text{for every }k\\ge17. $$ For $r=k-1\\ge16$, the maximum of $σ_k(G)$ over graphs of order $n\\ge k$ differs from $n/(2\\sqrt r)$ by $O_\\varepsilon(r^{1/4}(\\log\\log r)^\\varepsilon)$ uniformly in $n$ for every fixed $\\varepsilon>0$. The difference is $O(1)$ whenever $n\\ge r+C_0r^{7/8}$ for an absolute constant $C_0>0$. Our construction uses symmetric sign matrices with unequal weights. We also prove that for $r\\ge64$ a symmetric sign matrix of rank $r$ with equal nonzero singular values exists if and only if $r$ is even or a square. For even $r\\ge64$ we construct such a matrix of order $O(r)$, which is best possible up to a constant factor.",
+      "published": "2026-12-27",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.43555",
+      "url": "https://arxiv.org/abs/2612.43555",
+      "title": "Tight Quantum Query Bounds for Maximum Matching",
+      "authors": [
+        "Tianhang Lu",
+        "Runtian Ren",
+        "Shengcai Liu",
+        "Ke Tang"
+      ],
+      "abstract": "We give a bounded-error quantum algorithm that finds a maximum matching in any simple undirected graph on $n$ vertices using $\\widetilde{O}(n^{3/2})$ queries to its adjacency matrix. This improves the $O(n^{7/4})$ upper bound of Kimmel and Witter and matches the $Ω(n^{3/2})$ lower bound up to polylogarithmic factors. The algorithm simulates a classical decision tree that assigns a weight to each query before seeing its answer. The tree learns a subgraph and certifies that its matching number equals that of the input graph. A matching dual normally requires every edge to have price at least one. We allow lower prices on unqueried pairs and control the total shortfall on a maximum matching without knowing its edges. In each batch, every pair that remains unqueried either has its allowed shortfall halved or receives a price above one from a dual solution. Summing the excess prices over a fixed maximum matching bounds the remaining error. Short walks on known edges and a common vertex partition let us encode odd-set prices compactly enough to bound the weighted cost of the tree.",
+      "published": "2026-12-27",
+      "categories": [
+        "quant-ph",
+        "cs.DS"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.42940",
+      "url": "https://arxiv.org/abs/2612.42940",
+      "title": "Transport problems and reduced $\\ell^p$-cohomology in degree one",
+      "authors": [
+        "Antoine Gournay"
+      ],
+      "abstract": "Amenability of a group can be interpreted as a transport problem (a criterion due to Følner which has recently been revisited by Cannon, Floyd \\& Parry). A short proof of this is presented here, together with an extension to $\\ell^p$-variants: the $\\ell^q$-cost of evacuating a finite set, where $q = p/(p-1)$, is the inverse of an $\\ell^p/\\ell^1$-isoperimetric ratio (Følner's criterion corresponds to $p=1$). These techniques are then used to study the reduced $\\ell^p$-cohomology in degree one of graphs and groups through transport problems in which the cost of a flow is its $\\ell^q$-norm. The cohomology vanishes exactly when transport through ``infinity'' is never cheaper. This is done by a duality between the transport metric and the Sobolev norms. Furthermore, a converse of a previous vanishing result is proved: on a group which is not virtually nilpotent, the cohomology vanishes if and only if the $\\ell^q$-cost between the distributions at time $n$ of random walks started at neighbouring points tends to $0$. For $p=2$ it is shown that the limit of these transport costs is given by free and wired effective resistances, and hence related to the first $\\ell^2$-Betti number.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.GR",
+        "math.PR"
+      ],
+      "tags": [
+        "effective resistance",
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.42595",
+      "url": "https://arxiv.org/abs/2612.42595",
+      "title": "Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review",
+      "authors": [
+        "Junda Ying",
+        "Lei Zhang",
+        "Peijie Zhou"
+      ],
+      "abstract": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined. Optimal transport based models are widely used for modeling these dynamics. This tutorial review examines how flow matching can be used to build simulation-free solvers for optimal transport, Schrödinger bridges, unbalanced transport, and branching models. We organize these solvers around two design choices. An endpoint coupling or semi-coupling specifies how mass is associated across observations. A conditional path describes how mass moves, diffuses, or changes along each paired trajectory. Marginalization relates these conditional dynamics to population-level velocity, score, and growth rate, allowing us to learn these fields by direct regression. We show how optimal transport couplings paired with displacement interpolation recover dynamic optimal transport, and how entropic couplings paired with Brownian bridges recover Schrödinger bridge dynamics. For unbalanced transport, we trace the progression from endpoint mass relaxation and prescribed velocity and growth paths to Wasserstein-Fisher-Rao matching, more general dynamic formulations, and stochastic branching approximations. We also discuss extensions to multiple marginals, latent representations, contextual couplings, and population-dependent dynamics. Throughout, we emphasize that recovering the intended variational solution requires the endpoint coupling and conditional paths to be jointly compatible with the transport problem.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.42630",
+      "url": "https://arxiv.org/abs/2612.42630",
+      "title": "Extremal and structural results on odd spanning trees",
+      "authors": [
+        "Hongzhang Chen",
+        "Gang Zhang",
+        "Jianxi Li"
+      ],
+      "abstract": "An odd spanning tree (OST) is a spanning tree in which every vertex has odd degree. Zheng and Wu (2025) proved that every graph \\(G\\) of even order \\(n\\) with \\(δ(G)\\ge\\frac{n}{2}+1\\) contains an OST. In this paper, we sharpen their result by showing that, for even \\(n\\ge10\\), the weaker condition \\(δ(G)\\ge\\frac{n}{2}-1\\) guarantees an OST apart from a few explicitly described families of exceptions. For graphs of even order with \\(δ(G)\\ge\\frac{n}{2}\\), we determine which edges belong to an OST. For arbitrary connected graphs, we establish a necessary and sufficient condition for a prescribed edge to belong to an OST in terms of perfect matchings in auxiliary graphs. We further prove that every edge of a biconnected chordal graph of even order belongs to an OST. For connected subcubic graphs of even order \\(n\\ge4\\), we show that the number of OSTs containing a prescribed edge set \\(F\\) equals the number of connected dominating sets of cardinality \\(\\frac{n}{2}-1\\) that cover every edge of \\(F\\). Finally, we extend Zheng and Wu's characterization of connected split graphs admitting no OST to graphs of even order with a dominating clique \\(D\\). We also determine exactly when \\(\\card D\\) and \\(G-D\\) guarantee an OST for every choice of edges between \\(D\\) and \\(G-D\\) that preserves domination.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.42881",
+      "url": "https://arxiv.org/abs/2612.42881",
+      "title": "A direct approach to transferring Poincaré inequalities from diffusions to Markov chains",
+      "authors": [
+        "Christophe Andrieu",
+        "Sam Power"
+      ],
+      "abstract": "For a probability distribution $π$, we develop a direct method for transferring strong and weak Poincaré inequalities from the $π$-invariant overdamped Langevin diffusion to a $π$-invariant Markov kernel $P$, with explicit constants. The method resolves the incompatibility preventing a direct comparison of Dirichlet forms by introducing a smoothing kernel $S$ and the decomposition $f=Sf+(f-Sf)$ of functions. The diffusion inequality is applied to $Sf$, a Fisher-information bound on $S$ controls its gradient, while a domination condition of the form $S\\leq D\\cdot P$ ensures control of the approximation error. For random walk Metropolis algorithms, we obtain explicit bounds that recover established parameter scalings under common assumptions and extend their scope to additional classes of targets. We also treat reversible Markov chains that locally dominate a ball random walk, with an application to a Gibbs sampler whose increments vanish near a cusp, for which we establish sharpness of the resulting bounds. We compare our estimates with existing results and examine the quantitative losses incurred by approaches based on isoperimetry and conductance.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.42785",
+      "url": "https://arxiv.org/abs/2612.42785",
+      "title": "Even delta-matroids with small beta invariants",
+      "authors": [
+        "Zhuo Li",
+        "Jiaxin Xie"
+      ],
+      "abstract": "We classify the even delta-matroids $D$ with $|β(D)|=2$ or $3$. The two classes are obtained from three and six delta-matroids, respectively, by twists and $2$-sums with series-parallel delta-matroids. When deleting an element disconnects a connected even delta-matroid $D$, we give a 2-sum decomposition of $D$ into a series-parallel network and connected proper minors $N_1,\\ldots,N_s$ satisfying $|β(D)|=\\prod_{i=1}^s|β(N_i)|$. The decomposition also gives a reduction for every prime value of $|β(D)|$.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.42921",
+      "url": "https://arxiv.org/abs/2612.42921",
+      "title": "A $(1-1/e-\\varepsilon)$ FPT Approximation for Submodular Maximization over Matroid Intersections, and Applications",
+      "authors": [
+        "Tanmay Inamdar"
+      ],
+      "abstract": "We study fixed-parameter approximation algorithms for maximizing a submodular function over the common independent sets of size exactly $k$ of $t$ matroids on a common ground set of $n$ elements. We give a deterministic $(1-1/e-\\varepsilon)$-approximation for nonnegative submodular functions in time $n\\cdot 2^{O((tk^2/\\varepsilon)\\log(tk/\\varepsilon))}$. The same ratio and running time hold if the solution may have any size at most $k$. The ratio $1-1/e$ cannot be improved by a deterministic algorithm in time FPT in $k$ in the value oracle model, whereas in polynomial time, only much smaller ratios are known, and if the size must be exactly $k$, no constant ratio is achievable already for $t\\le 2$, under standard assumptions. Our algorithm is a discretized version of the continuous greedy algorithm. To keep the solution feasible, it branches over small sets of candidates in the spirit of representative families, which we compute using independence oracles. We also sketch extensions to knapsack constraints, and derive applications to monotone objectives over common bases of two matroids, exact fairness constraints, and clustering with matroid and budget constraints, such as a $(1+2/e+\\varepsilon)$-approximation for Matroid Median with a knapsack constraint. Finally, all our results hold for $t$-matchoids, which generalize intersections of $t$ matroids.",
+      "published": "2026-12-26",
+      "categories": [
+        "cs.DS"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.42860",
+      "url": "https://arxiv.org/abs/2612.42860",
+      "title": "Thermodynamics of random networks of finite size as multicomponent gases: chemical potentials and degree distributions",
+      "authors": [
+        "Egor O. Vasilenko"
+      ],
+      "abstract": "Random networks with several node types describe systems ranging from mixtures of molecules and cell populations to ecological guilds and social groups. Their links are binary degrees of freedom whose energies depend on the types of the two endpoints, while the number of nodes of each type is fixed. I develop an exact thermodynamic description of such networks at finite N. The partition function factorizes over blocks of species pairs: at the level of links the model is an ideal Fermi gas, while at the level of nodes it is a multicomponent nonideal lattice gas with conserved species populations. I derive the entropy, energy, chemical potentials, the free energy of inserting one node, and exact degree laws. Quenched species labels are distinguished from an annealed composition with mixing entropy. The canonical and fixed-edge ensembles are compared, including their binomial, hypergeometric, and sparse Poisson limits. Monte Carlo simulations confirm the results and use the same ensemble to compare several structural representations: normalized Laplacian spectra, species modularity, Ruelle-Bowen walks, branching thresholds, and the giant component. For positive interaction energies, cooling can fragment an initially dense graph because link entropy stabilizes it at high temperature; this is the analogue of entropy-driven association on heating. A matrix with all entries negative remains dense at every positive temperature, so its giant component never disappears; attractive bonds alone do not produce the thinning transition. The finite-N baseline connects network thermodynamics with chemical solutions, biological organization, and collective behavior in social systems.",
+      "published": "2026-12-26",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.dis-nn",
+        "cs.SI"
+      ],
+      "tags": [
+        "normalized Laplacian"
+      ]
+    },
+    {
+      "id": "2612.42591",
+      "url": "https://arxiv.org/abs/2612.42591",
+      "title": "Memory-Sample Tradeoffs in High-Dimensional Statistics",
+      "authors": [
+        "Ankit Pensia",
+        "Devansh Gupta",
+        "Kabir Aladin Verchand",
+        "Vatsal Sharan",
+        "Atreya Vedantam"
+      ],
+      "abstract": "We study the space complexity of single-pass streaming algorithms in a variety of high-dimensional statistical problems. In particular, we consider a restricted family of non-Gaussian Component Analysis (NGCA) instances which match $2m-1$ moments with the standard $d$-dimensional Gaussian distribution {and satisfies a smoothing condition}. For this testing problem, we show that any single-pass streaming algorithm using $N$ samples must use $Ω(d^{2}/N^{2/m})$ bits of memory. We instantiate this generic result to obtain super-linear memory lower bounds in a number of modern problems including: learning Gaussian mixture models, robust mean estimation, mean estimation from missing not at random data, and estimation of Wasserstein distances in the spiked transport model. For sparse NGCA with a $k$-sparse hidden direction, we show an analogous $Ω(dk/N^{2/m})$ lower bound. Our proof relies on a continuous variant of the truncated branching program method developed by~\\cite{Raz17}; crucially, we extend the $L^2$ extractor-based approach of~\\cite{GRT18}, showing that our NGCA instances admit higher moment control, which in turn allows us to derive commensurately stronger memory-sample tradeoffs.",
+      "published": "2026-12-26",
+      "categories": [
+        "stat.OT",
+        "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.42931",
+      "url": "https://arxiv.org/abs/2612.42931",
+      "title": "Distributionally robust Kalman filter under adapted Wasserstein ambiguity",
+      "authors": [
+        "Beatrice Acciaio",
+        "Songyan Hou",
+        "Elias Kolleck"
+      ],
+      "abstract": "We develop a distributionally robust Kalman filter with uncertainty in the joint law of the state and measurement noises over the full horizon. The ambiguity set is an adapted Wasserstein-$2$ ball around a nondegenerate Gaussian nominal law, restricted to laws that satisfy an affine conditional moment structure and preserve the nominal mean and conditional-mean coefficients. These laws may be non-Gaussian and differ in their conditional covariances. We derive a tractable decomposition of the adapted Bures-Wasserstein distance in terms of conditional covariances. Using an adapted Gelbrich bound, we show that moment-matched Gaussian counterparts remain admissible. We establish strong minimax duality and prove the existence of a saddle point with an affine estimator and a Gaussian least-favorable law. We characterize the unique robust estimator through the unique least-favorable covariance, and derive an equivalent semidefinite program (SDP). Finally, we implement the SDP with $O(τ^{3.5}\\log(τ))$ computational complexity in the horizon $τ$, under suitable conditions.",
+      "published": "2026-12-26",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.42281",
+      "url": "https://arxiv.org/abs/2612.42281",
+      "title": "Unavoidable flats and minimal infinite hereditary families of matroids",
+      "authors": [
+        "Wayne Ge"
+      ],
+      "abstract": "Let $\\mathcal{F}$ be a hereditary family of simple matroids, that is, a family closed under taking flats. Fix $a\\ge1$ and assume that each $M$ in $\\mathcal{F}$ can be covered by a bounded number of flats of rank at most $a$, where the bound depends only on the rank of $M$. A set $\\mathcal{S}$ of matroids is unavoidable in $\\mathcal{F}$ if every member of sufficiently large rank has a flat in $\\mathcal{S}$. We prove that $\\mathcal{S}$ is unavoidable in $\\mathcal{F}$ precisely when it meets every minimal infinite hereditary subfamily of $\\mathcal{F}$. We conjecture that the only minimal infinite hereditary families of simple matroids are the class of free matroids and, for each finite field, the classes of projective and affine geometries. We show that this conjecture is equivalent to a weaker form of Geelen's Ramsey-type conjecture on unavoidable flats.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.42306",
+      "url": "https://arxiv.org/abs/2612.42306",
+      "title": "All Laplacian limit points",
+      "authors": [
+        "Elismar R. Oliveira"
+      ],
+      "abstract": "A real number is a Laplacian limit point if it is the limit of a sequence of pairwise distinct Laplacian spectral radii of graphs. Guo determined all of them below $\\mathfrak{h}_L=4.38297\\ldots$, and Wang, Wang and Brunetti conjectured that every real number $σ\\ge \\mathfrak{h}_L$ is a Laplacian limit point. We prove this conjecture, already for nested sequences of trees. The proof keeps the recurrence behind Shearer's theorem for the adjacency matrix but gives up the greedy choice of the branches. For $μ\\ge5.19$ we prove by hand that $μ$ is a limit point. For $\\mathfrak{h}_L<μ\\le9$ we use a finite certificate, checked in exact integer arithmetic, which also shows that linear trees suffice on this range.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.41684",
+      "url": "https://arxiv.org/abs/2612.41684",
+      "title": "PAPF: Phase-Aware Polynomial Filtering for Fixed-Point Acceleration",
+      "authors": [
+        "Shixin Zheng",
+        "Ling Liang",
+        "Haizhao Yang"
+      ],
+      "abstract": "We study phase-aware polynomial filtering (PAPF), a simple method for accelerating fixed-point iterations by exploiting the phases of local Jacobian eigenvalues. PAPF applies the degree-two filter $S_α=αI+(1-α)T^2$, with $α\\in(0,1)$, using two evaluations of the original operator per iteration; for a deterministic map it is the Lookahead update with two inner steps. For firmly nonexpansive operators with a nonempty fixed-point set, the filter preserves averagedness and fixed points, guaranteeing global convergence for every fixed mixing parameter. Beyond this setting, the improvement of the local convergence factor over the equal-cost baseline $T^2$ is governed by a criterion known from the analysis of Lookahead: for a differentiable map with Jacobian $G=J_T(z^\\star)$ and spectral radius $ρ\\in(0,1)$, an improvement is possible if and only if every dominant eigenvalue $ρe^{iθ_j}$ satisfies $\\cos(2θ_j)<ρ^2$. We show that for firmly nonexpansive operators this limits the asymptotic speedup in operator evaluations to less than $3/2$, compare the filter with relaxed Krasnosel'skii-Mann iteration at equal cost, and formulate parameter selection for the full spectrum as a one-dimensional convex problem. When the spectrum is unavailable, the parameter is selected from residuals alone, by a search over short residual probes or, with no additional operator evaluations, by re-estimating it in every step from the residuals of three consecutive steps. We apply the framework to primal-dual hybrid gradient iterations for quadratically regularized optimal transport and to the power method for nonsymmetric eigenvalue problems. Experiments on these applications and synthetic operators demonstrate reductions in operator evaluations in favorable spectral regimes and support the predicted dependence of acceleration on eigenvalue phase.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.41884",
+      "url": "https://arxiv.org/abs/2612.41884",
+      "title": "Simultaneous risk certification and robustness to distributional shift for scenario decisions",
+      "authors": [
+        "Giuseppe C. Calafiore"
+      ],
+      "abstract": "In the scenario approach, the sample used to compute a decision also serves to bound its risk of constraint violation. In this paper, we show that the same sample can also certify the robustness of the decision to distributional shift, as measured by the Wasserstein distance. We determine the exact worst-case risk over a Wasserstein ball centered at the sampling law, in terms of the probabilities that perturbations of each size cause violations. We then construct a distribution-free confidence band for these probabilities, simultaneously for all sizes, with no loss of confidence. The resulting risk bound holds for all Wasserstein radii at once, and is the smallest implied by the band. The band rests on a reduction to one sample compression, and extends to any prescribed family of nested tests. For ordered decision rules, essentially LP-type problems, a sharp binomial bound on the nominal risk holds over the entire family.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.OC",
+        "eess.SY",
+        "math.ST",
+        "stat.ML"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.41907",
+      "url": "https://arxiv.org/abs/2612.41907",
+      "title": "The limiting distribution of zeta paths",
+      "authors": [
+        "Zikang Dong",
+        "Bin Feng",
+        "Ruihua Wang"
+      ],
+      "abstract": "For $t$ uniform on $[T,2T]$, we study the polygonal path of $T^{-1/2}\\sum_{n\\le uT} n^{it}$, $0\\le u\\le1$. If $ρ_T\\colon[0,1]\\to[0,1]$ are increasing homeomorphisms independent of $t$, the paths composed with $ρ_T$ have no tight subsequence in the uniform topology. A change of time depending on $t$ yields a continuous limit formed by concatenating Fresnel arcs with random completely multiplicative coefficients. For each $r>2$ the quadratic Wasserstein distance in the $r$-variation norm is $O_r((\\log T\\log\\log T)^{-1/2})$. We obtain the same rate for the distribution function of the maximum modulus, uniformly in the threshold. Each limiting arc has infinite $2$-variation. The squared $2$-variation of the finite path differs from $(c_*t/(24T))\\log T$ by a term bounded in $L^1$, where $c_*=\\max_{z>0}4\\sin^2(z/2)/z$. The mean squared variation is $(c_*/16)\\log T+O(1)$. On the original time scale the paths converge in law to a càdlàg process in every fixed $L^p$, $1\\le p<\\infty$, jointly with evaluations at finitely many fixed times. A parametrized graph retains the order of traversal at each jump and satisfies the same Wasserstein bound in $r$-variation.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.NT",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.42052",
+      "url": "https://arxiv.org/abs/2612.42052",
+      "title": "Efficient Bregman Proximal Calculus and its Applications",
+      "authors": [
+        "Shida Wang",
+        "Jalal Fadili",
+        "Peter Ochs"
+      ],
+      "abstract": "In this paper, we propose a novel Bregman proximal gradient method with a variable Bregman divergence. The main bottleneck is evaluating the Bregman proximal mapping. For this, we start by developing a Bregman proximal calculus which enables us to efficiently evaluate the Bregman proximal mapping under low-rank perturbations. To demonstrate the design of this method, we consider two types of Bregman divergence: one that incorporates linear inequality constraints and another that uses a variable metric inspired by the 0SR1 scheme. Moreover, we prove the convergence of the inexact version of our algorithms under tractable criteria. The performance of our algorithms is demonstrated on several numerical experiments, including an unbalanced optimal transport problem and the Poisson linear inverse problem.",
+      "published": "2026-12-25",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.41078",
       "url": "https://arxiv.org/abs/2612.41078",
@@ -102,6 +865,24 @@
       "published": "2026-12-24",
       "categories": [
         "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.41489",
+      "url": "https://arxiv.org/abs/2612.41489",
+      "title": "Minimum-Weight Planar Bichromatic Spanning Trees",
+      "authors": [
+        "Sujoy Bhore",
+        "Joseph S. B. Mitchell"
+      ],
+      "abstract": "Let $P$ be a set of $n$ red and blue points in general position in the plane. A planar bichromatic spanning tree of $P$ is a straight-line spanning tree in which every edge joins points of different colors and no two edges cross (intersect). Our goal is to compute such a tree of minimum total edge length. Let $W(P)$ be the minimum weight of a bichromatic spanning tree when crossings are allowed. We give a deterministic $O(n^2)$-time algorithm that constructs a planar bichromatic spanning tree of weight at most $(3+2\\sqrt2)W(P)$. This significantly improves the $O(\\log n)$-approximation of Akitaya et al. (TALG 2025) and establishes that the ratio between the weights of a minimum planar bichromatic spanning tree and a minimum bichromatic spanning tree is bounded by a constant. On the hardness side, we show that, for every fixed $γ>0$, obtaining the approximation within a factor of $1+n^{-γ}$ is NP-hard, even for equally many red and blue points with polynomially bounded integer coordinates. If the smaller color class has $k$ points, we give an $n^{O(\\sqrt{k})}$-time exact algorithm, improving the $n^{O(k^5)}$ bound of Borgelt et al. (J. Discrete Algorithms, 2009). Our algorithm also finds a maximum-profit planar forest when the allowed edges have a small vertex cover. We use this extension to obtain a polynomial-time approximation scheme under a local matching bound and a condition on completing forests with short edges. Furthermore, we give another scheme for hierarchies of separated mixed clusters.",
+      "published": "2026-12-24",
+      "categories": [
+        "cs.CG",
+        "cs.DS"
       ],
       "tags": [
         "spanning tree"
