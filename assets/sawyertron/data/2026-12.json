@@ -1,8 +1,263 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-29T14:22:59+00:00",
+  "generated_at": "2026-12-30T14:24:30+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.46298",
+      "url": "https://arxiv.org/abs/2612.46298",
+      "title": "Deviation probabilities for global events in two dimensions (II): random walk on the torus",
+      "authors": [
+        "Orphée Collin",
+        "Serguei Popov"
+      ],
+      "abstract": "For the local times of the simple random walk on the two-dimensional torus up to a fixed time, we study deviation probabilities for monotone \\emph{global events} (events which, if they occur on a set, occur on all its subsets), such as ``the torus is covered''. We bound these deviation probabilities in terms of the typical behaviour of independent excursions on smaller disks, decoupling the excursions in different disks by means of soft local times. The probability of atypical failure of such an event is essentially the same as for independent excursions, treated in Part~I. For atypical occurrence, the torus is different: since the time is fixed, the total number of excursions on any given scale is very well concentrated, and changing it is expensive. For the cover time, we obtain moderate-deviation asymptotics and quantitative lower-tail bounds at every fixed positive multiple of the second-order scale; for the absence of covered disks of a given radius, we identify a regime where the power of $n$ in the decay exponent does not depend on the time.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.47168",
+      "url": "https://arxiv.org/abs/2612.47168",
+      "title": "On the First Return Time of the Linearly Edge Reinforced Random Walk",
+      "authors": [
+        "Riddhipratim Basu",
+        "Abhishek Dhar",
+        "Gady Kozma",
+        "Priyadharshini Velusamy"
+      ],
+      "abstract": "For the linearly edge reinforced random walk on $\\mathbb{Z}^d$, we study the tail of the first return time distribution. We show that on $\\mathbb{Z}$, the probability of no return to the starting point by time $n$ decays as $Θ(n^{-1/2})$, with the exponent independent of the initial edge weight $a>0$. It is well known that the linearly edge reinforced random walk can be represented as an annealed random walk in a random environment; our proof is based on a large-deviation analysis of the independent random environment for $\\mathbb Z$. We also show that on $\\mathbb{Z}^d, d \\ge 2$, the probability of no return by time $n$ is upper bounded by $n^{-1/2 + o(1)}$ at small $a$.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.46888",
+      "url": "https://arxiv.org/abs/2612.46888",
+      "title": "Plane spanning trees via constrained Delaunay triangulations",
+      "authors": [
+        "Zhiyuan Ma",
+        "Adam Sheffer",
+        "Osman Sinan Taskın",
+        "Youyou Wu"
+      ],
+      "abstract": "We prove that every set of $n$ points in the plane admits $O(88.77^n)$ plane spanning trees, improving upon the previous upper bound of $O(128.242^n)$. Our approach is based on partitioning the plane spanning trees according to their constrained Delaunay triangulations. We then reduce the problem of determining the size of each part to counting spanning trees of a planar multigraph.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.CO",
+        "cs.CG"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.47007",
+      "url": "https://arxiv.org/abs/2612.47007",
+      "title": "Cyclic Noncommutative Two-Valued Groups and Non-Backtracking Walks on Graphene and Fullerenes",
+      "authors": [
+        "V. M. Buchstaber"
+      ],
+      "abstract": "We apply two-valued groups to non-backtracking random walks on graphene, nanotubes and fullerenes. Conway's topograph links the commutative two-valued group of lax vectors studied by Buchstaber and Veselov to a noncommutative two-valued group acting on the directed edges of the Conway tree. Chekhov's projective turn correspondence and the normalized Hashimoto operator realize the same marked element of this group. We define the normalized character of a fullerene via its directed-edge representation. It determines the mean return probabilities of the walk and the length distribution of primitive zigzags. The Conway tree gives rise to a universal four-valent transition graph. We show that Kekulé structures of a fullerene correspond bijectively to eigenfunctions of its normalized Hashimoto operator with eigenvalue $-1/2$ taking values in $\\{-1,2\\}$. Sums of these eigenfunctions around hexagonal faces determine the Fries number. Both parameters of an infinite nanotube can be recovered from either rooted ball sizes or averaged return probabilities. Liu, Xiang and Zou proved the conjecture of Bille, Buchstaber, Coste, Kuriki and Spodarev that uniform random fullerenes converge locally weakly to graphene. We give a new proof and show that for each fixed $r\\geq 2$, with probability $1-O_r(N^{-9})$, at most $60π(10r+11)^2$ of the $N$ vertices have rooted radius-$r$ balls different from those of graphene. Far from pentagons, each such ball determines a unique cylindrical model. Under any coupling, the normalized characters converge almost surely to the graphene trace, uniformly on the unit ball of the group algebra weighted quadratically by word length. Each element of the kernel of the quotient map to the graphene algebra acts with uniformly bounded rank on all fullerenes. Almost surely, this kernel consists exactly of the finite sums whose normalized ranks tend to zero.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.CO",
+        "math.PR",
+        "math.RT"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.47175",
+      "url": "https://arxiv.org/abs/2612.47175",
+      "title": "Full-path overlap for directed polymers in strong disorder",
+      "authors": [
+        "Zi'an Li",
+        "Rongfeng Sun",
+        "Ran Wei",
+        "Hang Zhang"
+      ],
+      "abstract": "The directed polymer model is a disordered system in which a Gibbs change of measure for a random walk favours paths that collect large values from an i.i.d. space-time random environment. The model undergoes a transition from a weak disorder phase with diffusive paths to a strong disorder phase, where paths are expected to be superdiffusive, but two paths sampled independently in the same environment should collide at a positive fraction of times. Such full-path overlap results have previously been proved by Chatterjee (2019, arXiv:1806.04220) for a family of bounded disorder laws at low temperature, and by Bates and Chatterjee (2020, arXiv:1906.05502) for Gaussian disorder under a condition on the free energy. We extend these results to the entire strong disorder phase for disorder with finite exponential moments near zero. We also prove full-path overlap whenever the annealed free energy is infinite.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.47190",
+      "url": "https://arxiv.org/abs/2612.47190",
+      "title": "Achieving fairness with hard constraints in scheduling, matching, and matroid intersection",
+      "authors": [
+        "Shankar Balasubramanian",
+        "Bala Kalyanasundaram",
+        "Mahe Velauthapillai"
+      ],
+      "abstract": "We show that fairness can be achieved in deterministic polynomial time for the following settings: 1. Given an $r \\times s$ matrix whose entries are symbols $u \\in [n]$, permute entries in each row so that symbol $u$ occurs at least $C_{uk}$ times in column $k$, for all $u$ and $k$. If $C_{uk}$ is achievable, our algorithm provides a permutation that meets all requirements within additive error $O(\\log rs)$. We generalize to the case where symbols have different weights in $(0,1]$. 2. Consider a bipartite multigraph $G=(U,V,E)$ whose edges are colored and assigned weights in $[0,1]$. If a fractional $b$-matching is feasible, our algorithm provides a $b$-matching where the weight of each color falls short of its fractional weight by $O(\\log |E|)$. 3. We obtain the same guarantee when rounding a fractional common independent set of two matroids on a colored edge set $E$. The key idea is a new rounding procedure for finding a fair independent set in a collection of disjoint even cycles.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.DS",
+        "cs.DM",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.46398",
+      "url": "https://arxiv.org/abs/2612.46398",
+      "title": "Prescribed-time constrained distributed optimization over weight-unbalanced directed graphs: an enhanced zero-gradient-sum approach",
+      "authors": [
+        "He Wang",
+        "Guanrong Chen",
+        "Huifen Hong",
+        "Wenwu Yu"
+      ],
+      "abstract": "This paper studies the prescribed-time distributed optimization problem over weight-unbalanced directed graphs. To address the difficulty caused by graph imbalance, a distributed estimator is first designed to recover the left eigenvector associated with the zero eigenvalue of the Laplacian matrix within a prescribed time. Based on this estimator, an enhanced zero-gradient-sum optimization algorithm is proposed, which achieves prescribed-time convergence over weight-unbalanced digraphs while allowing free initialization of the optimization states. The convergence is accomplished in two stages. In the first stage, the estimator obtains the required left eigenvector exactly within the prescribed time $T_1$, and simultaneously each agent reaches the minimizer of its local cost function. In the second stage, neighbor interactions drive all agents to the global minimizer within another prescribed time $T_2$. Consequently, all agents reach the global optimum within the user-specified time $T_1+T_2$, without requiring special initialization. Furthermore, the proposed enhanced zero-gradient-sum framework is extended to equality-constrained distributed optimization over general directed graphs, in which only the local constraint matrices are required to be of full row-rank, consequently accommodating redundant constraints across agents. The effectiveness of the proposed algorithms is demonstrated through numerical simulations.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "Laplacian matrix"
+      ]
+    },
+    {
+      "id": "2612.47054",
+      "url": "https://arxiv.org/abs/2612.47054",
+      "title": "An $n^{O(\\log\\log n)}$-Time Algorithm for Strongly Regular Graph Isomorphism",
+      "authors": [
+        "Rana Dbouk",
+        "Joe Germany",
+        "Amer E. Mouawad",
+        "Sara Najem"
+      ],
+      "abstract": "We propose a deterministic algorithm that decides isomorphism of strongly regular graphs on $n$ vertices in time $n^{O(\\log\\log n)}$. For isomorphic inputs it returns an isomorphism and generators of the automorphism group within the same bound. This improves on the $n^{O(\\log n)}$ running time obtained in our resolution of two conjectures of Babai (arXiv:2612.24914). Both structural bounds behind that algorithm are asymptotically tight. Binary symplectic graphs have $n^{Θ(\\log n)}$ automorphisms, and even rigid strongly regular graphs can have Weisfeiler-Leman dimension $Θ(\\log n)$. The new algorithm compares sets of vertices before determining how their individual members move. Its main structural tool is a Restriction-or-Linear-Structure dichotomy in the spirit of Babai's Split-or-Johnson. A local search either finds a set of blocks of intermediate size or partitions a large set of blocks into smaller classes whose labels move under a single linear map. A key step is to recognize equal differences from correlations among four columns of the adjacency matrix before the characteristic of the field is known. An idea from statistical mechanics helps bound the cost of the search. We sample two independent rows subject to the same observations and use their overlaps to bound the conditional entropy of the remaining word. To control the recursion on linear maps, we encode sparse sets of vectors by pairwise independent binary columns with a fixed tag. Each successive sparse comparison reduces the logarithm of the ambient space size by a fixed factor. For sparse graphs we either recover an incidence structure and apply the dichotomy to generated subsystems or use overlapping lists of neighbors to grow a large connected component in $O(\\log\\log n)$ rounds.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.DS",
+        "cs.CC",
+        "math.CO",
+        "math.GR"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.46428",
+      "url": "https://arxiv.org/abs/2612.46428",
+      "title": "From stationarity to local radiality: Whittle--Matérn Gaussian random fields on closed Riemannian manifolds",
+      "authors": [
+        "Erik Jansson",
+        "Alexander Lewis",
+        "Mike Pereira"
+      ],
+      "abstract": "Whittle--Matérn Gaussian random fields are the counterparts, on compact Riemannian manifolds, of Gaussian random fields with a Matérn covariance function on $\\mathbb{R}^d$, and are defined as solutions to a specific stochastic partial differential equation. A natural question is whether stationarity and isotropy of the covariance carry over from the Euclidean setting to the Riemannian setting, and in what sense. If stationarity is defined as invariance under a group of isometries, then on a generic Riemannian manifold the isometry group is trivial, and the condition is vacuous. If the definition is taken to mean that the covariance depends only on the geodesic distance, which is what we refer to as radiality, then Whittle--Matérn fields are not included. Instead, we use the heat kernel to derive a local covariance expansion, and define a weaker property that we call local radiality. We show that Whittle--Matérn fields locally behave as their Euclidean counterparts up to a curvature-dependent correction involving the scalar and Ricci curvature. In particular, we demonstrate that on two-dimensional surfaces, anisotropic distortions of the field enter only at higher orders, explaining why Whittle--Matérn fields appear similar to their Euclidean counterparts.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.PR",
+        "math.DG",
+        "stat.CO",
+        "stat.ME"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.46621",
+      "url": "https://arxiv.org/abs/2612.46621",
+      "title": "The Bass martingale as the maximum entropy martingale",
+      "authors": [
+        "Mathias Beiglböck",
+        "Markus Zona"
+      ],
+      "abstract": "The Gaussian distribution has maximal entropy with a given variance budget. In analogy, we characterize the Bass martingale as the maximum entropy martingale with given initial and terminal distribution. More precisely, building on work of Dereich, we show that among all martingales with given initial and terminal laws, the Bass martingale has maximal coding complexity with respect to the $L^2$ distance. For win martingales, which start at a point and end in $0$ or $1$, it provides a new answer to Aldous' question for the most exciting game. We also exhibit that Dereich's coding complexity is linked to a specific relative entropy $h_D$ that is analogous to the one defined by Gantert. With these notions, we have the equality $\\mathrm{AW}_{2,\\mathrm{qv}}(\\mathbb{Q},\\mathbb{W})^2 = 2h_D(\\mathbb{Q}\\mid\\mathbb{W})$, where $\\mathbb{Q}$ is the law of a martingale, $\\mathbb{W}$ is Wiener measure and $\\mathrm{AW}_{2,\\mathrm{qv}}$ is the adapted Wasserstein distance with quadratic variation cost. This is analogous to Lassalle's identity $\\mathrm{AW}_{2,\\mathrm{CM}}(\\mathbb{Q},\\mathbb{W})^2 = 2H(\\mathbb{Q}\\mid\\mathbb{W})$ for Cameron-Martin costs and usual entropy, and implies Föllmer's inequality as well as the classical Gaussian Talagrand inequality.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.PR",
+        "cs.IT"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.46729",
+      "url": "https://arxiv.org/abs/2612.46729",
+      "title": "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
+      "authors": [
+        "Heather A. Harrington",
+        "Asgar Jamneshan",
+        "Leyi Jiang",
+        "Martin Keller-Ressel",
+        "Kelly Maggs",
+        "Maximilian Wiesmann"
+      ],
+      "abstract": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes. Additional biological input is provided by a gene regulatory network. Consistency with its regulatory relations constrains the dynamics of the inferred transport plan. Combined with the principle of least effort this is encoded in a discrete optimal transport problem with equal marginals. No assumption on a pre-specified SDE model is being made: the underlying process is Markovian with transitions determined by the transport plan. On a simulated Waddington landscape, we use a Hodge decomposition to distinguish cyclic motion from branching towards two terminal cell fates. In human dermal fibroblasts, GHOST recovers the known direction of cell-cycle progression in the first two principal components, using only the signs of RNA splicing and decay as regulatory input.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.OC",
+        "math.ST",
+        "q-bio.MN"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.46966",
+      "url": "https://arxiv.org/abs/2612.46966",
+      "title": "Gaussian entropic transport and trajectory reconstruction in Hilbert space",
+      "authors": [
+        "Nikitas Georgakis",
+        "Victor M. Panaretos"
+      ],
+      "abstract": "We study how to elicit a joint law governing the evolution of a random function when only its marginal laws at finitely many times are prescribed. This is the functional analogue of trajectory reconstruction, where only snapshots of an evolution can be inferred from data and one wishes to construct a compatible probability model. In our setting, the prescribed marginals are centred Gaussian measures with injective covariance operators on an infinite-dimensional separable Hilbert space. For each pair of such marginals, we consider quadratic entropic optimal transport with a non-product reference law that encapsulates the form of temporal dependence to be favoured. Since Gaussian references with the prescribed marginals can be singular with respect to their product, we first characterise the class of Gaussian couplings of finite relative entropy with respect to such a reference and show that the unique minimiser among all couplings is Gaussian. Its correlation operator is an explicit trace-class perturbation of that of the reference. The formula extends to suitable exponential tilts of a Gaussian reference. Moreover, the optimal coupling can be recovered as a limit of solutions to successively refined finite-dimensional problems. On a finite tree, assembling optimal couplings along the edges yields a unique optimiser whenever the reference is Markov on that tree with the prescribed marginal at every vertex. For a temporal grid, in particular, mixing the conditional bridges of the reference process according to the optimal grid law induces a law on paths. This law solves the dynamic Schr{ö}dinger problem for the path reference tilted by the quadratic grid cost. A case study with a Hilbert-valued Ornstein--Uhlenbeck reference reveals how the observation grid shapes the dynamics inherited by the reconstruction.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.ST",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.46993",
+      "url": "https://arxiv.org/abs/2612.46993",
+      "title": "Stability of entropic maps with statistical applications",
+      "authors": [
+        "Kengo Kato",
+        "Boyu Wang"
+      ],
+      "abstract": "Entropic regularization provides a computationally efficient approximation to classic optimal transport problems. For the quadratic ground cost and marginals on $\\mathbb{R}^d$, an entropic variant of the Brenier map is obtained by taking the barycentric projection of the entropic optimal coupling, which we call the entropic map. In this work, we study stability of entropic maps when both marginals vary, where the target is the (unregularized) Brenier map. Under a strongly convex Brenier potential with Lipschitz gradient, we establish a novel stability bound for entropic maps, which enables decoupling the regularization parameter and sampling errors when applied to empirical estimation. When independent samples of size $n$ from both marginals are available, our stability bound yields $O(n^{-2/d})$ rates in $d > 4$, under the squared $L^2$-norm with respect to the population input marginal, for the plug-in empirical entropic map with a suitably vanishing regularization parameter. We also establish error bounds that take into account early stopping of the Sinkhorn algorithm.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.44321",
       "url": "https://arxiv.org/abs/2612.44321",
@@ -105,6 +360,25 @@
         "cs.NE",
         "math.OC",
         "physics.geo-ph"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.45462",
+      "url": "https://arxiv.org/abs/2612.45462",
+      "title": "Stationary measures on compact abelian groups",
+      "authors": [
+        "Josh Frisch",
+        "Itamar Vigdorovich"
+      ],
+      "abstract": "A dynamical system $Γ\\curvearrowright X$ is called stiff if every probability measure on $X$ which is stationary under some non-degenerate probability measure $μ$ on $Γ$ is $Γ$-invariant. We give a short and elementary proof that the action of $\\mathrm{SL}_d(\\mathbb{Z})$ on the torus $\\mathbb{T}^d$ is stiff, for all $μ$, thereby resolving a problem of Furstenberg. This is a special instance of a general framework we develop, which yields an equidistribution criterion for stiffness independent of $μ$. Our results thus require no moment or entropy assumptions on $μ$. They naturally extend to solenoids in arbitrary characteristic, to nilmanifolds, and to smaller acting groups. Furthermore, we show that in many cases stiffness for one $μ$ implies stiffness for all $μ$. Interestingly, this \"one-for-all\" phenomenon fails in more general settings, including affine actions, homogeneous actions $Γ\\curvearrowright G/Λ$, and equidistribution of random walks on $\\mathbb{T}^d$.",
+      "published": "2026-12-28",
+      "categories": [
+        "math.DS",
+        "math.GR",
+        "math.PR"
       ],
       "tags": [
         "random walk"
@@ -247,6 +521,22 @@
       "categories": [
         "math.OC",
         "math.NA",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.46921",
+      "url": "https://arxiv.org/abs/2612.46921",
+      "title": "Effective geodesic statistics and spectral fluctuations on Weil--Petersson random surfaces",
+      "authors": [
+        "Tian Huang"
+      ],
+      "abstract": "We study smoothed Laplace eigenvalue counts on closed hyperbolic surfaces of genus $g$ sampled from Weil--Petersson measure. Fix a spectral parameter $τ>0$ and a nonzero real even Schwartz function with compactly supported Fourier transform. For every deterministic $L=L(g)\\to\\infty$ with $L=o(\\log g)$, the centered and normalized count at scale $1/L$ near $τ$ converges to the standard normal law in $1$-Wasserstein distance at rate $O(\\sqrt{L/\\log g}+1/L)$. Shifting the center to $τ+b/L$ on the same random surface yields a stationary Gaussian limit in $1$-Wasserstein distance on $C(I)$ for every compact interval $I$ of shifts $b$. The proof compares weighted factorial moments of simple closed geodesic lengths with their Poisson counterparts as the order and length cutoff grow. We also prove a central limit theorem for weighted counts of prime geodesics and their iterates with norms in $(X,X+H]$ when $X\\to\\infty$, $\\log X=o(\\log g)$, $1\\le H\\le X$ and $H/\\log X\\to\\infty$.",
+      "published": "2026-12-28",
+      "categories": [
         "math.PR"
       ],
       "tags": [
