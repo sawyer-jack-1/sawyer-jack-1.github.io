@@ -1,8 +1,279 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-30T14:24:30+00:00",
+  "generated_at": "2026-12-31T14:22:56+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.47507",
+      "url": "https://arxiv.org/abs/2612.47507",
+      "title": "Collatz survivor histories as a random walk with a wall",
+      "authors": [
+        "Siddharth Sharma"
+      ],
+      "abstract": "The multiplicative-survivor ensemble of the Collatz map is, exactly, the law of a random walk with geometric steps killed at the origin. This identification yields a closed theory of the ensemble. Its survival function obeys an exact one-step flow, which in Hopf--Cole variables is a lattice analogue of Polchinski's equation, and the conditioned history law is an explicit Markov chain. The zero-drift exponential tilt has normalizer $e^{F(1)}$, the pressure of Part~I, and gives $Z_r\\le e^{rF(1)}$ for every $r$. The Sparre Andersen identity gives the sharp asymptotics $Z_r\\simeq r^{-3/2}e^{rF(1)}Φ(\\{rκ\\})$ with an explicit oscillating prefactor, and an explicit harmonic function of the killed walk identifies the critical state as a Bessel-$3$ Doob transform. At the critical state the reduced denominator is given by an exact identity, the translation term of the affine blocks is irrelevant, and the common divisor obeys an exact modular selection rule. Exact computation to horizon $12\\,000$ and an integer sieve to $2^{34}$ confirm each prediction, and a Lean~4 companion formalizes the algebraic components.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR",
+        "cond-mat.stat-mech",
+        "math.DS",
+        "math.NT"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.48514",
+      "url": "https://arxiv.org/abs/2612.48514",
+      "title": "Interface fluctuations in two-type annihilating branching random walks",
+      "authors": [
+        "Daniel Ahlberg",
+        "Kalle Eriksson"
+      ],
+      "abstract": "We study two-type annihilating branching random walks on the integer line started with one blue particle on each negative site and one red particle on each nonnegative site. Particles of opposite colors annihilate upon contact. We show that, even when the dynamics do not preserve ordering, with blue particles to the left of red particles, the two populations are ordered with probability tending to 1. As a consequence, there is a well-defined interface separating blue and red, and we show that this interface fluctuates on the scale $t^{1/4}$ around a deterministic drift line determined by the branching rule. Moreover, we show that these fluctuations occur in both directions infinitely often, almost surely.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.47879",
+      "url": "https://arxiv.org/abs/2612.47879",
+      "title": "Sharp diffusivity bounds for dynamical percolation",
+      "authors": [
+        "Junchi Zuo",
+        "Yuval Peres"
+      ],
+      "abstract": "We study random walk on dynamical $\\operatorname{Ber}(p)$ bond percolation on $\\mathbb{Z}^d$, $d \\ge 11$, with $p \\in (0,1]$ and refresh rate $μ\\in (0,\\infty)$. For $0<p<1$, Peres, Stauffer, and Steif~\\cite[Theorem~3.1]{PSS} proved the annealed invariance principle (see also Andres, Gantert, Schmid, and Sousi~\\cite{AGSS}). The quenched invariance principle follows from the work of Biskup and Rodriguez~\\cite{BR}. At $p=1$ the walk is simple random walk. Gu, Jiang, Peres, Shi, Wu, and Yang~\\cite{GJPSWY} obtained a critical upper bound and a supercritical lower bound on the diffusion constant. We obtain matching upper and lower bounds on the diffusion constant of the limiting Brownian motion, uniformly in $p$ and $μ$. In particular, we show that at criticality the diffusion constant is of order $μ^{3/4}$ as $μ\\downarrow 0$, sharpening the bounds in~\\cite[(1.9)]{GJPSWY}. Our bounds further show that the critical window in $p$ has width of order $μ^{1/4}$.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.48148",
+      "url": "https://arxiv.org/abs/2612.48148",
+      "title": "Fibonacci Solitaire and the Arcsine Law",
+      "authors": [
+        "Alexander Gnedin"
+      ],
+      "abstract": "Fibonacci Solitaire is a simple game of chance which arranges a deck of $2n$ cards in couples and singletons. We show, by looking at the lowest card, that the times when the matching is perfect are distributed like zeros of the simple random walk. In particular, the last such time has the discrete arcsine distribution. A bijection translates this as a property of the number of elements in even cycles of a random permutation. By a recent result of Tang, the arcsine distribution appears as the time spent above zero by the walk driven by ascents and descents of a random permutation; we connect this result with the solitaire, and construct a bijection of permutations which takes the time above zero to the last time of perfect match. An essential step is a version of Sparre Andersen's rearrangement which acts on permutations, and preserves the number of descents and the last element. A further bijection matches the whole set of record times of a random walk associated with the permutation with the times of perfect match.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.47791",
+      "url": "https://arxiv.org/abs/2612.47791",
+      "title": "Signless Laplacian supersaturation for color-critical graphs",
+      "authors": [
+        "Zhenzhen Lou",
+        "Na Liu",
+        "Jianfeng Wang"
+      ],
+      "abstract": "Let $F$ be a fixed color-critical graph on $f$ vertices with $χ(F) = r + 1 \\geq 4$. Write $c(n, F)$ for the minimum number of copies of $F$ created by adding one edge to the Turán graph $T_{n,r}$. Among all $n$-vertex graphs $G \\not\\cong T_{n,r}$ with signless Laplacian spectral radius $q(G) \\geq q(T_{n,r})$, we prove that the minimum number of copies of $F$ is $c(n, F) - Θ_F(n^{f-3})$. For all sufficiently large $n$, we reduce this minimum to a comparison of a bounded number of explicit graphs. It is eventually a polynomial on each residue class modulo $r$. For $F = K_{r+1}$ the exact minimum is $(1 - 1/\\lfloor n/r\\rfloor)c(n, K_{r+1})$, and we characterize all graphs attaining it. This gives the bound conjectured by Zheng, Li and Fan [European J. Combin. 135 (2026) 104373] under a weaker spectral hypothesis, published in European Journal of Combinatorics, 2026, Vol. 135, Article 104373. For fixed $Λ> 0$, we show that if $N_F(G) \\leq Λn^{f-2}$, then every maximum $r$-cut of such a graph has part sizes $n/r + O_{F,Λ}(1)$ and $O_{F,Λ}(1)$ internal edges. The number of missing cross edges is at most the number of internal edges, and equality forces the part sizes to differ by at most one.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "signless Laplacian"
+      ]
+    },
+    {
+      "id": "2612.48058",
+      "url": "https://arxiv.org/abs/2612.48058",
+      "title": "Quantum Grand-Canonical Optimal Transport",
+      "authors": [
+        "Mihály A. Csirik"
+      ],
+      "abstract": "We study the quantum analogue of the grand-canonical optimal transport problem of Di Marino, Lewin and Nenna, in which the sum of the kinetic and interaction energies is minimized over all quantum states with a given one-particle density $ρ$ and a variable number of particles. We prove that for Coulomb repulsion in $\\mathbb{R}^3$ every bosonic or fermionic minimizer occupies only finitely many particle-number sectors. For spinless fermions, this answers an open question about the grand-canonical universal functional of density functional theory. We use a quantum version of $\\mathbf{c}$-monotonicity to bound the gap between any two occupied sectors of a minimizer and show that the quantum correction to the classical bound has optimal order. Even with two particles on average, a minimizer can have support $\\{1,N\\}$ for arbitrarily large $N$. By transferring one particle between sectors, we extend the finite support result to Riesz interactions $|x|^{-s}$ with $0<s\\leq2$. We also prove that, in each occupied $n$-particle sector of a minimizer, the average interaction of one particle with all the others is bounded by a constant $C$ independent of $n$. In addition, the sum of the interaction energy and the kinetic excess is at most $Cn$. The kinetic excess is the difference between the kinetic energy and the von Weizsäcker energy of the density. For Coulomb repulsion and continuous $ρ$, we derive a local lower bound on the kinetic excess of any minimizer, which is proportional to the expected number of pairs.",
+      "published": "2026-12-30",
+      "categories": [
+        "math-ph",
+        "cond-mat.stat-mech",
+        "math.PR",
+        "physics.chem-ph",
+        "quant-ph"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.48043",
+      "url": "https://arxiv.org/abs/2612.48043",
+      "title": "Spanning trees with at most $k$ leaves in a $K_{1,p}$-free graph",
+      "authors": [
+        "Weiyuan Zhang",
+        "Shaohan Xu",
+        "Kexiang Xu",
+        "Wenzhong Liu"
+      ],
+      "abstract": "For an integer $k\\ge 2$, a $k$-ended tree is a tree with at most $k$ leaves. Let $σ_k(G)$ be the minimum degree sum of an independent set of $k$ vertices in $G$. Ore's classical theorem gives a sufficient condition on $σ_2(G)$ for the existence of a Hamiltonian cycle. Similarly, it is natural to seek a sufficient condition on $σ_k(G)$ for the existence of a spanning $k$-ended tree. This problem is closely related to the Hamiltonian path problem, since a spanning $2$-ended tree is a Hamiltonian path. Ozeki and Tsugaki conjectured that for each pair of integers $p\\ge3$ and $k\\ge2$, if $σ_{k+1}(G) \\ge n-\\lfloor\\frac{k}{p-2}\\rfloor\\left(1-\\lfloor\\frac{p-2}{k}\\rfloor\\right)$, then there is an integer $N_0(k,p)$ such that every connected $K_{1,p}$-free graph $G$ of order $n\\ge N_0(k,p)$ has a spanning $k$-ended tree. In this paper, we prove this conjecture and give an explicit expression of $N_0(k,p)$.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "spanning tree"
+      ]
+    },
+    {
+      "id": "2612.48642",
+      "url": "https://arxiv.org/abs/2612.48642",
+      "title": "The paint number of random graphs",
+      "authors": [
+        "Hongfei Guo",
+        "Yunfan Wang"
+      ],
+      "abstract": "In 2026, Wang and Zeng asked whether the paint number of the random graph $G(n,p)$ is asymptotic to its chromatic number with high probability whenever $np\\to\\infty$. We answer this question in the affirmative. We write $G=G(n,p)$ and $d=np$. We prove that, with high probability, $\\frac{χ_{\\mathrm{P}}(G)}{χ(G)}\\le 1+O\\left(\\frac{\\ln\\ln d}{\\ln d}\\right)$ and, if $p\\le 1-\\varepsilon$ for some fixed $\\varepsilon>0$, $χ_{\\mathrm{P}}(G)-χ(G)=O_{\\varepsilon}\\left(\\frac{d}{(\\ln d)^2}\\right)$. To obtain the additive bound, we prove an exponential lower tail estimate for the independence number and apply it to induced subgraphs of different orders. For $p$ close to one, we give an online strategy that splits the classes of a given colouring in response to partial offers.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "random graph"
+      ]
+    },
+    {
+      "id": "2612.47612",
+      "url": "https://arxiv.org/abs/2612.47612",
+      "title": "Non-homogeneous random processes on trees with polynomial growth",
+      "authors": [
+        "Andrea Collevecchio",
+        "Tuan-Minh Nguyen",
+        "Jack Thatcher"
+      ],
+      "abstract": "We study the asymptotic behaviour of a random walk in an asymptotically symmetric random environment defined on a general tree with polynomial growth. We establish phase transitions between transience/recurrence, null recurrence/positive recurrence and weak transience/strong transience. The critical thresholds of these phase transitions are expressed in terms of two geometric parameters of the tree, the branching-ruin number and the polynomial growth exponent, which are related to the Hausdorff dimension and the Minkowski dimension of its boundary under a certain metric. Furthermore, we apply our results to show phase transitions between the recurrent and transient regimes of linearly edge-reinforced random walks and linearly vertex-reinforced jump processes with non-homogeneous reinforcement parameters.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.48357",
+      "url": "https://arxiv.org/abs/2612.48357",
+      "title": "Cutoff for the symmetric exclusion process under a single heat kernel bound",
+      "authors": [
+        "Qiqi Chen"
+      ],
+      "abstract": "We establish cutoff for the symmetric exclusion process on finite networks under a single heat kernel condition on the underlying random walk at a fixed positive multiple of its relaxation time t_REL. Whenever k^(N-k) approaches infinity, the process exhibits cutoff in both total variation and chi-squared divergence at time (t_REL / 2) log(k^(N-k)), with a mixing window of order t_REL. Our results strengthen those of Hermon, Kozma, and Salez by weakening the heat kernel assumption and removing restrictions on the relative growth rates of k and N-k. The proof combines a Wilson-type eigenfunction argument with factorial bounds on harmonic projections and spectral lower bounds on harmonic subspaces.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.48690",
+      "url": "https://arxiv.org/abs/2612.48690",
+      "title": "A simple polynomial-time list coloring algorithm for intersection of matroids",
+      "authors": [
+        "Kristóf Bérczi",
+        "Karthekeyan Chandrasekaran",
+        "Chandra Chekuri",
+        "Siyue Liu",
+        "R. Ravi"
+      ],
+      "abstract": "Let $M_1,\\dots,M_d$ be loopless matroids on the same ground set $E$, and let $χ(M_i)$ be the least number of independent sets of $M_i$ that partition $E$. Very recently, Aharoni, Berger, Joó, Kotlar and Ziv proved that $E$ can be colored by $1+\\sum_{i=1}^d(χ(M_i)-1)$ common independent sets. Arndt, Geelen and Swamy obtained the same bound and a polynomial-time algorithm when all but one of the matroids are representable. These results improve previous nonconstructive and constructive bounds. We describe a simple polynomial-time algorithm that uses $1+\\sum_{i=1}^d(χ(M_i)-1)$ colors for arbitrary matroids that are given by independence oracles. The algorithm works for the list coloring version, even when colors arrive online and the lists are unknown in advance.",
+      "published": "2026-12-30",
+      "categories": [
+        "cs.DS",
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.48747",
+      "url": "https://arxiv.org/abs/2612.48747",
+      "title": "Hermitian Spectra and Determinants of Tournaments",
+      "authors": [
+        "Gopinath Sahoo"
+      ],
+      "abstract": "Let $T$ be a tournament on $n$ vertices. The Hermitian matrix $A(T)$ is considered, where the $(u,v)$ entry is $1+\\ii$ when $u\\to v$, is $1-\\ii$ when $v\\to u$, and is $0$ on the diagonal; equivalently, $A=J-I+\\ii S$, where $S$ is the skew-symmetric adjacency matrix of $T$. Up to the factor $\\sqrt2$, this is the Hermitian adjacency matrix associated with the eighth root of unity $e^{\\iiπ/4}$, scaled so that all entries lie in $\\Z[\\ii]$. For the transitive tournament $T_n$, a closed form for the characteristic polynomial, an explicit eigenbasis, the spectrum $\\cot\\frac{(4\\ell+1)π}{4n}-1$, and a formula for $\\det A(T_n)$ are obtained. For general tournaments, $A(T)$ is shown to be nonsingular whenever $n\\not\\equiv1\\pmod 4$, the exact power of $2$ dividing $\\det A(T)$ is determined, and the minimum nonzero value of $|\\det A(T)|$ is identified for each $n$. Several structured families (regular, circulant, doubly regular, and the simple upset tournament) admit closed spectral and determinant formulas. The largest eigenvalue satisfies $λ_1(T)\\ge n-1$, with equality precisely for regular tournaments, and $\\min_Tλ_1(T)$ is determined for all $n\\not\\equiv0\\pmod4$, as well as for $n=4$ and (by computation) $n=8$. A switching operation across a dominating cut yields a unitary similarity of $A(T)$ and produces cospectral, nonisomorphic tournaments that are not converses. An upper bound $λ_1(T)<\\sqrt2\\,(n-1)$ is proved, and it is conjectured that $T_n$ maximises $λ_1$; this is verified exhaustively for $n\\le7$ and supported numerically for $n\\le16$.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.48824",
+      "url": "https://arxiv.org/abs/2612.48824",
+      "title": "When do complex adjacency eigenvectors draw a digraph? Level maps, twists and degeneracy",
+      "authors": [
+        "Versha Verma",
+        "Gopinath Sahoo"
+      ],
+      "abstract": "Sahoo [Linear Multilinear Algebra 69 (2021) 193--207] defined the complex adjacency matrix $\\cA(D)$ of an oriented graph $D$: an arc $(u,v)$ puts $1+i$ at $(u,v)$ and $1-i$ at $(v,u)$. He remarked that an eigenvector, plotted in the complex plane, draws a directed cycle. We ask how far such pictures can be trusted. Viewing $D$ as a gain graph gives $λ_1(\\cA(D))\\le\\sqrt2\\,ρ(G)$ for the underlying graph $G$, with equality exactly when $D$ has a homomorphism $\\ell$ to the directed $8$-cycle. The top eigenvector is then a \\emph{level map}: vertex $v$ has angle $-π\\ell(v)/4$ and radius $p_v$, with $p$ the Perron vector of $G$. It merges vertices with equal $\\ell$ and $p$, confuses levels equal modulo $8$, and holds no other information. For cycle digraphs the twist $Φ=(f-b)π/4$ determines the spectrum, so we recover Sahoo's results and describe all cospectral and counter-spectral pairs and eigenvalue multiplicities. In the directed $n$-cycle, the eigenvector drawing the regular $n$-gon lies about $n/4$ eigenvalues below the top, in a two-dimensional eigenspace when $4\\mid n$ and $n\\neq8$; the top one circles the origin about $n/8$ times. In any eigenspace of dimension at least two, any two vertices coincide under some unit eigenvector. We propose remedies: replacing the phase $π/4$ by $2π/m$, alias-free level maps for graded digraphs, layered drawings from unwrapped phases, and an arc-consistency score bounded below by $λ_1(\\cA(D))/(\\sqrt2\\,ρ(G))$. Finally, via an exact ground-state identity, we prove level maps stable: if a matching $F$ in a balanced digraph is reversed, the Perron mass at wrong levels is at most $27.4\\sum_{(u,v)\\in F}(p_u^2+p_v^2)/(ρ(G)-λ_2(G)-\\sqrt2)^2$, so errors at peripheral vertices hardly matter. Analysis and experiments suggest taking the smallest $m$ that avoids aliasing.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.CO",
+        "math.SP"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.47780",
+      "url": "https://arxiv.org/abs/2612.47780",
+      "title": "Quotient Wasserstein Barycenters: Existence, Consistency, and Joint Optimization Formulation",
+      "authors": [
+        "Zhuohao Cheng"
+      ],
+      "abstract": "Let $(X,\\mathsf{d})$ be a proper metric space and let $\\mathcal{G}$ be a closed subgroup of its isometry group. We study quotient Wasserstein barycenters, defined as Fréchet means on the quotient of $\\mathcal{P}_2(X)$ by the pushforward action of $\\mathcal{G}$. This notion is viewed as a combination of the classical Wasserstein barycenter and Wasserstein alignment due to Pal, Sen, and Wong 2026 We establish the existence of quotient Wasserstein barycenters for arbitrary probability laws with finite second moment, with giving a simple instance having non-unique quotient barycenters. We also establish the consistency of quotient Wasserstein barycenters under quadratic Wasserstein convergence of the underlying laws. We develop an equivalent joint optimization formulation that combines Wasserstein alignment and barycenter computation. By characterizing the joint minimizers, we show that every representative of a quotient barycenter is a classical Wasserstein barycenter of a suitably aligned lift. As an application, we prove that, on a complete connected Riemannian manifold with Ricci curvature bounded below, every quotient barycenter is absolutely continuous whenever the underlying law assigns positive mass to orbits of absolutely continuous measures. In the compact case, we further extend the Kim--Pass density estimate to quotient barycenters under a common density bound on a set of orbits of positive mass.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.PR",
+        "math.MG",
+        "math.OC"
+      ],
+      "tags": [
+        "Ricci curvature"
+      ]
+    },
+    {
+      "id": "2612.48733",
+      "url": "https://arxiv.org/abs/2612.48733",
+      "title": "Optimal fillings and the $Γ$-limit of light structures",
+      "authors": [
+        "Adolfo Arroyo-Rabasa"
+      ],
+      "abstract": "We determine the joint $Γ$-limit of stress and material for light elastic structures as the material volume vanishes, under exact volume and load constraints, on Lipschitz domains. We allow any finite convex superlinear stress cost with upper $p$-growth at infinity for $1 < p < \\infty$. Every stress-material pair of finite energy is recovered by connected Lipschitz designs that satisfy both constraints exactly. This answers a question of Babadjian, Iurlano and Rindler (2023). As a corollary we obtain the $Γ$-limit of the compliance, which answers a question of Bouchitté and Buttazzo (2001). The effective cost is the one conjectured by Bouchitté (2003), namely the convex envelope of the stress cost restricted to singular symmetric matrices. Since symmetric stress fields lack the optimal transport structure of fluxes in the scalar case, we extend Beckmann's least mass formulation to linear PDE constraints. For constant-rank operators $\\mathcal{A}$, we introduce normal and flat $\\mathcal{A}$-chains to study the well-posedness of the equation $\\mathcal{A} T = G$ under cost and volume minimization. We observe that the wave cone spans the field space precisely when every admissible $G$ has almost optimal fillings on arbitrarily small-volume or rectifiable carriers. We also identify algebraic controllability as the sharp condition for passing from small carriers to small closed supports in the recovery of concentrating $\\mathcal{A}$-free sequences. For first-order constant-rank systems we obtain the joint field-material $Γ$-limit by convexification on the associated wave cone. Applications include scalar conductivity, vectorial transport and crystal plasticity.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.AP",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.46298",
       "url": "https://arxiv.org/abs/2612.46298",
@@ -40,6 +311,61 @@
       ],
       "tags": [
         "random walk"
+      ]
+    },
+    {
+      "id": "2612.47276",
+      "url": "https://arxiv.org/abs/2612.47276",
+      "title": "Lollipop Graphs Maximize Cover Time",
+      "authors": [
+        "Ryan Aghazadeh"
+      ],
+      "abstract": "Which connected simple graph on $n$ vertices takes the longest to cover by simple random walk? Feige proved that the maximum expected cover time is asymptotic to $4n^3/27$. A lollipop, which is a clique with a path attached at one vertex, achieves this bound. We show that for every $n\\ge6$ the unique maximizer is also a lollipop, with roughly $2n/3$ vertices in its clique. This holds whether the walk starts at the worst vertex or from the stationary distribution. Brightwell and Winkler proved that lollipops maximize the expected time to hit a single vertex, and suspected that they also maximize the expected cover time. When $n\\equiv1\\pmod 3$, two lollipops tie for the hitting time. Which one has the larger cover time depends on how the walk starts. From the worst vertex it is the one with the smaller clique, and from a stationary start it is the other. More generally, we can ask the walk to visit only a chosen subset of the vertices. A subset of size one gives the hitting time, and the whole vertex set gives the cover time. For every size $r$, we find a graph and subset that together take the longest in expectation. The answer is again a lollipop. In fact, for $n\\ge9$ some lollipop takes longer just to reach the end of its path than any non-lollipop takes to cover. We also find the non-lollipop with the largest cover time and characterize all graphs within $o(n^2)$ steps of the maximum. The proof asks the walk only to visit a dense part of the graph and reach one distant vertex, and uses submodularity to bound the cost of visiting the rest. For $n<100$ it also uses a finite computer check. The three main theorems are verified in Lean 4.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.DM",
+        "math.CO",
+        "math.PR"
+      ],
+      "tags": [
+        "random walk",
+        "simple random walk"
+      ]
+    },
+    {
+      "id": "2612.47309",
+      "url": "https://arxiv.org/abs/2612.47309",
+      "title": "Fast and Trustworthy Minimum Cost Flows",
+      "authors": [
+        "Mohammad Abdulaziz",
+        "Thomas Ammer"
+      ],
+      "abstract": "We present a \\textit{fast and trustworthy} solver for minimum cost flows utilising certificate checking, formal verification of programs and heuristics in common minimum cost flow algorithms. We first use a theorem prover to formally verify the mathematics and algorithms behind minimum cost flows to produce a scaffolding for calling certifying oracles followed by certificate checking and a verified fallback, if applicable. To obtain oracles, we extend some algorithms from LEMON with the generation of certificates that assert the optimality of a returned flow or infeasibility of the problem. We add some heuristics to the oracles to improve caching and exploit the characteristics of specific instance families. With this approach to implementing mathematical software, we obtain a flexible and maintainable solver with correctness guarantee. In most cases, the guarantee's overhead decreases at scale, often getting below 10\\% and below 5\\% for the majority.",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.MS",
+        "cs.DS",
+        "cs.LO"
+      ],
+      "tags": [
+        "minimum cost flow"
+      ]
+    },
+    {
+      "id": "2612.47490",
+      "url": "https://arxiv.org/abs/2612.47490",
+      "title": "Uniqueness for the Beckmann problem with metric currents",
+      "authors": [
+        "Michele Circelli"
+      ],
+      "abstract": "Let $μ$ and $ν$ be probability measures with compact support in a proper geodesic metric space. We consider the Beckmann problem of minimising the mass among the metric $1$-currents, in the sense of Ambrosio and Kirchheim, whose boundary is $ν-μ$. Given a Kantorovich potential, let $A_+$ be the set of the points from which two different transport rays start, and $A_-$ the set of the points at which two different transport rays end. We prove that if $μ(A_+)=0$ or $ν(A_-)=0$ for at least one Kantorovich potential, then the Beckmann problem has a unique solution, and the transport density and the transport current do not depend on the optimal plan nor on the choice of the geodesics. No reference measure, curvature condition or non-branching assumption is needed. We show by examples that the hypothesis cannot be dropped, even for absolutely continuous measures, that it depends on the potential, and that it is not necessary. It holds in essentially non-branching spaces with the measure contraction property when one of the measures is absolutely continuous, and in $\\mathbb{R}^n$ and in the Heisenberg group also for some singular measures. As applications, we discuss the secondary variational problem, the summability of the transport density in spaces with the measure contraction property, and the Beckmann problem for horizontal measures in the Heisenberg group.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.AP",
+        "math.OC"
+      ],
+      "tags": [
+        "Beckmann problem"
       ]
     },
     {
@@ -256,6 +582,23 @@
       ],
       "tags": [
         "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.47426",
+      "url": "https://arxiv.org/abs/2612.47426",
+      "title": "The secondary variational problem and the transport density for the distance cost in the Heisenberg group",
+      "authors": [
+        "Michele Circelli"
+      ],
+      "abstract": "We consider the Monge-Kantorovich problem in the Heisenberg group $\\mathbb{H}^n$, with cost equal to the sub-Riemannian distance, for marginals with compact support. If one of the marginals is absolutely continuous, we prove that among all optimal plans there is exactly one that minimises the integral of the squared distance, that the horizontal transport density does not depend on the optimal plan, and that the Beckmann problem with the total variation norm has a unique solution. If the first marginal is absolutely continuous, we also prove that the plan which minimises the integral of the squared distance is induced by a map. Finally, if both marginals have densities in $L^p$, $1 \\leq p \\leq \\infty$, then so does the transport density. The proofs do not use any disintegration of measures. Their common ingredient is that the points from which two different transport rays start form a negligible set, which follows from the non-branching property and from the measure contraction property of $\\mathbb{H}^n$.",
+      "published": "2026-12-29",
+      "categories": [
+        "math.AP",
+        "math.OC"
+      ],
+      "tags": [
+        "Beckmann problem"
       ]
     },
     {
