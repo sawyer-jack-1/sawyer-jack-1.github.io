@@ -1,8 +1,268 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-31T14:22:56+00:00",
+  "generated_at": "2027-01-01T14:22:48+00:00",
   "source": "arXiv metadata API",
   "papers": [
+    {
+      "id": "2612.50288",
+      "url": "https://arxiv.org/abs/2612.50288",
+      "title": "Branching random walk with site exhaustion",
+      "authors": [
+        "Andreas Mignon",
+        "Alexandre Stauffer"
+      ],
+      "abstract": "We introduce a Branching Random Walk in an environment where the death-rate on each site depends on the whole history of the process. Given an infinite graph $G$, start a particle at the origin of $G$ and begin a branching random walk, where each particle jumps at rate $1$ and branchings into two particles at rate $λ$. Given any site $v$ of $G$ and time $t$, the odometer $Ψ_t(v)$ is defined as the number of particles born on $v$ before $t$ plus the number of jumps made by particles onto $v$ before time $t$. The death-rate of each particle on $v$ at time $t$ is of the form $\\varrho Ψ_t(v)^α$, where $\\varrho$ and $α$ are parameters. We prove several results about this process. In particular, we show that the behaviour drastically changes around the value $α=1$. When $α< 1$, we prove that for all large enough $λ$, the population survives with positive probability, whereas when $α> 1$ the population dies out almost surely for large $λ$. In the critical $α= 1$ case, the behaviour depends on the value of $\\varrho$. We also establish a non-monotone phase transition when $α> 1$, and local extinction for all parameters. Most of our results work for any bounded-degree graph for which there exists a supercritical phase for percolation. To complement, we also show the need for percolation by establishing that the process never survives on $\\mathbb{Z}$. Finally, we use the specific structure of $\\mathbb Z^d$ to give survival theorems at $λ$ fixed and $\\varrho$ small.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.49772",
+      "url": "https://arxiv.org/abs/2612.49772",
+      "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "authors": [
+        "Junda Ying",
+        "Zhiwei Zeng",
+        "Siyi Song",
+        "Muxin Hu",
+        "Peijie Zhou",
+        "Lei Zhang"
+      ],
+      "abstract": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "q-bio.QM"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.50853",
+      "url": "https://arxiv.org/abs/2612.50853",
+      "title": "Dependence structure and scaling limit of the Riemann-Liouville integrated telegraph process",
+      "authors": [
+        "Alessandra Meoli"
+      ],
+      "abstract": "We consider a fractional generalization of the classical telegraph process in which the displacement of a particle is described by the Riemann-Liouville integral of a telegraph signal with a fixed initial velocity and possibly unequal switching rates. We derive analytical expressions for the mean, variance and covariance of the process, making use of special functions of one and two variables. Particular attention is paid to the role of the order of integration in the large-time behavior of the variance and the correlation function. We investigate long-range dependence by examining the asymptotic decay of correlations when one observation time is fixed and the other tends to infinity. Finally, we investigate the weak convergence of the centered and suitably rescaled process in the space of continuous functions on the unit interval, equipped with the uniform norm.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "graph process"
+      ]
+    },
+    {
+      "id": "2612.49742",
+      "url": "https://arxiv.org/abs/2612.49742",
+      "title": "Target-Specific Semi-Supervised Learning under Complementary Label Coverage",
+      "authors": [
+        "Hengyao Xu",
+        "Tao Tan"
+      ],
+      "abstract": "Multi-site predictive models often face complementary label coverage, where each site's labeling propensity vanishes on positive-measure regions while their union covers deployment support. Such structural zeros disable single-site importance weighting and block local baseline extrapolation. In a general multi-site partially linear model, we establish point identification, sharp partial-identification intervals, a fiber $\\mathrm{TV}=0$ minimax lower bound, and the full-rank efficient influence function. In a two-site continuous Missing-At-Random experiment with uneven overlap $(κ_j)_{j=1}^d$, radii $(A,B)$, and a scalar predictor, the minimax excess risk scales as $1/n + \\min\\{A^2B^2, B^2/(nκ_{\\min}) + A^2/T + S_κ/(nT)\\}$. This rate separates $κ_{\\min}$ from the cumulative inverse overlap $S_κ$, which couples labeled and unlabeled samples. We further uncover a sharp adaptation dichotomy: unknown $(κ_j)_{j=1}^d$ and $H_0$ cost zero logarithmic penalty, whereas unknown $(A,B)$ incur a tight worst-case $Θ(\\log n)$ constrained-risk penalty with no extra $\\log d$ factor, attained by a shared-$\\hat{b}$ sign-gated median-of-means estimator. Simulations verify these transitions; same-baseline ablations on nonlinear, ACS, and PovertyMap data map empirical boundaries.",
+      "published": "2026-12-31",
+      "categories": [
+        "stat.ME",
+        "cs.LG",
+        "math.ST"
+      ],
+      "tags": [
+        "semi-supervised learning"
+      ]
+    },
+    {
+      "id": "2612.50563",
+      "url": "https://arxiv.org/abs/2612.50563",
+      "title": "A Hitting Set Lemma for HDX \\& Applications",
+      "authors": [
+        "Mitali Bafna",
+        "Dante Tjowasi"
+      ],
+      "abstract": "We show a hitting set lemma for high-dimensional expanders (HDX): for a $d$-dimensional $λ$-HDX $X$, given any fixed set $S$ of vertices with measure $μ$, the probability over $X(d)$ that a given $d$-face lies completely inside $S$ is at most $μ(μ+ d λ)^{d-1}$. This is a natural generalization of the hitting set lemma for expander graphs, and it also extends to sets over $k$-faces. Using this, we derive optimal Chernoff bounds for HDX that improve upon prior such bounds by Dikstein and Hopkins (FOCS 2024). As an application, we derive a gap-amplification statement for PCPs supported on HDX via the routing PCP framework of Bafna, Minzer, Vyas and Yun (STOC 2025), analogous to Dinur's procedure on expanders. This yields a new proof of the PCP theorem, albeit with size $n^{\\exp(O(\\log^\\star n))}$.",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.CC",
+        "cs.DM",
+        "math.PR"
+      ],
+      "tags": [
+        "expander graph"
+      ]
+    },
+    {
+      "id": "2612.51147",
+      "url": "https://arxiv.org/abs/2612.51147",
+      "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+      "authors": [
+        "Hai-Xiao Wang"
+      ],
+      "abstract": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.ST",
+        "math.PR",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "tags": [
+        "stochastic block model",
+        "community detection"
+      ]
+    },
+    {
+      "id": "2612.49528",
+      "url": "https://arxiv.org/abs/2612.49528",
+      "title": "Multicycles in matroids, oriented matroids, and valuated matroids",
+      "authors": [
+        "Jaiung Jun",
+        "Jeffrey Tolliver"
+      ],
+      "abstract": "In this paper, we provide a new unified module-theoretic cryptomorphism for matroids, oriented matroids, and valuated matroids by introducing a notion of \\emph{multicycles}. This further hints at a potentially new cryptomorphism for matroids with coefficients (in the sense of Baker and Bowler). As an application, we prove that our framework offers a natural generalization of morphisms between matroids with coefficients (in the sense of Jarra, Lorscheid, and Vital) in a module-theoretic way.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "matroid"
+      ]
+    },
+    {
+      "id": "2612.49654",
+      "url": "https://arxiv.org/abs/2612.49654",
+      "title": "On the maximal index of $\\mathcal K_{t,t}^{-}$-free unbalanced signed graphs of prescribed size",
+      "authors": [
+        "Zhihui Yang",
+        "Dan Li",
+        "Yuanyuan Chen"
+      ],
+      "abstract": "The extremal problem of determining the graphs with maximum spectral radius among all graphs with a prescribed number of edges was resolved by Rowlinson [Linear Algebra Appl. 110 (1988) 43--53]. Zhai, Lin and Shu [European J. Combin. 95 (2021) 103322] determined the maximum spectral radius of $K_{2,t}$-free graphs of sufficiently large prescribed size for $t\\ge3$. Recently, Fang, Lin and Zhai [Discrete Math. 349 (2026) 115299] extended this result to $K_{s,t}$-free graphs for all fixed integers $2\\le s\\le t$. The index of a signed graph is the largest eigenvalue of its adjacency matrix. For $2\\le s\\le t$, let $\\mathcal K_{s,t}^{-}$ be the family of all unbalanced signed graphs with underlying graph $K_{s,t}$. A signed graph is $\\mathcal K_{s,t}^{-}$-free if it contains no member of this family as a signed subgraph. Wang, Peng and Hou [Discrete Math. 349 (2026) 114871] determined the maximum index over all unbalanced signed graphs with a prescribed number of edges and characterized the extremal signed graphs. In this paper, we determine the maximum index among all $\\mathcal K_{t,t}^{-}$-free unbalanced signed graphs with $m$ edges, where $m\\ge3$ and $t\\ge3$. Up to switching isomorphism and the deletion of isolated vertices, there are at most two such extremal signed graphs.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.CO"
+      ],
+      "tags": [
+        "adjacency matrix"
+      ]
+    },
+    {
+      "id": "2612.49579",
+      "url": "https://arxiv.org/abs/2612.49579",
+      "title": "Uniqueness and dual attainment for constrained Monge-Kantorovich problems",
+      "authors": [
+        "Abbas Moameni",
+        "Remi Yvant Temgoua"
+      ],
+      "abstract": "In constrained optimal mass transport problems the dual problem may fail to be attained. In this work we study optimal transportation problems subject to finitely many additional linear constraints on the transport plan. We establish a non-degeneracy condition on the constraint functions under which the dual problem is attained, and we deduce the existence of optimal Kantorovich potentials and Lagrange multipliers. We also treat the boundary case of a single non-negative constraint, for which the non-degeneracy condition fails: we show that a linear error bound, which only involves the constraint and the marginals, guarantees dual attainment with an explicit Lagrange multiplier, and we apply this to the Monge problem for the cost $\\|x-y\\|$ with an arbitrary norm. Furthermore, we investigate the shape and the uniqueness of solutions of the primal constrained problem. We introduce a notion of $(c,W)$-extremality for the contact set of the cost perturbed by an optimal multiplier, and we show that it implies uniqueness of the optimal plan. If the source marginal is absolutely continuous, a twist condition on the perturbed cost yields a unique optimal plan, concentrated on the graph of a measurable map, while on closed manifolds a subtwist condition yields uniqueness.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.50034",
+      "url": "https://arxiv.org/abs/2612.50034",
+      "title": "The Entropy of the Score for Log-Concave Measures",
+      "authors": [
+        "Haozhou Zhang"
+      ],
+      "abstract": "We prove that the differential entropy of an isotropic log-concave random vector is at least that of its score, with equality precisely in the Gaussian case. We give a quantitative lower bound on the entropy gap in terms of the quadratic Wasserstein distance between the law of the vector and the standard Gaussian.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.50438",
+      "url": "https://arxiv.org/abs/2612.50438",
+      "title": "Optimal Rates of Distributional Approximation for Maximum Score Estimators and Choice of Maximizers",
+      "authors": [
+        "Masaaki Imaizumi",
+        "Hirofumi Ota"
+      ],
+      "abstract": "We study rates of distributional approximation for Manski's maximum score estimator in a binary choice model. The sample score typically has multiple maximizers, yet all measurable selection rules yield the same limiting distribution under cube-root normalization. Whether the choice of maximizer affects the accuracy of this approximation remains unclear. We first establish a distributional approximation error of order $n^{-2/3}$ in both the first Wasserstein distance and the total variation norm by selecting the maximizer with the largest projection onto an independent uniform direction. This rate is faster than the classical Berry--Esseen rate for standardized sums. We then show that fixing the direction yields an error of order $n^{-1/3}$, whereas randomizing its sign with equal probabilities restores the faster rate. We establish the optimality of the faster rate among translation-equivariant selection rules based only on the set of maximizers and characterize the rules attaining it in terms of distributional asymmetry. For the uniform direction rule, we interpolate between Poisson samples of different mean sizes to identify first-order cancellations and derive a second-order expansion with a nonzero leading coefficient.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.ST"
+      ],
+      "tags": [
+        "Wasserstein distance"
+      ]
+    },
+    {
+      "id": "2612.50578",
+      "url": "https://arxiv.org/abs/2612.50578",
+      "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+      "authors": [
+        "Erhan Bayraktar",
+        "Shuoqing Deng",
+        "Daxin Huang",
+        "Dominykas Norgilas"
+      ],
+      "abstract": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone transport to an intermediate law followed by a martingale coupling. Unlike in Gozlan and Juillet, the two optimization problems are coupled: the transport step determines the payoff of the martingale step, whose value in turn affects the choice of the intermediate law. Under additional regularity and dispersion assumptions and the martingale Spence--Mirrlees condition, we characterize the optimal coupling and an optimal superhedge by a coupled system of ordinary differential equations, extending the construction of Henry-Labordere and Touzi (2016). Our main tool is an exchange inequality, which can be interpreted as a monotonicity principle for an adjusted payoff.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.PR",
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.50624",
+      "url": "https://arxiv.org/abs/2612.50624",
+      "title": "Tight out-of-distribution assessment and certification of learning-based methods",
+      "authors": [
+        "Han Xu",
+        "Nicolas Lanzetti",
+        "Dario Paccagnan"
+      ],
+      "abstract": "Assessing and certifying the performance of a learned model under distribution shifts is essential for its deployment. Existing approaches, however, are either empirical, and thus tied to the specific shifts on which they are evaluated, or provide certificates that are limited to unrealistic shifts and often too conservative to be informative. In this work, we derive precise finite-sample upper and lower bounds on the worst-case performance of a model over optimal transport ambiguity sets, which encompass standard Wasserstein ambiguity sets while also allowing us to capture semantic shifts such as rotations and occlusions. Our bounds require solely samples from the training distribution and hold simultaneously for all shift magnitudes, thus quantifying how performance degrades as the shift grows. We do so both with and without held-out data, and show that our bounds are asymptotically tight. We further specialize our results and characterize the out-of-distribution performance of the scenario approach, conformal prediction, and Pick-to-Learn. In experiments across models and tasks, including neural networks, conformal prediction, and the scenario approach, our bounds tightly enclose the true worst-case performance and, whenever existing certificates are available, improve upon them by a wide margin. Taken together, these findings show that assessing and certifying, typically pursued by separate lines of work, can be accomplished by one and the same quantity.",
+      "published": "2026-12-31",
+      "categories": [
+        "cs.LG",
+        "eess.SY",
+        "math.OC",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.51171",
+      "url": "https://arxiv.org/abs/2612.51171",
+      "title": "Higher-Order Expansions and Bias Correction for Entropic Self-Transport",
+      "authors": [
+        "Alex Kokot",
+        "Marina Meila",
+        "Alex Luedtke"
+      ],
+      "abstract": "Entropic optimal transport from a distribution to itself (self-EOT) has recently been used to estimate densities, scores and diffusion operators. We compare these estimators with their classical Gaussian kernel counterparts by expanding the self-EOT potential $f_\\varepsilon$ as the regularization parameter $\\varepsilon$ tends to zero. For squared Euclidean cost and a sufficiently regular density $ρ$ on $\\mathbb R^d$, we prove \\[ f_\\varepsilon=-\\frac{\\varepsilon d}{4}\\log(π\\varepsilon) -\\frac{\\varepsilon}{2}\\logρ -\\frac{\\varepsilon^2}{8}\\frac{Δ\\sqrtρ}{\\sqrtρ} +o_{L^2(ρ)}(\\varepsilon^2). \\] The quadratic term gives the leading bias of the density estimator proportional to $e^{-2f_\\varepsilon/\\varepsilon}$. For a standard Gaussian, self-EOT halves the leading density and score biases relative to Gaussian kernel estimation at matched bandwidths. For other densities, the kernel estimates can be more accurate locally. Under stronger regularity assumptions on $ρ$, we extend the expansion to any fixed order. Since the cubic term vanishes, Richardson extrapolation of the self-EOT log density at just two bandwidths gives $O(\\varepsilon^3)$ errors in density and score. For diffusion operators, extrapolation yields approximations of any prescribed order. For any fixed $m\\ge1$, we approximate $f_\\varepsilon$ to within $O(\\varepsilon^{m+1})$ in $L^2(ρ)$ using $m$ symmetric Sinkhorn updates, each requiring one Gaussian convolution. For empirical inputs, the discrepancy between computed and prescribed marginals bounds the potential error and gives a stopping rule.",
+      "published": "2026-12-31",
+      "categories": [
+        "math.ST",
+        "math.OC"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
     {
       "id": "2612.47507",
       "url": "https://arxiv.org/abs/2612.47507",
@@ -114,6 +374,24 @@
       ]
     },
     {
+      "id": "2612.49174",
+      "url": "https://arxiv.org/abs/2612.49174",
+      "title": "Integrated minimum mean-square error and entropic optimal transport",
+      "authors": [
+        "Mayya Zhilova"
+      ],
+      "abstract": "For a square-integrable random vector $X$, let $M(X)$ denote the minimum mean-square error (MMSE) in estimating $X$ from $uX+Z$, integrated over $u>0$, where $Z$ is independent standard Gaussian noise. Let $G(X)$ be the maximal Gaussian correlation of $X$, defined as the supremum of the expected inner product over all couplings of $X$ with a standard Gaussian vector. We prove \\[ G(X)\\le M(X)\\le\\fracπ{2}G(X). \\] Both constants are optimal in every dimension. The upper bound resolves a conjecture of Khribch and Chérief-Abdellatif \\cite{kca}, while the lower bound extends their one-dimensional result to arbitrary dimensions. Equality holds on the left exactly for constant $X$ and on the right exactly for Gaussian $X$, including singular laws. We prove these inequalities by establishing sharp two-sided bounds for entropic optimal transport with a Gaussian marginal in terms of a weighted integral of mutual information in the Gaussian channel and letting the regularization parameter tend to zero. We derive an exact deficit formula for the lower entropic bound and characterize weak limits under vanishing deficits without uniform second-moment assumptions. For the maximal Gaussian correlation under a mutual information constraint, we obtain bounds with optimal dimension-free constants and characterize equality in two refined inequalities. Applications include a comparison of integrated estimation risks, a sharp dimension-free inequality for Gaussian width, and improved comparison constants for sub-Gaussian vectors and processes.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.ST",
+        "cs.IT",
+        "math.PR"
+      ],
+      "tags": [
+        "optimal transport"
+      ]
+    },
+    {
       "id": "2612.48043",
       "url": "https://arxiv.org/abs/2612.48043",
       "title": "Spanning trees with at most $k$ leaves in a $K_{1,p}$-free graph",
@@ -177,6 +455,26 @@
       "abstract": "We establish cutoff for the symmetric exclusion process on finite networks under a single heat kernel condition on the underlying random walk at a fixed positive multiple of its relaxation time t_REL. Whenever k^(N-k) approaches infinity, the process exhibits cutoff in both total variation and chi-squared divergence at time (t_REL / 2) log(k^(N-k)), with a mixing window of order t_REL. Our results strengthen those of Hermon, Kozma, and Salez by weakening the heat kernel assumption and removing restrictions on the relative growth rates of k and N-k. The proof combines a Wilson-type eigenfunction argument with factorial bounds on harmonic projections and spectral lower bounds on harmonic subspaces.",
       "published": "2026-12-30",
       "categories": [
+        "math.PR"
+      ],
+      "tags": [
+        "random walk"
+      ]
+    },
+    {
+      "id": "2612.49368",
+      "url": "https://arxiv.org/abs/2612.49368",
+      "title": "Non-Markovian Diffusion and First-Passage Statistics in Multiply Connected Domains: A Multipole Framework",
+      "authors": [
+        "Shomi Aktar",
+        "Hunter La Croix",
+        "Alan Lindsay",
+        "Mojdeh Rasoulzadeh"
+      ],
+      "abstract": "Transport of deformable particles through microstructured media can exhibit non-Fickian behavior due to particle deformation, particle--solid interactions, and extended residence times near pore-scale constrictions. We ask how microstructure and temporal memory together control capture, shielding, and confinement, and develop a semi-analytical framework for non-Markovian diffusion in unbounded two-dimensional domains containing multiple non-overlapping circular inclusions, with temporal memory represented through a continuous-time random walk (CTRW) formulation. In the Laplace domain, Fourier--Bessel multipole expansions combined with Graf's addition theorem yield a linear system for the expansion coefficients. We evaluate particle densities, survival probabilities, and first-passage statistics for point-source release among perfectly absorbing traps and perfectly reflecting obstacles. The method exhibits geometric convergence with increasing multipole order for fixed, disjoint geometries. For small, well-separated absorbing traps, matched asymptotic expansions reduce the problem to an $N_T\\times N_T$ system that coincides with the small-radius limit of the monopole truncation. For the selected parameters, particle capture occurs earlier for the generalized gamma distribution, followed by the exponential and truncated power-law distributions. When the mean waiting times are matched, the cumulative capture curves nearly coincide at moderate times, although differences persist during the early transient. In configurations with absorbing and reflecting boundaries, geometry controls access to the traps, while temporal memory primarily governs the timing of capture. Temporal memory enters the first-passage-time densities through a rescaling of the Laplace variable. Under appropriate conditions, eventual capture fractions are independent of the waiting-time distribution.",
+      "published": "2026-12-30",
+      "categories": [
+        "math.AP",
         "math.PR"
       ],
       "tags": [
@@ -272,6 +570,28 @@
       ],
       "tags": [
         "optimal transport"
+      ]
+    },
+    {
+      "id": "2612.49379",
+      "url": "https://arxiv.org/abs/2612.49379",
+      "title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+      "authors": [
+        "Georgios Arampatzis",
+        "Masoumeh Dashti",
+        "Stylianos Katsarakis",
+        "Charalambos Makridakis"
+      ],
+      "abstract": "In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field parameters. Neural measures are parametrised families of probability measures obtained as push-forwards of a reference measure through neural network maps. When the random input is itself a function, the networks are replaced by neural operators, which are viewed as a tool of learning functions between infinite-dimensional spaces. The resulting neural measure spaces are defined independently of the specific equation, loss or surrogate, and can be used as general approximation spaces of probability measures. We show that they are expressive enough, and that estimates for function learning in infinite dimensions provide error control in Wasserstein distances. As a key application, we consider the Bayesian framework for inverse problems: an appropriate functional of the forward problem is minimised over the neural measure space, without solver data, and the resulting neural measure provides a surrogate for the likelihood. We estimate the error of the corresponding posteriors in terms of the training loss. The neural measure spaces are independent of the specific problem, and can be used in other inference tasks.",
+      "published": "2026-12-30",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.NA",
+        "math.PR"
+      ],
+      "tags": [
+        "Wasserstein distance"
       ]
     },
     {
